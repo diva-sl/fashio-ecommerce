@@ -1,33 +1,3 @@
-<?php
-
-namespace FluentForm\Framework\Foundation;
-
-
-class App
-{   
-    protected static $instance = null;
-
-    public static function setInstance($app)
-    {
-        static::$instance = $app;
-    }
-
-    public static function getInstance($module = null)
-    {
-        if ($module) {
-            return static::$instance[$module];
-        }
-
-        return static::$instance;
-    }
-
-    public static function make($module = null)
-    {
-        return static::getInstance($module);
-    }
-
-    public static function __callStatic($method, $params)
-    {
-        return static::getInstance($method);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d41992f706a68ab028153dc0b081c330ef4dfca7ea2c2597b1fc43ec4f405fb7
+size 605

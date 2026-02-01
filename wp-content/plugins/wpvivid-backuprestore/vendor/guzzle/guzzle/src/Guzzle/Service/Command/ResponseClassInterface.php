@@ -1,18 +1,3 @@
-<?php
-
-namespace Guzzle\Service\Command;
-
-/**
- * Interface used to accept a completed OperationCommand and parse the result into a specific response type
- */
-interface ResponseClassInterface
-{
-    /**
-     * Create a response model object from a completed command
-     *
-     * @param OperationCommand $command That serialized the request
-     *
-     * @return self
-     */
-    public static function fromCommand(OperationCommand $command);
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:c8df31ff260c3cfca539a45ae2fd0400ff779b8c5a1ef9a1962a4b2238621fd2
+size 443

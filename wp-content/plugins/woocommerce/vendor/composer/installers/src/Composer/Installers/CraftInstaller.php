@@ -1,35 +1,3 @@
-<?php
-namespace Composer\Installers;
-
-/**
- * Installer for Craft Plugins
- */
-class CraftInstaller extends BaseInstaller
-{
-    const NAME_PREFIX = 'craft';
-    const NAME_SUFFIX = 'plugin';
-
-    protected $locations = array(
-        'plugin' => 'craft/plugins/{$name}/',
-    );
-
-    /**
-     * Strip `craft-` prefix and/or `-plugin` suffix from package names
-     *
-     * @param  array $vars
-     *
-     * @return array
-     */
-    final public function inflectPackageVars($vars)
-    {
-        return $this->inflectPluginVars($vars);
-    }
-
-    private function inflectPluginVars($vars)
-    {
-        $vars['name'] = preg_replace('/-' . self::NAME_SUFFIX . '$/i', '', $vars['name']);
-        $vars['name'] = preg_replace('/^' . self::NAME_PREFIX . '-/i', '', $vars['name']);
-
-        return $vars;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:3a14a18f8dbc82fa287097658d2821ecc5c2daecd793281dba9cd5f9b5eddb00
+size 806

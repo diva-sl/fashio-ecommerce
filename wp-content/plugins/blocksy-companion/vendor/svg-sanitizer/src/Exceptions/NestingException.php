@@ -1,36 +1,3 @@
-<?php
-namespace blocksy\enshrined\svgSanitize\Exceptions;
-
-use Exception;
-
-class NestingException extends \Exception
-{
-    /**
-     * @var \DOMElement
-     */
-    protected $element;
-
-    /**
-     * NestingException constructor.
-     *
-     * @param string           $message
-     * @param int              $code
-     * @param Exception|null   $previous
-     * @param \DOMElement|null $element
-     */
-    public function __construct($message = "", $code = 0, ?Exception $previous = null, ?\DOMElement $element = null)
-    {
-        $this->element = $element;
-        parent::__construct($message, $code, $previous);
-    }
-
-    /**
-     * Get the element that caused the exception.
-     *
-     * @return \DOMElement
-     */
-    public function getElement()
-    {
-        return $this->element;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:00be1e87f0c9896a7ff88b970dc005af9a1ed500ac2459b0af80c72fba88a6a2
+size 802

@@ -1,22 +1,3 @@
-<?php
-/**
- * Copyright 2010-2013 Amazon.com, Inc. or its affiliates. All Rights Reserved.
- *
- * Licensed under the Apache License, Version 2.0 (the "License").
- * You may not use this file except in compliance with the License.
- * A copy of the License is located at
- *
- * http://aws.amazon.com/apache2.0
- *
- * or in the "license" file accompanying this file. This file is distributed
- * on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either
- * express or implied. See the License for the specific language governing
- * permissions and limitations under the License.
- */
-
-namespace Aws\S3\Exception;
-
-/**
- * There is no such thing as a logging status sub-resource for a key.
- */
-class NoLoggingStatusForKeyException extends S3Exception {}
+version https://git-lfs.github.com/spec/v1
+oid sha256:976e26a5dae40eaf9f89dde52fa3f7c45c44ea265994e6ad73b8efbba476d25e
+size 759

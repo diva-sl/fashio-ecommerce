@@ -1,23 +1,3 @@
-<?php
-/**
- * Action Hooks for Jetpack connection assets.
- *
- * @package automattic/jetpack-connection
- */
-
-// If WordPress's plugin API is available already, use it. If not,
-// drop data into `$wp_filter` for `WP_Hook::build_preinitialized_hooks()`.
-if ( function_exists( 'add_action' ) ) {
-	add_action(
-		'plugins_loaded',
-		array( Automattic\Jetpack\Connection\Connection_Assets::class, 'configure' ),
-		1
-	);
-} else {
-	global $wp_filter;
-	// phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited
-	$wp_filter['plugins_loaded'][1][] = array(
-		'accepted_args' => 0,
-		'function'      => array( Automattic\Jetpack\Connection\Connection_Assets::class, 'configure' ),
-	);
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:dad6d6e32ac9b8ef9f6119df78e19c82d30447791d00f7cee2fc61d96969d754
+size 679

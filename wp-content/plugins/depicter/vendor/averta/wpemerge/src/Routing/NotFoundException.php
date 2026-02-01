@@ -1,16 +1,3 @@
-<?php
-/**
- * @package   WPEmerge
- * @author    Atanas Angelov <hi@atanas.dev>
- * @copyright 2017-2019 Atanas Angelov
- * @license   https://www.gnu.org/licenses/gpl-2.0.html GPL-2.0
- * @link      https://wpemerge.com/
- */
-
-namespace WPEmerge\Routing;
-
-use WPEmerge\Exceptions\Exception;
-
-class NotFoundException extends Exception {
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d1cf04167abf9ee63d7523d1221c4b10cc74f7b1cf81749b6bb756b7a242d123
+size 334

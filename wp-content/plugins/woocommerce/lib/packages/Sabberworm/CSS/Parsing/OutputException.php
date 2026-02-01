@@ -1,18 +1,3 @@
-<?php
-
-namespace Automattic\WooCommerce\Vendor\Sabberworm\CSS\Parsing;
-
-/**
- * Thrown if the CSS parser attempts to print something invalid.
- */
-class OutputException extends SourceException
-{
-    /**
-     * @param string $sMessage
-     * @param int $iLineNo
-     */
-    public function __construct($sMessage, $iLineNo = 0)
-    {
-        parent::__construct($sMessage, $iLineNo);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:b78e8e3aee20220e722e106a932ced3ec81a59a49d6a6ba1371b5a4766ca0974
+size 388

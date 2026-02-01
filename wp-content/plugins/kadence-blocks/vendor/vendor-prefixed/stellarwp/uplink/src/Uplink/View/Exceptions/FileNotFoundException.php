@@ -1,14 +1,3 @@
-<?php
-/**
- * @license GPL-2.0-or-later
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */ declare( strict_types=1 );
-
-namespace KadenceWP\KadenceBlocks\StellarWP\Uplink\View\Exceptions;
-
-use Exception;
-
-final class FileNotFoundException extends Exception {
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:8b78a401bf39e2175c746b79ed62fe6c8e09ae4018ccca3e0c4e7c6cb700f885
+size 282

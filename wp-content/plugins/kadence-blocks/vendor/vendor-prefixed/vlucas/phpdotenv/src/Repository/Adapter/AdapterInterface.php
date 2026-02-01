@@ -1,20 +1,3 @@
-<?php
-/**
- * @license BSD-3-Clause
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-declare(strict_types=1);
-
-namespace KadenceWP\KadenceBlocks\Dotenv\Repository\Adapter;
-
-interface AdapterInterface extends ReaderInterface, WriterInterface
-{
-    /**
-     * Create a new instance of the adapter, if it is available.
-     *
-     * @return \KadenceWP\KadenceBlocks\PhpOption\Option<\Dotenv\Repository\Adapter\AdapterInterface>
-     */
-    public static function create();
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:c2588142094f418da164cb758e1509a87f254bf455feb1bc609d8989ecc8a560
+size 496

@@ -1,34 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Composer\Installers;
-
-class GravInstaller extends BaseInstaller
-{
-    /** @var array<string, string> */
-    protected $locations = array(
-        'plugin' => 'user/plugins/{$name}/',
-        'theme'  => 'user/themes/{$name}/',
-    );
-
-    /**
-     * Format package name
-     */
-    public function inflectPackageVars(array $vars): array
-    {
-        $restrictedWords = implode('|', array_keys($this->locations));
-
-        $vars['name'] = strtolower($vars['name']);
-        $vars['name'] = $this->pregReplace(
-            '/^(?:grav-)?(?:(?:'.$restrictedWords.')-)?(.*?)(?:-(?:'.$restrictedWords.'))?$/ui',
-            '$1',
-            $vars['name']
-        );
-
-        return $vars;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:db6c609021bf5ae48756d0e1a751e3079e7ae89cd02ca499e6fb3d5df81fc5d7
+size 827

@@ -1,31 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- */
-
-#[WC_Vendor_Attribute(Attribute::TARGET_CLASS)]
-final class WC_Vendor_Attribute
-{
-    public const TARGET_CLASS = 1;
-    public const TARGET_FUNCTION = 2;
-    public const TARGET_METHOD = 4;
-    public const TARGET_PROPERTY = 8;
-    public const TARGET_CLASS_CONSTANT = 16;
-    public const TARGET_PARAMETER = 32;
-    public const TARGET_ALL = 63;
-    public const IS_REPEATABLE = 64;
-
-    /** @var int */
-    public $flags;
-
-    public function __construct(int $flags = self::TARGET_ALL)
-    {
-        $this->flags = $flags;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:c5c042f4041b559131ce195cf2a27001177cbc1ddd5d6ab608198084c4905fe7
+size 772

@@ -1,27 +1,3 @@
-<?php
-/**
- * REST API Reports controller
- *
- * Handles requests to the reports endpoint.
- *
- * @package WooCommerce\RestApi
- * @since   2.6.0
- */
-
-defined( 'ABSPATH' ) || exit;
-
-/**
- * REST API Reports controller class.
- *
- * @package WooCommerce\RestApi
- * @extends WC_REST_Reports_V1_Controller
- */
-class WC_REST_Reports_V2_Controller extends WC_REST_Reports_V1_Controller {
-
-	/**
-	 * Endpoint namespace.
-	 *
-	 * @var string
-	 */
-	protected $namespace = 'wc/v2';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:df3fa151bed4f9656e65fd40d3305f85809bd56c09f2e18da6e6907a064a63d2
+size 467

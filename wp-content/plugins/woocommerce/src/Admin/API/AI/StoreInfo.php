@@ -1,15 +1,3 @@
-<?php
-
-declare( strict_types = 1 );
-
-namespace Automattic\WooCommerce\Admin\API\AI;
-
-defined( 'ABSPATH' ) || exit;
-
-/**
- * Store Info controller
- *
- * @internal
- * @deprecated This class can't be removed due https://github.com/woocommerce/woocommerce/issues/52311.
- */
-class StoreInfo {}
+version https://git-lfs.github.com/spec/v1
+oid sha256:443ab82b59b9fac253aeec091eea61401ab79fc6ae9825a2e5bc337cd70fc338
+size 288

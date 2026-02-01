@@ -1,25 +1,3 @@
-<?php
-
-namespace FluentForm\App\Http\Controllers;
-
-use Exception;
-use FluentForm\App\Services\Analytics\AnalyticsService;
-use FluentForm\App\Services\Browser\Browser;
-use FluentForm\App\Services\Form\FormService;
-
-class AnalyticsController extends Controller
-{
-    public function reset(AnalyticsService $analyticsService,$formId)
-    {
-        try {
-            return $this->sendSuccess(
-                $analyticsService->reset(intval($formId))
-            );
-        } catch (\Exception $e) {
-            return $this->sendError([
-                'message' => __('Something went wrong, please try again!', 'fluentform'),
-                'error'   => $e->getMessage(),
-            ]);
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:82878b4df37221559882da2de7eeb0d7e24cc9cbe6f624565689d91d90801245
+size 706

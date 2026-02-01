@@ -1,19 +1,3 @@
-<?php
-
-namespace FluentForm\App\Http\Policies;
-
-use FluentForm\App\Modules\Acl\Acl;
-use FluentForm\Framework\Foundation\Policy;
-use FluentForm\Framework\Request\Request;
-
-class RoleManagerPolicy extends Policy
-{
-    public function verifyRequest(Request $request)
-    {
-        return Acl::hasPermission('fluentform_full_access');
-    }
-    public function index()
-    {
-        return Acl::hasPermission('fluentform_full_access');
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d20f710ec64d61386b4dfb35be8450b8b2fb157c6182910a8674f13105f17cff
+size 440

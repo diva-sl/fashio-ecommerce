@@ -1,35 +1,3 @@
-<?php
-/**
- * @package   WPEmergeAppCore
- * @author    Atanas Angelov <hi@atanas.dev>
- * @copyright 2017-2020 Atanas Angelov
- * @license   https://www.gnu.org/licenses/gpl-2.0.html GPL-2.0
- * @link      https://wpemerge.com/
- */
-
-namespace WPEmergeAppCore\Image;
-
-use WPEmerge\ServiceProviders\ServiceProviderInterface;
-
-/**
- * Provide image dependencies.
- *
- * @codeCoverageIgnore
- */
-class ImageServiceProvider implements ServiceProviderInterface {
-	/**
-	 * {@inheritDoc}
-	 */
-	public function register( $container ) {
-		$container['wpemerge_app_core.image.image'] = function( $c ) {
-			return new Image( $c[ WPEMERGE_APPLICATION_FILESYSTEM_KEY ] );
-		};
-	}
-
-	/**
-	 * {@inheritDoc}
-	 */
-	public function bootstrap( $container ) {
-		// Nothing to bootstrap.
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:9205b51b39f8cbc46c2d54d7d6883e7baeb3ef47acd694f1659b23f3c2bd8f8f
+size 763

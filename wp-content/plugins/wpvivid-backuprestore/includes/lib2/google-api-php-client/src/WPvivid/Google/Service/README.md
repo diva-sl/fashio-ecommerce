@@ -1,5 +1,3 @@
-# Google API Client Services
-
-Google API Client Service classes have been moved to the 
-[google-api-php-client-services](https://github.com/google/google-api-php-client-services) 
-repository. 
+version https://git-lfs.github.com/spec/v1
+oid sha256:9a1dc19724a2d0c8a6e3c65b9e769650e752e2d7bd1235392ab79625302b11eb
+size 193

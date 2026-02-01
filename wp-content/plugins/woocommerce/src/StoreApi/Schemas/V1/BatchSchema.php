@@ -1,30 +1,3 @@
-<?php
-namespace Automattic\WooCommerce\StoreApi\Schemas\V1;
-
-/**
- * BatchSchema class.
- */
-class BatchSchema extends AbstractSchema {
-	/**
-	 * The schema item name.
-	 *
-	 * @var string
-	 */
-	protected $title = 'batch';
-
-	/**
-	 * The schema item identifier.
-	 *
-	 * @var string
-	 */
-	const IDENTIFIER = 'batch';
-
-	/**
-	 * Batch schema properties.
-	 *
-	 * @return array
-	 */
-	public function get_properties() {
-		return [];
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:c5c4bae0522ca341fb1318467295b7e875c2f0abb3a7c7cc07e9004ee74faac2
+size 427

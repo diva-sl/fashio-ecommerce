@@ -1,18 +1,3 @@
-<?php
-declare(strict_types=1);
-namespace Automattic\WooCommerce\Internal\Agentic\Enums\Specs;
-
-/**
- * Refund types as defined in the Agentic Commerce Protocol.
- */
-class RefundType {
-	/**
-	 * Refund to store credit.
-	 */
-	const STORE_CREDIT = 'store_credit';
-
-	/**
-	 * Refund to original payment method.
-	 */
-	const ORIGINAL_PAYMENT = 'original_payment';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:90ffd761653768d7b5229575f50988efc24317ec7bdf7d028d9dcad24f9fc563
+size 357

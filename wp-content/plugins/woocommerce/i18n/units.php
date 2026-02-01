@@ -1,28 +1,3 @@
-<?php
-/**
- * Units
- *
- * Returns a multidimensional array of measurement units and their labels.
- * Unit labels should be defined in English and translated native through localization files.
- *
- * @package WooCommerce\i18n
- * @version
- */
-
-defined( 'ABSPATH' ) || exit;
-
-return array(
-	'weight'     => array(
-		'kg'  => __( 'kg', 'woocommerce' ),
-		'g'   => __( 'g', 'woocommerce' ),
-		'lbs' => __( 'lbs', 'woocommerce' ),
-		'oz'  => __( 'oz', 'woocommerce' ),
-	),
-	'dimensions' => array(
-		'm'  => __( 'm', 'woocommerce' ),
-		'cm' => __( 'cm', 'woocommerce' ),
-		'mm' => __( 'mm', 'woocommerce' ),
-		'in' => __( 'in', 'woocommerce' ),
-		'yd' => __( 'yd', 'woocommerce' ),
-	),
-);
+version https://git-lfs.github.com/spec/v1
+oid sha256:954268010b45f6f498b56eb875f9110c83968dd6d3375ed37b2cf9291d3b38c6
+size 680

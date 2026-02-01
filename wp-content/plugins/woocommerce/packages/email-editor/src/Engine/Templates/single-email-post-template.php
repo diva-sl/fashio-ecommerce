@@ -1,13 +1,3 @@
-<?php
-/**
- * This file is part of the WooCommerce Email Editor package.
- * Template canvas file to render the emails custom post type.
- *
- * @package Automattic\WooCommerce\EmailEditor
- */
-
-// get the rendered post HTML content.
-$template_html = apply_filters( 'woocommerce_email_editor_preview_post_template_html', get_post() );
-
-// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
-echo $template_html;
+version https://git-lfs.github.com/spec/v1
+oid sha256:422f4f980804d0edb8ad62cf5d1fe4b5e99294a50667fd99edecb4ad9ed0370e
+size 417

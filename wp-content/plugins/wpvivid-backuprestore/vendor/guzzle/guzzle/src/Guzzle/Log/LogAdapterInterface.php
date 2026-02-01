@@ -1,18 +1,3 @@
-<?php
-
-namespace Guzzle\Log;
-
-/**
- * Adapter class that allows Guzzle to log data to various logging implementations.
- */
-interface LogAdapterInterface
-{
-    /**
-     * Log a message at a priority
-     *
-     * @param string  $message  Message to log
-     * @param integer $priority Priority of message (use the \LOG_* constants of 0 - 7)
-     * @param array   $extras   Extra information to log in event
-     */
-    public function log($message, $priority = LOG_INFO, $extras = array());
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:45a28f010b419ef548ec002f9fb070ed7d03dc2037b0a27f5254c96ea7ecdf95
+size 491

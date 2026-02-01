@@ -1,19 +1,3 @@
-<?php
-
-namespace Guzzle\Plugin\Cache;
-
-use Guzzle\Http\Message\RequestInterface;
-use Guzzle\Http\Message\Response;
-
-/**
- * Never performs cache revalidation and just assumes the request is still ok
- */
-class SkipRevalidation extends DefaultRevalidation
-{
-    public function __construct() {}
-
-    public function revalidate(RequestInterface $request, Response $response)
-    {
-        return true;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:2221a6d712488742950419456602954e19cd9519ff4989809511df6b162911fd
+size 406

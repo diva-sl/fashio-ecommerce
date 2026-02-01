@@ -1,19 +1,3 @@
-<?php
-namespace {{namespace}};
-
-use TypeRocket\Http\Middleware\Middleware;
-
-class {{middleware}} extends Middleware
-{
-    public function handle()
-    {
-        $request = $this->request;
-        $response = $this->response;
-
-        // Do stuff before controller is called
-
-        $this->next->handle();
-
-        // Do stuff after controller is called
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:6a23944099f32c955f8dbeec1e77b741b540d2afdc1352c61043923e67b73f8c
+size 361

@@ -1,29 +1,3 @@
-<?php
-
-namespace FluentForm\App\Models;
-
-use FluentForm\Framework\Database\Orm\Model as BaseModel;
-
-class Model extends BaseModel
-{
-    /**
-     * The attributes that aren't mass assignable.
-     *
-     * @var array
-     */
-    protected $guarded = ['id', 'ID'];
-
-    /**
-     * Get the number of models to return per page.
-     *
-     * @return int
-     */
-    public function getPerPage()
-    {
-        $request = wpFluentForm('request');
-
-        return intval(
-            $request->get('per_page', $request->get('perPage', $this->perPage))
-        );
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d5b93c86d995e414cc05cf660fbc94dead12d1a8a473d524158d15786e363161
+size 564

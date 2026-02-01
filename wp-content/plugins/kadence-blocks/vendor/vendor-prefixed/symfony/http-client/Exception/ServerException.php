@@ -1,26 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\HttpClient\Exception;
-
-use KadenceWP\KadenceBlocks\Symfony\Contracts\HttpClient\Exception\ServerExceptionInterface;
-
-/**
- * Represents a 5xx response.
- *
- * @author Nicolas Grekas <p@tchwork.com>
- */
-final class ServerException extends \RuntimeException implements ServerExceptionInterface
-{
-    use HttpExceptionTrait;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5af475f1be0e09bf0f7d005b51878d1fb7623658a42f3b2c6230b9ab803ec2f9
+size 681

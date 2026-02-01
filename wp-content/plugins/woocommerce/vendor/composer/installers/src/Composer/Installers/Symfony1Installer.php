@@ -1,26 +1,3 @@
-<?php
-namespace Composer\Installers;
-
-/**
- * Plugin installer for symfony 1.x
- *
- * @author Jérôme Tamarelle <jerome@tamarelle.net>
- */
-class Symfony1Installer extends BaseInstaller
-{
-    protected $locations = array(
-        'plugin'    => 'plugins/{$name}/',
-    );
-
-    /**
-     * Format package name to CamelCase
-     */
-    public function inflectPackageVars($vars)
-    {
-        $vars['name'] = preg_replace_callback('/(-[a-z])/', function ($matches) {
-            return strtoupper($matches[0][1]);
-        }, $vars['name']);
-
-        return $vars;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:f77013d85a68ae2667885d6d8fd54d29fa4f38a360a6b8a1c504ac8dc881c961
+size 566

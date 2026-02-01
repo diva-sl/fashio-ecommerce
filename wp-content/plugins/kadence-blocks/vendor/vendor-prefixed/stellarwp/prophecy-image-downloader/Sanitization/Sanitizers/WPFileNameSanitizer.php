@@ -1,26 +1,3 @@
-<?php
-/**
- * @license GPL-2.0-only
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */ declare(strict_types=1);
-
-namespace KadenceWP\KadenceBlocks\StellarWP\ProphecyMonorepo\ImageDownloader\Sanitization\Sanitizers;
-
-use KadenceWP\KadenceBlocks\StellarWP\ProphecyMonorepo\ImageDownloader\Sanitization\Contracts\Sanitizer;
-
-/**
- * The WordPress filename sanitizer.
- *
- * @codeCoverageIgnore
- */
-final class WPFileNameSanitizer implements Sanitizer
-{
-	/**
-	 * {@inheritDoc}
-	 */
-	public function __invoke(string $filename): string {
-		// @phpstan-ignore-next-line
-		return strtolower(sanitize_file_name($filename));
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:b37b52387e892d958c16ef57b6ab2b1c4bfc664e57a09a373b68d0f4fcf44440
+size 639

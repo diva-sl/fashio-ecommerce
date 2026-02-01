@@ -1,14 +1,3 @@
-<?php
-namespace Automattic\WooCommerce\Blocks\BlockTypes;
-
-/**
- * CartCrossSellsProductsBlock class.
- */
-class CartCrossSellsProductsBlock extends AbstractInnerBlock {
-	/**
-	 * Block name.
-	 *
-	 * @var string
-	 */
-	protected $block_name = 'cart-cross-sells-products-block';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:2040a98eeb7efb67e229a1aeb14693e6b7f5347ccb46de8009b5c48c00166887
+size 276

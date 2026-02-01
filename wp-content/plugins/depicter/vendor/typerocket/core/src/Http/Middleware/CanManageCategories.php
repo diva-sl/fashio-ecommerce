@@ -1,24 +1,3 @@
-<?php
-namespace TypeRocket\Http\Middleware;
-
-use TypeRocket\Exceptions\HttpError;
-
-/**
- * Class OwnsPostOrCanEditPosts
- *
- * Validate that user can owns post or can edit posts and
- * if the user is not invalidate the response.
- *
- * @package TypeRocket\Http\Middleware
- */
-class CanManageCategories extends Middleware
-{
-    public function handle() {
-
-        if ( ! current_user_can( 'manage_categories' ) && ! $this->isHook() ) {
-            HttpError::abort(401);
-        }
-
-        $this->next->handle();
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:a4e0fca2173b65e12781d22dd39afa1b9fa2cab705f5867bdc865aaba4a95cd3
+size 516

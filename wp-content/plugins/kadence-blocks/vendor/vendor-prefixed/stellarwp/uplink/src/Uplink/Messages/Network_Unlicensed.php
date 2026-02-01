@@ -1,17 +1,3 @@
-<?php
-/**
- * @license GPL-2.0-or-later
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\StellarWP\Uplink\Messages;
-
-class Network_Unlicensed extends Message_Abstract {
-	/**
-	 * @inheritDoc
-	 */
-	public function get(): string {
-		return esc_html__( 'No license entered. Consult your network administrator.', '%TEXTDOMAIN%' );
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:42c6dd0815c09ed17b023bc9e25317cc326ab7009ad2eb7505b5791c047995d5
+size 389

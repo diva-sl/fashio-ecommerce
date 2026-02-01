@@ -1,13 +1,3 @@
-<?php
-declare( strict_types = 1 );
-
-namespace Automattic\WooCommerce\StoreApi\Schemas\V1\AI;
-
-use Automattic\WooCommerce\StoreApi\Schemas\V1\AbstractSchema;
-
-/**
- * ProductsSchema class.
- *
- * @internal
- */
-class ProductsSchema {}
+version https://git-lfs.github.com/spec/v1
+oid sha256:2d3254a9c07204f74adc9187ce9feed6422261d868449e5b7e428b3c3b118767
+size 231

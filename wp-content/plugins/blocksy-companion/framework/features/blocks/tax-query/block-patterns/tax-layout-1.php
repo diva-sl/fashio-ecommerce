@@ -1,17 +1,3 @@
-<?php
-
-$pattern = [
-	'title'      => __( 'Taxonomies - Layout 1', 'blocksy-companion' ),
-	'categories' => ['blocksy'],
-	'blockTypes' => ['blocksy/tax-query'],
-
-	'content' => '<!-- wp:blocksy/tax-query {"uniqueId":"d27d7623"} -->
-	<div class="wp-block-blocksy-tax-query"><!-- wp:blocksy/tax-template {"layout":{"type":"grid","columnCount":3}} -->
-	<!-- wp:blocksy/dynamic-data {"field":"wp:term_image","aspectRatio":"1","has_field_link":"yes"} /-->
-
-	<!-- wp:blocksy/dynamic-data {"tagName":"h5","field":"wp:term_title","has_field_link":"yes"} /-->
-
-	<!-- wp:blocksy/dynamic-data {"field":"wp:term_description"} /-->
-	<!-- /wp:blocksy/tax-template --></div>
-	<!-- /wp:blocksy/tax-query -->'
-];
+version https://git-lfs.github.com/spec/v1
+oid sha256:701963839a0bcb47cc942d7f2e34efb265e4cdf2b521bdc8f54b6e11ebfb9b57
+size 692

@@ -1,33 +1,3 @@
-<?php
-
-declare( strict_types=1 );
-
-namespace Automattic\WooCommerce\Internal\EmailEditor\EmailPatterns;
-
-defined( 'ABSPATH' ) || exit;
-
-/**
- * Controller class for registering block patterns used in the email editor.
- */
-class PatternsController {
-
-	/**
-	 * Initialize the controller.
-	 *
-	 * @internal
-	 */
-	final public function init(): void {
-		$this->register_patterns();
-	}
-
-	/**
-	 * Register all email editor block patterns.
-	 */
-	public function register_patterns(): void {
-		$patterns   = array();
-		$patterns[] = new WooEmailContentPattern();
-		foreach ( $patterns as $pattern ) {
-			register_block_pattern( $pattern->get_namespace() . '/' . $pattern->get_name(), $pattern->get_properties() );
-		}
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:551f23577c096e81902e98b6025d51314c34b3c0fe06276f7a2c657da3d57f17
+size 712

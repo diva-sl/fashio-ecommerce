@@ -1,25 +1,3 @@
-<?php
-namespace Automattic\WooCommerce\Blocks\BlockTypes;
-
-/**
- * ProductNew class.
- */
-class ProductNew extends AbstractProductGrid {
-
-	/**
-	 * Block name.
-	 *
-	 * @var string
-	 */
-	protected $block_name = 'product-new';
-
-	/**
-	 * Set args specific to this block
-	 *
-	 * @param array $query_args Query args.
-	 */
-	protected function set_block_query_args( &$query_args ) {
-		$query_args['orderby'] = 'date';
-		$query_args['order']   = 'DESC';
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:b356ab31a0b12b282dc6d0f435e896f58cde5254b8f652c4ba75b5e081e7a49f
+size 448

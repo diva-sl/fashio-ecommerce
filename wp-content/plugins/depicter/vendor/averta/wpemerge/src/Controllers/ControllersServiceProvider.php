@@ -1,36 +1,3 @@
-<?php
-/**
- * @package   WPEmerge
- * @author    Atanas Angelov <hi@atanas.dev>
- * @copyright 2017-2019 Atanas Angelov
- * @license   https://www.gnu.org/licenses/gpl-2.0.html GPL-2.0
- * @link      https://wpemerge.com/
- */
-
-namespace WPEmerge\Controllers;
-
-use WPEmerge;
-use WPEmerge\ServiceProviders\ServiceProviderInterface;
-
-/**
- * Provide controller dependencies
- *
- * @codeCoverageIgnore
- */
-class ControllersServiceProvider implements ServiceProviderInterface {
-	/**
-	 * {@inheritDoc}
-	 */
-	public function register( $container ) {
-		$container[ WordPressController::class ] = function ( $c ) {
-			return new WordPressController( $c[ WPEMERGE_VIEW_SERVICE_KEY ] );
-		};
-	}
-
-	/**
-	 * {@inheritDoc}
-	 */
-	public function bootstrap( $container ) {
-		// Nothing to bootstrap.
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:506cfa8043e4674d09d74fe9eac48fc29a2bdb38e89611d9911204277b58b315
+size 781

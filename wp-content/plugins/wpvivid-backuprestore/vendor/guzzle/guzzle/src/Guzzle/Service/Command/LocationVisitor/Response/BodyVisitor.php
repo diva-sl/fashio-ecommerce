@@ -1,23 +1,3 @@
-<?php
-
-namespace Guzzle\Service\Command\LocationVisitor\Response;
-
-use Guzzle\Service\Command\CommandInterface;
-use Guzzle\Http\Message\Response;
-use Guzzle\Service\Description\Parameter;
-
-/**
- * Visitor used to add the body of a response to a particular key
- */
-class BodyVisitor extends AbstractResponseVisitor
-{
-    public function visit(
-        CommandInterface $command,
-        Response $response,
-        Parameter $param,
-        &$value,
-        $context =  null
-    ) {
-        $value[$param->getName()] = $param->filter($response->getBody());
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:decb5504ef841964160046fdd0e0b8cb95560223489469cae0bdae8d1d1693a9
+size 563

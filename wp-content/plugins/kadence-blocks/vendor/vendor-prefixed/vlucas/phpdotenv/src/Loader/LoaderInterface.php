@@ -1,25 +1,3 @@
-<?php
-/**
- * @license BSD-3-Clause
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-declare(strict_types=1);
-
-namespace KadenceWP\KadenceBlocks\Dotenv\Loader;
-
-use KadenceWP\KadenceBlocks\Dotenv\Repository\RepositoryInterface;
-
-interface LoaderInterface
-{
-    /**
-     * Load the given entries into the repository.
-     *
-     * @param \KadenceWP\KadenceBlocks\Dotenv\Repository\RepositoryInterface $repository
-     * @param \KadenceWP\KadenceBlocks\Dotenv\Parser\Entry[]                 $entries
-     *
-     * @return array<string, string|null>
-     */
-    public function load(RepositoryInterface $repository, array $entries);
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:9c15b94aa128a22b394826251020d3a1cdf47de39863987f2eb333cb8884f082
+size 656

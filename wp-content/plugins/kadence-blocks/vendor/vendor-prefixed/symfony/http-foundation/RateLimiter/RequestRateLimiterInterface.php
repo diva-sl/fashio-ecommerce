@@ -1,32 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\HttpFoundation\RateLimiter;
-
-use KadenceWP\KadenceBlocks\Symfony\Component\HttpFoundation\Request;
-use Symfony\Component\RateLimiter\RateLimit;
-
-/**
- * A special type of limiter that deals with requests.
- *
- * This allows to limit on different types of information
- * from the requests.
- *
- * @author Wouter de Jong <wouter@wouterj.nl>
- */
-interface RequestRateLimiterInterface
-{
-    public function consume(Request $request): RateLimit;
-
-    public function reset(Request $request): void;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:994e2777e82474c805de1b0d68d0a0ded7a52f87796b048641e5fec1ff672fe1
+size 851

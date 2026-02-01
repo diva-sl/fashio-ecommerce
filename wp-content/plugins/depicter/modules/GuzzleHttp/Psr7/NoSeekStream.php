@@ -1,28 +1,3 @@
-<?php
-
-declare(strict_types=1);
-
-namespace Depicter\GuzzleHttp\Psr7;
-
-use Depicter\Psr\Http\Message\StreamInterface;
-
-/**
- * Stream decorator that prevents a stream from being seeked.
- */
-final class NoSeekStream implements StreamInterface
-{
-    use StreamDecoratorTrait;
-
-    /** @var StreamInterface */
-    private $stream;
-
-    public function seek($offset, $whence = SEEK_SET): void
-    {
-        throw new \RuntimeException('Cannot seek a NoSeekStream');
-    }
-
-    public function isSeekable(): bool
-    {
-        return false;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:c8d89a593d6a0fc9db8f3549249e2d29707d4560ec4bfc2d85f11b1ea7d2ee43
+size 542

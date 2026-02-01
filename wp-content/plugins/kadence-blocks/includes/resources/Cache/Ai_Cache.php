@@ -1,26 +1,3 @@
-<?php declare( strict_types=1 );
-
-namespace KadenceWP\KadenceBlocks\Cache;
-
-/**
- * Caches AI Related files.
- */
-final class Ai_Cache extends Block_Library_Cache {
-
-	/**
-	 * Create a hashed file name from provided identifier.
-	 *
-	 * @param mixed $identifier Unique data to identify this file.
-	 *
-	 * @return string
-	 * @throws \InvalidArgumentException
-	 * @throws \RuntimeException
-	 */
-	protected function filename( $identifier ): string {
-		return $this->hasher->hash( [
-			'kadence-ai-generated-content',
-			$identifier,
-		] ) . $this->ext;
-	}
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:f2bbedc5e35f4a860341220fd8a1a202d44e4b011fcb960afea2ff2efe2d2740
+size 552

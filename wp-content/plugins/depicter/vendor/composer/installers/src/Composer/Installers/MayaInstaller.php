@@ -1,33 +1,3 @@
-<?php
-namespace Composer\Installers;
-
-class MayaInstaller extends BaseInstaller
-{
-    protected $locations = array(
-        'module' => 'modules/{$name}/',
-    );
-
-    /**
-     * Format package name.
-     *
-     * For package type maya-module, cut off a trailing '-module' if present.
-     *
-     */
-    public function inflectPackageVars($vars)
-    {
-        if ($vars['type'] === 'maya-module') {
-            return $this->inflectModuleVars($vars);
-        }
-
-        return $vars;
-    }
-
-    protected function inflectModuleVars($vars)
-    {
-        $vars['name'] = preg_replace('/-module$/', '', $vars['name']);
-        $vars['name'] = str_replace(array('-', '_'), ' ', $vars['name']);
-        $vars['name'] = str_replace(' ', '', ucwords($vars['name']));
-
-        return $vars;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:4c1bc0c1482eae24bff879161377bc7b55d8b0b1afa51a48f4e217529c6bd14a
+size 791

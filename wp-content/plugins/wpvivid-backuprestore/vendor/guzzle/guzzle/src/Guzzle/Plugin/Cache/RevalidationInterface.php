@@ -1,32 +1,3 @@
-<?php
-
-namespace Guzzle\Plugin\Cache;
-
-use Guzzle\Http\Message\RequestInterface;
-use Guzzle\Http\Message\Response;
-
-/**
- * Cache revalidation interface
- */
-interface RevalidationInterface
-{
-    /**
-     * Performs a cache revalidation
-     *
-     * @param RequestInterface $request    Request to revalidate
-     * @param Response         $response   Response that was received
-     *
-     * @return bool Returns true if the request can be cached
-     */
-    public function revalidate(RequestInterface $request, Response $response);
-
-    /**
-     * Returns true if the response should be revalidated
-     *
-     * @param RequestInterface $request  Request to check
-     * @param Response         $response Response to check
-     *
-     * @return bool
-     */
-    public function shouldRevalidate(RequestInterface $request, Response $response);
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:08b7cdd5a46d06e562e6b34c5c9ccdec457e5f424a94033a99d855e740bd70be
+size 846

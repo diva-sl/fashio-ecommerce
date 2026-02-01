@@ -1,25 +1,3 @@
-<?php
-
-namespace Guzzle\Plugin\Backoff;
-
-use Guzzle\Http\Message\RequestInterface;
-use Guzzle\Http\Message\Response;
-use Guzzle\Http\Exception\HttpException;
-
-/**
- * Strategy used to retry HTTP requests when the response's reason phrase matches one of the registered phrases.
- */
-class ReasonPhraseBackoffStrategy extends AbstractErrorCodeBackoffStrategy
-{
-    public function makesDecision()
-    {
-        return true;
-    }
-
-    protected function getDelay($retries, RequestInterface $request, Response $response = null, HttpException $e = null)
-    {
-        if ($response) {
-            return isset($this->errorCodes[$response->getReasonPhrase()]) ? true : null;
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:a25feac065f4974c1e1193d113144199e6a2be7c21246ef884d1131f782d11f7
+size 686

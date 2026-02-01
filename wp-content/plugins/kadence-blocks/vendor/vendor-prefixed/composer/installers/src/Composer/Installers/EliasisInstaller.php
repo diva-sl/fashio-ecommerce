@@ -1,19 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Composer\Installers;
-
-class EliasisInstaller extends BaseInstaller
-{
-    /** @var array<string, string> */
-    protected $locations = array(
-        'component' => 'components/{$name}/',
-        'module'    => 'modules/{$name}/',
-        'plugin'    => 'plugins/{$name}/',
-        'template'  => 'templates/{$name}/',
-    );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:fce04fe933521ab22b2b5a8837283789daa8f03900ae18670e088b6f97db029e
+size 461

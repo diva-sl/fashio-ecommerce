@@ -1,30 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- */
-
-namespace Symfony\Component\Console\Helper;
-
-/**
- * @internal
- */
-class TableRows implements \IteratorAggregate
-{
-    private $generator;
-
-    public function __construct(\Closure $generator)
-    {
-        $this->generator = $generator;
-    }
-
-    public function getIterator(): \Traversable
-    {
-        return ($this->generator)();
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:ceadb1224d0b92937876a0cc001037beaabaea77fedf3908dbbc47b5061a5c66
+size 581

@@ -1,25 +1,3 @@
-<?php
-namespace TypeRocket\Http\Responders;
-
-use TypeRocket\Http\Request;
-
-class HttpResponder extends Responder
-{
-
-    /**
-     * Respond to custom requests
-     *
-     * Create proper request and run through Kernel
-     *
-     * @param array $args
-     */
-    public function respond( $args )
-    {
-        $request  = new Request;
-        $response = \TypeRocket\Http\Response::getFromContainer();
-        $this->handler->setArgs($args);
-
-        $this->runKernel($request, $response, $this->handler);
-    }
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:644728c06d38e1da4646f86c0090a1e6ec5f19cea5ac7f10402f98ca89b5f88f
+size 514

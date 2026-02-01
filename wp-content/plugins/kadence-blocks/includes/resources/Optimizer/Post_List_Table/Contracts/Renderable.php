@@ -1,15 +1,3 @@
-<?php declare( strict_types=1 );
-
-namespace KadenceWP\KadenceBlocks\Optimizer\Post_List_Table\Contracts;
-
-interface Renderable {
-
-	/**
-	 * Echo a column value in a post list table.
-	 *
-	 * @param int $post_id The post ID.
-	 *
-	 * @return void
-	 */
-	public function render( int $post_id ): void;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5f1c9c86ddbe92857edd7f9cb401dc4654439e1f9eefeddf3cdbffffa95d20be
+size 297

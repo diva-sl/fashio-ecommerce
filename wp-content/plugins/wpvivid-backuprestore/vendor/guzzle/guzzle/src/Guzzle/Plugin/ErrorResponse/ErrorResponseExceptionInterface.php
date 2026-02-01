@@ -1,22 +1,3 @@
-<?php
-
-namespace Guzzle\Plugin\ErrorResponse;
-
-use Guzzle\Service\Command\CommandInterface;
-use Guzzle\Http\Message\Response;
-
-/**
- * Interface used to create an exception from an error response
- */
-interface ErrorResponseExceptionInterface
-{
-    /**
-     * Create an exception for a command based on a command and an error response definition
-     *
-     * @param CommandInterface $command  Command that was sent
-     * @param Response         $response The error response
-     *
-     * @return self
-     */
-    public static function fromCommand(CommandInterface $command, Response $response);
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:479aa7b687a8096d44057be902f0d78dbd5706195b044c8ce94dc524df5129c1
+size 598

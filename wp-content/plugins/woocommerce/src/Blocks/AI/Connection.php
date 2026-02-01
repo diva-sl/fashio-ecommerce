@@ -1,11 +1,3 @@
-<?php
-
-namespace Automattic\WooCommerce\Blocks\AI;
-
-/**
- * Class Connection
- *
- * @internal
- * @deprecated This class can't be removed due https://github.com/woocommerce/woocommerce/issues/52311.
- */
-class Connection {}
+version https://git-lfs.github.com/spec/v1
+oid sha256:31172759b78f13a76e887f2ed14aed23f09f2689906c6eb823edb736f832de68
+size 220

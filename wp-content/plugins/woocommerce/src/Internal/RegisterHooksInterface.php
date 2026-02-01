@@ -1,23 +1,3 @@
-<?php
-declare( strict_types=1 );
-
-namespace Automattic\WooCommerce\Internal;
-
-/**
- * Interface RegisterHooksInterface
- *
- * The following must be added at the end of the 'init_hooks' method in the 'WooCommerce' class
- * for each class implementing this interface:
- * $container->get( <full class name>::class )->register();
- *
- * @since 8.5.0
- */
-interface RegisterHooksInterface {
-
-	/**
-	 * Register this class instance to the appropriate hooks.
-	 *
-	 * @return void
-	 */
-	public function register();
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:cd32bd682ac12eaa595d6d793db9e994581028b7212346a4e6358d7085fdd3b6
+size 504

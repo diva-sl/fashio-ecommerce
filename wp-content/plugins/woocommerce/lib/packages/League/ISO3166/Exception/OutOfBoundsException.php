@@ -1,16 +1,3 @@
-<?php
-
-declare(strict_types=1);
-
-/*
- * (c) Rob Bast <rob.bast@gmail.com>
- *
- * For the full copyright and license information, please view
- * the LICENSE file that was distributed with this source code.
- */
-
-namespace Automattic\WooCommerce\Vendor\League\ISO3166\Exception;
-
-final class OutOfBoundsException extends \OutOfBoundsException implements ISO3166Exception
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:26f1b45cfe4340c83cefa8bbba4b9b82202dd8e641222cac08bcccb5e59ce43e
+size 370

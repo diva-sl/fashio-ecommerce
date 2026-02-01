@@ -1,23 +1,3 @@
-<?php
-/**
- * Single variation display
- *
- * This is a javascript-based template for single variations (see https://codex.wordpress.org/Javascript_Reference/wp.template).
- * The values will be dynamically replaced after selecting attributes.
- *
- * @see https://woocommerce.com/document/template-structure/
- * @package WooCommerce\Templates
- * @version 9.3.0
- */
-
-defined( 'ABSPATH' ) || exit;
-
-?>
-<script type="text/template" id="tmpl-variation-template">
-	<div class="woocommerce-variation-description">{{{ data.variation.variation_description }}}</div>
-	<div class="woocommerce-variation-price">{{{ data.variation.price_html }}}</div>
-	<div class="woocommerce-variation-availability">{{{ data.variation.availability_html }}}</div>
-</script>
-<script type="text/template" id="tmpl-unavailable-variation-template">
-	<p role="alert"><?php esc_html_e( 'Sorry, this product is unavailable. Please choose a different combination.', 'woocommerce' ); ?></p>
-</script>
+version https://git-lfs.github.com/spec/v1
+oid sha256:55ac354b969ecb37070936d57d549e1dcc455cf876f13d581a37bbed44abe4eb
+size 960

@@ -1,30 +1,3 @@
-<?php
-/**
- * @package   WPEmerge
- * @author    Atanas Angelov <hi@atanas.dev>
- * @copyright 2017-2019 Atanas Angelov
- * @license   https://www.gnu.org/licenses/gpl-2.0.html GPL-2.0
- * @link      https://wpemerge.com/
- */
-
-namespace WPEmerge\View;
-
-interface HasContextInterface {
-	/**
-	 * Get context values.
-	 *
-	 * @param  string|null $key
-	 * @param  mixed|null  $default
-	 * @return mixed
-	 */
-	public function getContext( $key = null, $default = null );
-
-	/**
-	 * Add context values.
-	 *
-	 * @param  string|array<string, mixed> $key
-	 * @param  mixed                       $value
-	 * @return static                      $this
-	 */
-	public function with( $key, $value = null );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d35c5404a2696a93d1d9cd825deb63ff7b156a30b33f7940d627bc7ef3ffd913
+size 684

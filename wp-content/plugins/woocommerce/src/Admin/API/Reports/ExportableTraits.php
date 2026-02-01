@@ -1,27 +1,3 @@
-<?php
-/**
- * REST API Reports exportable traits
- *
- * Collection of utility methods for exportable reports.
- */
-
-namespace Automattic\WooCommerce\Admin\API\Reports;
-
-defined( 'ABSPATH' ) || exit;
-
-/**
- * ExportableTraits class.
- */
-trait ExportableTraits {
-	/**
-	 * Format numbers for CSV using store precision setting.
-	 *
-	 * @param string|float $value Numeric value.
-	 * @return string Formatted value.
-	 */
-	public static function csv_number_format( $value ) {
-		$decimals = wc_get_price_decimals();
-		// See: @woocommerce/currency: getCurrencyFormatDecimal().
-		return number_format( $value, $decimals, '.', '' );
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:e2dfd9c533221c0e4f7ff6e45ea3d3a59878c929d3d299be5bccedaf89a9e546
+size 624

@@ -1,31 +1,3 @@
-<?php
-namespace TypeRocket\Utility\Validators;
-
-use TypeRocket\Utility\Sanitize;
-use TypeRocket\Utility\Validator;
-
-class KeyValidator extends ValidatorRule
-{
-    public CONST KEY = 'key';
-
-    public function validate(): bool
-    {
-        /**
-         * @var $option
-         * @var $option2
-         * @var $option3
-         * @var $full_name
-         * @var $field_name
-         * @var $value
-         * @var $type
-         * @var Validator $validator
-         */
-        extract($this->args);
-
-        if( Sanitize::underscore($value) !== $value ) {
-            $this->error = __("may only contain lowercase alphanumeric characters and underscores.",'typerocket-domain');
-        }
-
-        return !$this->error;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:32f9fdfe9e235127f20541b128e616798c6da37a4b13dd9ed5cdcd0a0dacee0d
+size 725

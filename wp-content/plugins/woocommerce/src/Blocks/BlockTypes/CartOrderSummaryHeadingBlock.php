@@ -1,14 +1,3 @@
-<?php
-namespace Automattic\WooCommerce\Blocks\BlockTypes;
-
-/**
- * CartOrderSummaryHeadingBlock class.
- */
-class CartOrderSummaryHeadingBlock extends AbstractInnerBlock {
-	/**
-	 * Block name.
-	 *
-	 * @var string
-	 */
-	protected $block_name = 'cart-order-summary-heading-block';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:88c00fd4143e268428472c5b810c60a53d22005a5b1fd02740f8a521daf390bf
+size 279

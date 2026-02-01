@@ -1,6 +1,3 @@
-<div id="ff_preview" class="fluent_form_demo">
-	<div style="background: #eee;color: black;padding: 10px 10px;margin-bottom: 20px;" class="ff_demo_notice">
-		<p style="margin-bottom: 0px"><?php esc_html_e('You are viewing preview version of ', 'fluentform'); ?><?php echo esc_html($form->title); ?><?php esc_html_e('. Public users can not see this form. Please use shortcode to embed this form.', 'fluentform'); ?></p>
-	</div>
-	<?php echo do_shortcode('[fluentform id="'.$form->id.'"]'); ?>
-</div>
+version https://git-lfs.github.com/spec/v1
+oid sha256:4908a636143b2980d979892cb14e22672255725910a3deb5e6b2aae8be3e10ff
+size 497

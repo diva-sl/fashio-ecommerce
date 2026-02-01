@@ -1,14 +1,3 @@
-<?php
-namespace Automattic\WooCommerce\Blocks\BlockTypes;
-
-/**
- * CartOrderSummaryTaxesBlock class.
- */
-class CartOrderSummaryTaxesBlock extends AbstractInnerBlock {
-	/**
-	 * Block name.
-	 *
-	 * @var string
-	 */
-	protected $block_name = 'cart-order-summary-taxes-block';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:b0ccff606d9fd8beb072a769aa520ab9f2f4d711b956c30f985b30fdd0faa9d8
+size 273

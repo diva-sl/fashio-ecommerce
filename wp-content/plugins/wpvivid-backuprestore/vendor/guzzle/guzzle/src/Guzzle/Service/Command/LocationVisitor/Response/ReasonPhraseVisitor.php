@@ -1,23 +1,3 @@
-<?php
-
-namespace Guzzle\Service\Command\LocationVisitor\Response;
-
-use Guzzle\Http\Message\Response;
-use Guzzle\Service\Description\Parameter;
-use Guzzle\Service\Command\CommandInterface;
-
-/**
- * Location visitor used to add the reason phrase of a response to a key in the result
- */
-class ReasonPhraseVisitor extends AbstractResponseVisitor
-{
-    public function visit(
-        CommandInterface $command,
-        Response $response,
-        Parameter $param,
-        &$value,
-        $context =  null
-    ) {
-        $value[$param->getName()] = $response->getReasonPhrase();
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5e97ada49c8674f312945ea71fce282c58ff418eb0008daacd37abc0c4ba9071
+size 584

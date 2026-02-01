@@ -1,32 +1,3 @@
-<?php
-/**
- * Interface for a rule processor.
- */
-
-namespace Automattic\WooCommerce\Admin\RemoteSpecs\RuleProcessors;
-
-defined( 'ABSPATH' ) || exit;
-
-/**
- * Rule processor interface
- */
-interface RuleProcessorInterface {
-	/**
-	 * Processes a rule, returning the boolean result of the processing.
-	 *
-	 * @param object $rule         The rule to process.
-	 * @param object $stored_state Stored state.
-	 *
-	 * @return bool The result of the processing.
-	 */
-	public function process( $rule, $stored_state );
-
-	/**
-	 * Validates the rule.
-	 *
-	 * @param object $rule The rule to validate.
-	 *
-	 * @return bool Pass/fail.
-	 */
-	public function validate( $rule );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:e52a579af34fc14272099b30bbd133465e04200c69330ac7ab980b0955bc51cf
+size 659

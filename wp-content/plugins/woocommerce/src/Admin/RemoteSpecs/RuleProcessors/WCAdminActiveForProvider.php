@@ -1,24 +1,3 @@
-<?php
-/**
- * WCAdmin active for provider.
- */
-
-namespace Automattic\WooCommerce\Admin\RemoteSpecs\RuleProcessors;
-
-use Automattic\WooCommerce\Admin\WCAdminHelper;
-
-defined( 'ABSPATH' ) || exit;
-
-/**
- * WCAdminActiveForProvider class
- */
-class WCAdminActiveForProvider {
-	/**
-	 * Get the number of seconds that the store has been active.
-	 *
-	 * @return number Number of seconds.
-	 */
-	public function get_wcadmin_active_for_in_seconds() {
-		return WCAdminHelper::get_wcadmin_active_for_in_seconds();
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:771a7aba09caec16f6b0fa6b6a02d8b144f7a0a7b323d6082eec6033f111576a
+size 505

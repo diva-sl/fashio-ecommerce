@@ -1,30 +1,3 @@
-<?php
-
-namespace Guzzle\Service\Exception;
-
-use Guzzle\Common\Exception\RuntimeException;
-
-class ValidationException extends RuntimeException
-{
-    protected $errors = array();
-
-    /**
-     * Set the validation error messages
-     *
-     * @param array $errors Array of validation errors
-     */
-    public function setErrors(array $errors)
-    {
-        $this->errors = $errors;
-    }
-
-    /**
-     * Get any validation errors
-     *
-     * @return array
-     */
-    public function getErrors()
-    {
-        return $this->errors;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:30c03bc499e077240e0e73af1286389bb40f0793b3bd43b6709ec44211040075
+size 541

@@ -1,19 +1,3 @@
-<?php
-
-$config = [
-	'name' => __('Mobile Menu', 'blocksy'),
-	'typography_keys' => [
-		'mobileMenuFont',
-		'inline_mobile_menu_font'
-	],
-	'devices' => ['mobile'],
-	'allowed_in' => ['offcanvas'],
-	'selective_refresh' => [
-		'menu',
-		'mobile_menu_type',
-		'mobile_menu_interactive',
-		'mobile_menu_toggle_shape',
-		'mobile_menu_submenu_dots'
-	]
-];
-
+version https://git-lfs.github.com/spec/v1
+oid sha256:d763fd89f5a46b4bef62c3c68b15e3afb3897b290d10754ade145fcad347dd3a
+size 347

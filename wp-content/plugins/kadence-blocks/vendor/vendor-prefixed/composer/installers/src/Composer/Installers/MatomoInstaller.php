@@ -1,33 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Composer\Installers;
-
-/**
- * Class MatomoInstaller
- *
- * @package Composer\Installers
- */
-class MatomoInstaller extends BaseInstaller
-{
-    /** @var array<string, string> */
-    protected $locations = array(
-        'plugin' => 'plugins/{$name}/',
-    );
-
-    /**
-     * Format package name to CamelCase
-     */
-    public function inflectPackageVars(array $vars): array
-    {
-        $vars['name'] = strtolower($this->pregReplace('/(?<=\\w)([A-Z])/', '_\\1', $vars['name']));
-        $vars['name'] = str_replace(array('-', '_'), ' ', $vars['name']);
-        $vars['name'] = str_replace(' ', '', ucwords($vars['name']));
-
-        return $vars;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:97bbdcd9290440d50ce69db90c392f63663778c0f13809942cb285d0a19dd6f9
+size 786

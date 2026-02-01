@@ -1,1 +1,3 @@
-<?php return array('dependencies' => array('wc-cart-checkout-base', 'wc-cart-checkout-vendors', 'react', 'react-dom', 'react-jsx-runtime', 'wc-blocks-data-store', 'wc-sanitize', 'wc-settings', 'wc-types', 'wp-a11y', 'wp-compose', 'wp-data', 'wp-deprecated', 'wp-element', 'wp-html-entities', 'wp-i18n', 'wp-notices', 'wp-polyfill', 'wp-primitives'), 'version' => '1cecc164412419d4282d');
+version https://git-lfs.github.com/spec/v1
+oid sha256:c34feef169cb72737b66d7c7dc21278245252bfbb2a9c0592d3f30e70aa7d27a
+size 388

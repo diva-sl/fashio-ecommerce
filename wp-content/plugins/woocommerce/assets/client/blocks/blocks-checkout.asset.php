@@ -1,1 +1,3 @@
-<?php return array('dependencies' => array('wc-cart-checkout-base', 'wc-cart-checkout-vendors', 'react', 'react-dom', 'react-jsx-runtime', 'wc-blocks-components', 'wc-blocks-data-store', 'wc-blocks-registry', 'wc-sanitize', 'wc-settings', 'wc-types', 'wp-a11y', 'wp-compose', 'wp-data', 'wp-deprecated', 'wp-element', 'wp-html-entities', 'wp-i18n', 'wp-is-shallow-equal', 'wp-notices', 'wp-polyfill', 'wp-primitives', 'wp-warning'), 'version' => 'c71566edd56265d976c6');
+version https://git-lfs.github.com/spec/v1
+oid sha256:7c0989cb1536e61a8c1ebb363381cb2e5deadeb5cb55c88153b0904e630a384f
+size 471

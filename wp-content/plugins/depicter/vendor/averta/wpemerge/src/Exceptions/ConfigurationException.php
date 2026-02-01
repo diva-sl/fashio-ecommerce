@@ -1,14 +1,3 @@
-<?php
-/**
- * @package   WPEmerge
- * @author    Atanas Angelov <hi@atanas.dev>
- * @copyright 2017-2019 Atanas Angelov
- * @license   https://www.gnu.org/licenses/gpl-2.0.html GPL-2.0
- * @link      https://wpemerge.com/
- */
-
-namespace WPEmerge\Exceptions;
-
-class ConfigurationException extends Exception {
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d399a7e176222a80fb0cadd817c49e04d6c415b9588ed65b73785e5befdbb8a9
+size 306

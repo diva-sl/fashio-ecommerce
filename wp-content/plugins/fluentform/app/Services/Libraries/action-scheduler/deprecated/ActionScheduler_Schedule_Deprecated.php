@@ -1,29 +1,3 @@
-<?php
-
-/**
- * Class ActionScheduler_Abstract_Schedule
- */
-abstract class ActionScheduler_Schedule_Deprecated implements ActionScheduler_Schedule {
-
-	/**
-	 * Get the date & time this schedule was created to run, or calculate when it should be run
-	 * after a given date & time.
-	 *
-	 * @param DateTime $after DateTime to calculate against.
-	 *
-	 * @return DateTime|null
-	 */
-	public function next( ?DateTime $after = null ) {
-		if ( empty( $after ) ) {
-			$return_value       = $this->get_date();
-			$replacement_method = 'get_date()';
-		} else {
-			$return_value       = $this->get_next( $after );
-			$replacement_method = 'get_next( $after )';
-		}
-
-		_deprecated_function( __METHOD__, '3.0.0', __CLASS__ . '::' . $replacement_method ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
-
-		return $return_value;
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:1ec3d1587648f78680352c6e1736fc63cd5da403e0ddb1727d410a93b091b91f
+size 832

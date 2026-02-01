@@ -1,11 +1,3 @@
-<?php
-
-// https://wordpress.org/plugins/default-featured-image/
-
-add_action('wp', function () {
-	if (! class_exists('DFI')) {
-		return;
-	}
-
-	remove_filter('post_thumbnail_html', [DFI::instance(), 'show_dfi'], 20, 5);
-});
+version https://git-lfs.github.com/spec/v1
+oid sha256:198e4fa989751f491be91884262648f8a3b2d491ee5be69fb29adf9c50077008
+size 221

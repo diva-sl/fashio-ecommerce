@@ -1,24 +1,3 @@
-<?php
-/**
- * @license BSD-3-Clause
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-declare(strict_types=1);
-
-namespace KadenceWP\KadenceBlocks\Dotenv\Parser;
-
-interface ParserInterface
-{
-    /**
-     * Parse content into an entry array.
-     *
-     * @param string $content
-     *
-     * @throws \KadenceWP\KadenceBlocks\Dotenv\Exception\InvalidFileException
-     *
-     * @return \KadenceWP\KadenceBlocks\Dotenv\Parser\Entry[]
-     */
-    public function parse(string $content);
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:90d1bf800d850d42281eb211c583ef7707c4b7419136304abf9efe85a6f73213
+size 508

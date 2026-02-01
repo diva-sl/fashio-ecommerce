@@ -1,19 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Composer\Installers;
-
-class OsclassInstaller extends BaseInstaller
-{
-    
-    /** @var array<string, string> */
-    protected $locations = array(
-        'plugin' => 'oc-content/plugins/{$name}/',
-        'theme' => 'oc-content/themes/{$name}/',
-        'language' => 'oc-content/languages/{$name}/',
-    );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:1697d1181dba15cb44bb3f067aa9ddbd3494f65d487eb8491a02ff6debb315a4
+size 444

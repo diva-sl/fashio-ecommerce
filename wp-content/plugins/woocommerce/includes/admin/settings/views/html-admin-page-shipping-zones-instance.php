@@ -1,12 +1,3 @@
-<?php
-if ( ! defined( 'ABSPATH' ) ) {
-	exit;
-}
-?>
-<h2>
-	<a href="<?php echo admin_url( 'admin.php?page=wc-settings&tab=shipping' ); ?>"><?php _e( 'Shipping zones', 'woocommerce' ); ?></a> &gt;
-	<a href="<?php echo admin_url( 'admin.php?page=wc-settings&tab=shipping&zone_id=' . absint( $zone->get_id() ) ); ?>"><?php echo esc_html( $zone->get_zone_name() ); ?></a> &gt;
-	<?php echo esc_html( $shipping_method->get_method_title() ); ?>
-</h2>
-
-<?php $shipping_method->admin_options(); ?>
+version https://git-lfs.github.com/spec/v1
+oid sha256:b4e5686baad781b82fd5fcb4141d3e84e5f16222fcb6a602e723ced917b05c3a
+size 486

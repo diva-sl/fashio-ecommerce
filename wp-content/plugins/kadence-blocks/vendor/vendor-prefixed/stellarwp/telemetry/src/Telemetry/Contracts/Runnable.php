@@ -1,31 +1,3 @@
-<?php
-/**
- * Provides an API for all classes that are runnable.
- *
- * @since 1.0.0
- *
- * @package KadenceWP\KadenceBlocks\StellarWP\Telemetry\Contracts
- *
- * @license GPL-2.0-or-later
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\StellarWP\Telemetry\Contracts;
-
-/**
- * Provides an API for all classes that are runnable.
- *
- * @since 1.0.0
- *
- * @package KadenceWP\KadenceBlocks\StellarWP\Telemetry\Contracts
- */
-interface Runnable {
-	/**
-	 * Run the intended action.
-	 *
-	 * @since 1.0.0
-	 *
-	 * @return void
-	 */
-	public function run();
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:46f1ab15e46142c0884472fe7cdee1d358e5cbb4e79c8f674fe4b4c92586ab12
+size 599

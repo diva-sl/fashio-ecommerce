@@ -1,12 +1,3 @@
-<?php
-
-echo blocksy_render_view(
-	get_template_directory() . '/inc/panel-builder/footer/widget-area-1/view.php',
-	[
-		'atts' => $atts,
-		'attr' => $attr,
-		'class' => 'widget-area-2',
-		'sidebar' => 'ct-footer-sidebar-2'
-	]
-);
-
+version https://git-lfs.github.com/spec/v1
+oid sha256:c7521fdefaaacd3e23cfb0b7769cc0868d8c8542e169994a0b1f53a8f9943b89
+size 228

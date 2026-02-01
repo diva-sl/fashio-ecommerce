@@ -1,30 +1,3 @@
-<?php
-
-namespace Automattic\WooCommerce\Blueprint\ResourceStorages;
-
-/**
- * Interface ResourceStorage
- *
- * ResourceStorage is an abstraction layer for various storages for WordPress files
- * such as plugins and themes. It provides a common interface for downloading
- * the files whether they are stored locally or remotely.
- *
- * @package Automattic\WooCommerce\Blueprint\ResourceStorages
- */
-interface ResourceStorage {
-	/**
-	 * Return supported resource type.
-	 *
-	 * @return string
-	 */
-	public function get_supported_resource(): string;
-
-	/**
-	 * Download the resource.
-	 *
-	 * @param string $slug resource slug.
-	 *
-	 * @return string|null downloaded local path.
-	 */
-	public function download( $slug ): ?string;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:46a03d84d7ebe74171abdafe839d2aaeca4beab563ee1b6c3bde83494439fc5c
+size 721

@@ -1,21 +1,3 @@
-<?php
-/**
- * Admin View: Importer - CSV import progress
- *
- * @package WooCommerce\Admin\Importers
- */
-
-if ( ! defined( 'ABSPATH' ) ) {
-	exit;
-}
-?>
-<div class="wc-progress-form-content woocommerce-importer woocommerce-importer__importing">
-	<header>
-		<span class="spinner is-active"></span>
-		<h2><?php esc_html_e( 'Importing', 'woocommerce' ); ?></h2>
-		<p><?php esc_html_e( 'Your products are now being imported...', 'woocommerce' ); ?></p>
-	</header>
-	<section>
-		<progress class="woocommerce-importer-progress" max="100" value="0"></progress>
-	</section>
-</div>
+version https://git-lfs.github.com/spec/v1
+oid sha256:81342d806ded25df9006b1f13e958bf3a626a35c8c58903b89a394a85b787109
+size 567

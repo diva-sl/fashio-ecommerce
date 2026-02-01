@@ -1,29 +1,3 @@
-<?php
-
-namespace OpenSpout\Writer\Common\Manager;
-
-use OpenSpout\Common\Entity\Cell;
-use OpenSpout\Common\Entity\Style\Style;
-use OpenSpout\Writer\Common\Manager\Style\StyleMerger;
-
-class CellManager
-{
-    /**
-     * @var StyleMerger
-     */
-    protected $styleMerger;
-
-    public function __construct(StyleMerger $styleMerger)
-    {
-        $this->styleMerger = $styleMerger;
-    }
-
-    /**
-     * Merges a Style into a cell's Style.
-     */
-    public function applyStyle(Cell $cell, Style $style)
-    {
-        $mergedStyle = $this->styleMerger->merge($cell->getStyle(), $style);
-        $cell->setStyle($mergedStyle);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:bd853e6bd5fd188ab649a0647ecf19d861008e418e4c154695a5a17b9263c3d0
+size 631

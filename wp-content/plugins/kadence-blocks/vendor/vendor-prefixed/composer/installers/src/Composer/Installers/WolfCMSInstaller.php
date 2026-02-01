@@ -1,16 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Composer\Installers;
-
-class WolfCMSInstaller extends BaseInstaller
-{
-    /** @var array<string, string> */
-    protected $locations = array(
-        'plugin' => 'wolf/plugins/{$name}/',
-    );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:dd35eee9158caf554762c38a02776a787024b8b3152bd228f7fee7a5b8e7f28b
+size 329

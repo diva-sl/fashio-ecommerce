@@ -1,20 +1,3 @@
-<?php
-
-// SPDX-FileCopyrightText: 2004-2023 Ryan Parman, Sam Sneddon, Ryan McCue
-// SPDX-License-Identifier: BSD-3-Clause
-
-declare(strict_types=1);
-
-use SimplePie\Enclosure;
-
-class_exists('SimplePie\Enclosure');
-
-// @trigger_error(sprintf('Using the "SimplePie_Enclosure" class is deprecated since SimplePie 1.7.0, use "SimplePie\Enclosure" instead.'), \E_USER_DEPRECATED);
-
-/** @phpstan-ignore-next-line */
-if (\false) {
-    /** @deprecated since SimplePie 1.7.0, use "SimplePie\Enclosure" instead */
-    class SimplePie_Enclosure extends Enclosure
-    {
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:cd1838dca239c2fbf0600989a1beb2aac2fad1a3cc36b660f5427f09d60806b1
+size 564

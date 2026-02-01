@@ -1,25 +1,3 @@
-<?php
-
-/*
- * This file is part of the Monolog package.
- *
- * (c) Jordi Boggiano <j.boggiano@seld.be>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- */
-
-namespace WPvividMonolog;
-
-class Utils
-{
-    /**
-     * @internal
-     */
-    public static function getClass($object)
-    {
-        $class = \get_class($object);
-
-        return 'c' === $class[0] && 0 === strpos($class, "class@anonymous\0") ? get_parent_class($class).'@anonymous' : $class;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:174585141d8647882cd6ad4704f1d19d04a7331bb75b7cb4bd0528980b5fe694
+size 536

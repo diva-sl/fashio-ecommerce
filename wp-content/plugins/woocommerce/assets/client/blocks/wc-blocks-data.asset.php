@@ -1,1 +1,3 @@
-<?php return array('dependencies' => array('wc-blocks-checkout-events', 'wc-blocks-registry', 'wc-settings', 'wc-types', 'wp-api-fetch', 'wp-data', 'wp-data-controls', 'wp-deprecated', 'wp-dom', 'wp-element', 'wp-hooks', 'wp-html-entities', 'wp-i18n', 'wp-is-shallow-equal', 'wp-notices', 'wp-polyfill', 'wp-url'), 'version' => 'd62ecc40f192d0f05f05');
+version https://git-lfs.github.com/spec/v1
+oid sha256:db970e33234ff66ff47a0904658ba4ed531c04c3d48b1e5b5eeff20117d0e1fe
+size 353

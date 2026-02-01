@@ -1,30 +1,3 @@
-<?php
-
-namespace OpenSpout\Writer\Common\Manager\Style;
-
-use OpenSpout\Common\Entity\Cell;
-use OpenSpout\Common\Entity\Style\Style;
-
-/**
- * Interface StyleHManagernterface.
- */
-interface StyleManagerInterface
-{
-    /**
-     * Registers the given style as a used style.
-     * Duplicate styles won't be registered more than once.
-     *
-     * @param Style $style The style to be registered
-     *
-     * @return Style the registered style, updated with an internal ID
-     */
-    public function registerStyle($style);
-
-    /**
-     * Apply additional styles if the given row needs it.
-     * Typically, set "wrap text" if a cell contains a new line.
-     *
-     * @return PossiblyUpdatedStyle The eventually updated style
-     */
-    public function applyExtraStylesIfNeeded(Cell $cell): PossiblyUpdatedStyle;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:391794c7ebedd0e57345339f6c02b1ab4f819a31ffb2d77ce7885046de0e07d1
+size 813

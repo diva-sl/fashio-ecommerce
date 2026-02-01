@@ -1,16 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Composer\Installers;
-
-class CiviCrmInstaller extends BaseInstaller
-{
-    /** @var array<string, string> */
-    protected $locations = array(
-        'ext'    => 'ext/{$name}/'
-    );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:a2f0ecb9fc36fbafec4bfa3a6ad8b3c1d43d50836a7b2b25271cfd5a71e8c994
+size 319

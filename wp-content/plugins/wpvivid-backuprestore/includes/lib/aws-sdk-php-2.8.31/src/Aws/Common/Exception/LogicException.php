@@ -1,22 +1,3 @@
-<?php
-/**
- * Copyright 2010-2013 Amazon.com, Inc. or its affiliates. All Rights Reserved.
- *
- * Licensed under the Apache License, Version 2.0 (the "License").
- * You may not use this file except in compliance with the License.
- * A copy of the License is located at
- *
- * http://aws.amazon.com/apache2.0
- *
- * or in the "license" file accompanying this file. This file is distributed
- * on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either
- * express or implied. See the License for the specific language governing
- * permissions and limitations under the License.
- */
-
-namespace Aws\Common\Exception;
-
-/**
- * AWS SDK namespaced version of the SPL LogicException.
- */
-class LogicException extends \LogicException implements AwsExceptionInterface {}
+version https://git-lfs.github.com/spec/v1
+oid sha256:46846df6d5ac1c38ac93c4091d46436dd913d7e476ddcb42f10e9de9a18f7ea1
+size 771

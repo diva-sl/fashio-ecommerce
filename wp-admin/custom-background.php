@@ -1,20 +1,3 @@
-<?php
-/**
- * Custom background script.
- *
- * This file is deprecated, use 'wp-admin/includes/class-custom-background.php' instead.
- *
- * @deprecated 5.3.0
- * @package WordPress
- * @subpackage Administration
- */
-
-// Don't load directly.
-if ( ! defined( 'ABSPATH' ) ) {
-	die( '-1' );
-}
-
-_deprecated_file( basename( __FILE__ ), '5.3.0', 'wp-admin/includes/class-custom-background.php' );
-
-/** Custom_Background class */
-require_once ABSPATH . 'wp-admin/includes/class-custom-background.php';
+version https://git-lfs.github.com/spec/v1
+oid sha256:e3519ce6bdc2cf5107ac042c79324b7f2fa60055a5c31836fc1814a6923ce35d
+size 489

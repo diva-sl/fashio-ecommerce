@@ -1,30 +1,3 @@
-<?php
-namespace TypeRocket\Utility\Validators;
-
-use TypeRocket\Utility\Validator;
-
-class UrlValidator extends ValidatorRule
-{
-    public CONST KEY = 'url';
-
-    public function validate(): bool
-    {
-        /**
-         * @var $option
-         * @var $option2
-         * @var $option3
-         * @var $full_name
-         * @var $field_name
-         * @var $value
-         * @var $type
-         * @var Validator $validator
-         */
-        extract($this->args);
-
-        if( ! filter_var($value, FILTER_VALIDATE_URL) ) {
-            $this->error = __("must be at a URL.",'typerocket-domain');
-        }
-
-        return !$this->error;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:eb01a89b59eb704d3f6d23551bd8c8377e1c88e17b95719c22415b81e3af4834
+size 644

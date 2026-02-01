@@ -1,26 +1,3 @@
-<?php
-
-namespace Automattic\WooCommerce\Vendor\Sabberworm\CSS\Value;
-
-use Automattic\WooCommerce\Vendor\Sabberworm\CSS\OutputFormat;
-
-class CalcRuleValueList extends RuleValueList
-{
-    /**
-     * @param int $iLineNo
-     */
-    public function __construct($iLineNo = 0)
-    {
-        parent::__construct(',', $iLineNo);
-    }
-
-    /**
-     * @param OutputFormat|null $oOutputFormat
-     *
-     * @return string
-     */
-    public function render($oOutputFormat)
-    {
-        return $oOutputFormat->implode(' ', $this->aComponents);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:1d9dfe22ad0ab15466ff3bbcb623663167c3b42e86d19105047ac7ddd2b44a1d
+size 542

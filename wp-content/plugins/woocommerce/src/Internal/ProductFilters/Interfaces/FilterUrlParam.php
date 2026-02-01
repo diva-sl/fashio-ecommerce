@@ -1,26 +1,3 @@
-<?php
-declare( strict_types=1 );
-
-namespace Automattic\WooCommerce\Internal\ProductFilters\Interfaces;
-
-/**
- * Interface for filter URL parameters.
- *
- * @internal For exclusive usage of WooCommerce core, backwards compatibility not guaranteed.
- */
-interface FilterUrlParam {
-	/**
-	 * Get the param keys.
-	 *
-	 * @return array
-	 */
-	public function get_param_keys(): array;
-
-	/**
-	 * Get the param.
-	 *
-	 * @param string $type The type of param to get.
-	 * @return array
-	 */
-	public function get_param( string $type ): array;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:dd6f491bf55cee353d9dc9bdcaba573e1105f3367f51a6b6be5c171b9312d7e8
+size 529

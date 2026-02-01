@@ -1,25 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\HttpClient\Exception;
-
-use KadenceWP\KadenceBlocks\Symfony\Contracts\HttpClient\Exception\DecodingExceptionInterface;
-
-/**
- * Thrown by responses' toArray() method when their content cannot be JSON-decoded.
- *
- * @author Nicolas Grekas <p@tchwork.com>
- */
-final class JsonException extends \JsonException implements DecodingExceptionInterface
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:6409968fdf9a2f8b7613f295cddf378c5418b3da8aa9ef339023974b0d91f91a
+size 706

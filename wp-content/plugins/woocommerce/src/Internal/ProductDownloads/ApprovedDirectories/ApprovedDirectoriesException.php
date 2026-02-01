@@ -1,14 +1,3 @@
-<?php
-
-namespace Automattic\WooCommerce\Internal\ProductDownloads\ApprovedDirectories;
-
-use Exception;
-
-/**
- * Encapsulates a problem encountered while an operation relating to approved directories
- * was performed.
- */
-class ApprovedDirectoriesException extends Exception {
-	public const INVALID_URL = 1;
-	public const DB_ERROR    = 2;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5fd9e9ba2c58b876df8944efeaad15a3013df7888de718db8210f5a3d695d86c
+size 339

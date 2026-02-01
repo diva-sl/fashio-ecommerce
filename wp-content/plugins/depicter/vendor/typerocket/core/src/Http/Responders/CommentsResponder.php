@@ -1,31 +1,3 @@
-<?php
-namespace TypeRocket\Http\Responders;
-
-use TypeRocket\Http\Request;
-
-class CommentsResponder extends Responder {
-
-    /**
-     * Respond to comments hook
-     *
-     * Create proper request and run through Kernel
-     *
-     * @param array $args
-     *
-     * @throws \Exception
-     */
-    public function respond( $args ) {
-        $controller = \TypeRocket\Utility\Helper::appNamespace("Controllers\\CommentController");
-        $controller  = apply_filters('typerocket_comments_responder_controller', $controller);
-        $response = \TypeRocket\Http\Response::getFromContainer()->blockFlash();
-
-        $this->handler
-            ->setArgs($args)
-            ->setController([new $controller, 'update'])
-            ->setMiddlewareGroups(['comment']);
-
-        $this->runKernel(new Request, $response, $this->handler);
-
-    }
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:ed1be7cbe1a1b5d1975c2304b6b159275e0a6ce28986ef90e9a09d0f18b5453d
+size 840

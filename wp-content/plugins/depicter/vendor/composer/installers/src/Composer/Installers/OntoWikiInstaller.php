@@ -1,24 +1,3 @@
-<?php
-namespace Composer\Installers;
-
-class OntoWikiInstaller extends BaseInstaller
-{
-    protected $locations = array(
-        'extension' => 'extensions/{$name}/',
-        'theme' => 'extensions/themes/{$name}/',
-        'translation' => 'extensions/translations/{$name}/',
-    );
-
-    /**
-     * Format package name to lower case and remove ".ontowiki" suffix
-     */
-    public function inflectPackageVars($vars)
-    {
-        $vars['name'] = strtolower($vars['name']);
-        $vars['name'] = preg_replace('/.ontowiki$/', '', $vars['name']);
-        $vars['name'] = preg_replace('/-theme$/', '', $vars['name']);
-        $vars['name'] = preg_replace('/-translation$/', '', $vars['name']);
-
-        return $vars;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:db4f360afeefab354f261d0ca7946bee2666f4980e5dcfdb2b0790222c9599be
+size 724

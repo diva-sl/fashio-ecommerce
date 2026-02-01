@@ -1,23 +1,3 @@
-<?php
-/**
- * Title: Landing page for event
- * Slug: twentytwentyfive/page-landing-event
- * Categories: twentytwentyfive_page, featured
- * Keywords: starter
- * Block Types: core/post-content
- * Post Types: page, wp_template
- * Viewport width: 1400
- * Description: A landing page for the event with a hero section, description, FAQs and call to action.
- *
- * @package WordPress
- * @subpackage Twenty_Twenty_Five
- * @since Twenty Twenty-Five 1.0
- */
-
-?>
-
-<!-- wp:pattern {"slug":"twentytwentyfive/hero-full-width-image"} /-->
-<!-- wp:pattern {"slug":"twentytwentyfive/heading-and-paragraph-with-image"} /-->
-<!-- wp:pattern {"slug":"twentytwentyfive/banner-description-images-grid"} /-->
-<!-- wp:pattern {"slug":"twentytwentyfive/text-faqs"} /-->
-<!-- wp:pattern {"slug":"twentytwentyfive/contact-centered-social-link"} /-->
+version https://git-lfs.github.com/spec/v1
+oid sha256:2114cff68d5c040c0a04595b186e9ebdbd92c100ccc55be9d3b18414dc18e1b3
+size 822

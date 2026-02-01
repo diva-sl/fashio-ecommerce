@@ -1,35 +1,3 @@
-<?php
-/**
- * @license GPL-2.0-or-later
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */ declare( strict_types=1 );
-
-namespace KadenceWP\KadenceBlocks\StellarWP\Uplink\Resources\Filters;
-
-use Countable;
-use FilterIterator;
-use KadenceWP\KadenceBlocks\StellarWP\Uplink\Resources\Service;
-
-/**
- * @method Service current()
- */
-class Service_FilterIterator extends FilterIterator implements Countable {
-
-	/**
-	 * @inheritDoc
-	 */
-	public function accept(): bool {
-		$resource = $this->getInnerIterator()->current();
-
-		return 'service' === $resource->get_type();
-	}
-
-	/**
-	 * @inheritDoc
-	 */
-	public function count() : int {
-		return iterator_count( $this );
-	}
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d9375bdf3863dd532686649c1df7561892a5d470a11d0794ec1ea66dafac264f
+size 686

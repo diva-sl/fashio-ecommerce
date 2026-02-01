@@ -1,25 +1,3 @@
-<?php
-namespace WPvividGuzzleHttp\Promise;
-
-interface TaskQueueInterface
-{
-    /**
-     * Returns true if the queue is empty.
-     *
-     * @return bool
-     */
-    public function isEmpty();
-
-    /**
-     * Adds a task to the queue that will be executed the next time run is
-     * called.
-     *
-     * @param callable $task
-     */
-    public function add(callable $task);
-
-    /**
-     * Execute all of the pending task in the queue.
-     */
-    public function run();
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:f35e21fe8210dc8742facaaa8280ff1ae6140c434fc10642c4d0f9b623df0412
+size 475

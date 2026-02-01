@@ -1,16 +1,3 @@
-<?php
-namespace Composer\Installers;
-
-/**
- * Class DolibarrInstaller
- *
- * @package Composer\Installers
- * @author  Raphaël Doursenaud <rdoursenaud@gpcsolutions.fr>
- */
-class DolibarrInstaller extends BaseInstaller
-{
-    //TODO: Add support for scripts and themes
-    protected $locations = array(
-        'module' => 'htdocs/custom/{$name}/',
-    );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:a1e1ce7068e6ba8c1d11786a3d9a63eb25751af9dafa609774e5fb25b86f975f
+size 354

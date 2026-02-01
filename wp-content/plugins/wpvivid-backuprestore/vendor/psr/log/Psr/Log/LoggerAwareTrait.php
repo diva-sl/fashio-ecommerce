@@ -1,26 +1,3 @@
-<?php
-
-namespace WPvividPsr\Log;
-
-/**
- * Basic Implementation of LoggerAwareInterface.
- */
-trait LoggerAwareTrait
-{
-    /**
-     * The logger instance.
-     *
-     * @var LoggerInterface
-     */
-    protected $logger;
-
-    /**
-     * Sets a logger.
-     *
-     * @param LoggerInterface $logger
-     */
-    public function setLogger(LoggerInterface $logger)
-    {
-        $this->logger = $logger;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5643a9cdd2b43ad3bfc6ccf1c69e5fb4ab08214d64145234eb4e72a0e51fd512
+size 404

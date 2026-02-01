@@ -1,31 +1,3 @@
-<?php
-/**
- * @package   WPEmerge
- * @author    Atanas Angelov <hi@atanas.dev>
- * @copyright 2017-2019 Atanas Angelov
- * @license   https://www.gnu.org/licenses/gpl-2.0.html GPL-2.0
- * @link      https://wpemerge.com/
- */
-
-namespace WPEmerge\View;
-
-/**
- * Interface that view finders must implement.
- */
-interface ViewFinderInterface {
-	/**
-	 * Check if a view exists.
-	 *
-	 * @param  string  $view
-	 * @return boolean
-	 */
-	public function exists( $view );
-
-	/**
-	 * Return a canonical string representation of the view name.
-	 *
-	 * @param  string $view
-	 * @return string
-	 */
-	public function canonical( $view );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:6c248394f899f8654ce5f899192ffbf5ea4c381116d8abea5a9f43a2cdef2d91
+size 618

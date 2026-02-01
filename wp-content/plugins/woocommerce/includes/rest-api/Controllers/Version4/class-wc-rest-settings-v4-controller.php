@@ -1,32 +1,3 @@
-<?php
-/**
- * REST API Settings V4 controller.
- *
- * This controller extends the V3 Options settings controller to make all V3 Options settings endpoints
- * available under the V4 namespace.
- *
- * @package WooCommerce\RestApi
- * @since   8.6.0
- */
-
-declare(strict_types=1);
-
-if ( ! defined( 'ABSPATH' ) ) {
-	exit;
-}
-
-/**
- * REST API Settings V4 controller class.
- *
- * @package WooCommerce\RestApi
- * @extends WC_REST_Setting_Options_Controller
- */
-class WC_REST_Settings_V4_Controller extends WC_REST_Setting_Options_Controller {
-
-	/**
-	 * Endpoint namespace.
-	 *
-	 * @var string
-	 */
-	protected $namespace = 'wc/v4';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:79c34758c0898c6e42b4340b955523155a91aa64667086a75b7c54cdcd8c49c0
+size 620

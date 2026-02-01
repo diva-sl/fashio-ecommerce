@@ -1,20 +1,3 @@
-<?php
-declare( strict_types = 1 );
-
-// Exit if accessed directly.
-defined( 'ABSPATH' ) || exit;
-
-// This will be the main plugin file after moving the legacy reports to a separate plugin.
-
-if ( ! function_exists( 'woocommerce_legacy_reports_init' ) ) {
-	/**
-	 * Initialize the WooCommerce legacy reports.
-	 */
-	function woocommerce_legacy_reports_init() {
-		require_once __DIR__ . '/class-wc-admin-reports.php';
-
-		WC_Admin_Reports::register_hook_handlers();
-	}
-
-	add_action( 'woocommerce_init', 'woocommerce_legacy_reports_init' );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d96bf265634d41ba4a7884d339c5f3a9e4873d72198e9f7a91e40af01ae1da30
+size 535

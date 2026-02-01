@@ -1,33 +1,3 @@
-<?php
-/**
- * @license GPL-2.0-only
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */ declare(strict_types=1);
-
-namespace KadenceWP\KadenceBlocks\StellarWP\ProphecyMonorepo\Container\Contracts;
-
-interface Providable
-{
-	/**
-	 * Registers bindings in the container.
-	 */
-	public function register(): void;
-
-	/**
-	 * Whether the service provider will be a deferred one or not.
-	 */
-	public function isDeferred(): bool;
-
-	/**
-	 * Returns an array of the class or interfaces bound and provided by the service provider.
-	 *
-	 * @return string[] A list of fully-qualified implementations provided by the service provider.
-	 */
-	public function provides(): array;
-
-	/**
-	 * Binds and sets up implementations at boot time.
-	 */
-	public function boot(): void;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:2318597ef7ee1a17c2327f276e672cefc1522005dc6c6d5bbad77bd1a94075cb
+size 774

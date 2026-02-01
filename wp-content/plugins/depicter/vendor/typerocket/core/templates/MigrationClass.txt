@@ -1,15 +1,3 @@
-<?php
-use TypeRocket\Database\Migration;
-
-return new class($wpdb) extends Migration
-{
-    public function up()
-    {
-
-    }
-
-    public function down()
-    {
-
-    }
-};
+version https://git-lfs.github.com/spec/v1
+oid sha256:584ca02246419a3771821343f1f5d36d1708c3588107a0eff1f087110d96d224
+size 167

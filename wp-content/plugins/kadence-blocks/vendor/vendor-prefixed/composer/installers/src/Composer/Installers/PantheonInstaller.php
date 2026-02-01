@@ -1,17 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Composer\Installers;
-
-class PantheonInstaller extends BaseInstaller
-{
-    /** @var array<string, string> */
-    protected $locations = array(
-        'script' => 'web/private/scripts/quicksilver/{$name}',
-        'module' => 'web/private/scripts/quicksilver/{$name}',
-    );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:b13050c028f405dcbb06e0c33820772edc702a173a401dbf7da0940807397912
+size 411

@@ -1,23 +1,3 @@
-<?php
-/**
- * @license GPL-2.0-or-later
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-namespace KadenceWP\KadenceBlocks\enshrined\svgSanitize\data;
-
-/**
- * Class AttributeInterface
- *
- * @package KadenceWP\KadenceBlocks\enshrined\svgSanitize\data
- */
-interface AttributeInterface
-{
-
-    /**
-     * Returns an array of attributes
-     *
-     * @return array
-     */
-    public static function getAttributes();
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:53fbfc50ad737c24770142819eb633e49a5a19fb601af305f1d9e998f0ee5184
+size 437

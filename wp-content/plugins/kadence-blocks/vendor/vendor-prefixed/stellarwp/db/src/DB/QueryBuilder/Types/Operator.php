@@ -1,29 +1,3 @@
-<?php
-/**
- * @license GPL-2.0
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\StellarWP\DB\QueryBuilder\Types;
-
-/**
- * @since 1.0.0
- */
-class Operator extends Type {
-	// _AND and _OR constants are prefixed with underscore to be compatible with PHP 5.6
-	const _AND = 'AND';
-	const _OR = 'OR';
-	const ON = 'ON';
-	const BETWEEN = 'BETWEEN';
-	const NOTBETWEEN = 'NOT BETWEEN';
-	const EXISTS = 'EXISTS';
-	const NOTEXISTS = 'NOT EXISTS';
-	const IN = 'IN';
-	const NOTIN = 'NOT IN';
-	const LIKE = 'LIKE';
-	const NOTLIKE = 'NOT LIKE';
-	const NOT = 'NOT';
-	const ISNULL = 'IS NULL';
-	const NOTNULL = 'IS NOT NULL';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:867c8576815c87a8f96e958bac8be5d14bde798ef541ffaa6a6e158aa0a3a250
+size 667

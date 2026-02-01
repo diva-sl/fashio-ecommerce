@@ -1,9 +1,3 @@
-<?php
-namespace Automattic\WooCommerce\StoreApi\Exceptions;
-
-/**
- * TooManyInCartException class.
- *
- * This exception is thrown when more than one of a product that can only be purchased individually is in a cart.
- */
-class TooManyInCartException extends StockAvailabilityException {}
+version https://git-lfs.github.com/spec/v1
+oid sha256:80e899edf8ee555cafdb62d4b35a683a9407febfda75c2d2b8c38448f2dabb9f
+size 286

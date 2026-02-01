@@ -1,16 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- */
-
-if (\PHP_VERSION_ID < 80000) {
-    class EmailEditorVendor_ValueError extends Error
-    {
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:fa81c546e0a9dbd965ad2a3e20af3e1fea3845022e8b8f7a41be1157dce0fda9
+size 336

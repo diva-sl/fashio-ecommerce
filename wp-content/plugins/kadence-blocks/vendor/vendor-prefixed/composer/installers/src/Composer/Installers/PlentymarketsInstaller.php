@@ -1,33 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Composer\Installers;
-
-class PlentymarketsInstaller extends BaseInstaller
-{
-    /** @var array<string, string> */
-    protected $locations = array(
-        'plugin'   => '{$name}/'
-    );
-
-    /**
-     * Remove hyphen, "plugin" and format to camelcase
-     */
-    public function inflectPackageVars(array $vars): array
-    {
-        $nameBits = explode("-", $vars['name']);
-        foreach ($nameBits as $key => $name) {
-            $nameBits[$key] = ucfirst($name);
-            if (strcasecmp($name, "Plugin") == 0) {
-                unset($nameBits[$key]);
-            }
-        }
-        $vars['name'] = implode('', $nameBits);
-
-        return $vars;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:c83bcbe96c0cf66ab415e10e52380cd152fad7da384bd194026c6ca1f3d9e915
+size 795

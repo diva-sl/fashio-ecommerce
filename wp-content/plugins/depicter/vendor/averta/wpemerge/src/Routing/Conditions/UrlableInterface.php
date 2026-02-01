@@ -1,23 +1,3 @@
-<?php
-/**
- * @package   WPEmerge
- * @author    Atanas Angelov <hi@atanas.dev>
- * @copyright 2017-2019 Atanas Angelov
- * @license   https://www.gnu.org/licenses/gpl-2.0.html GPL-2.0
- * @link      https://wpemerge.com/
- */
-
-namespace WPEmerge\Routing\Conditions;
-
-/**
- * Interface signifying that an object can be converted to a URL.
- */
-interface UrlableInterface {
-	/**
-	 * Convert to URL.
-	 *
-	 * @param  array  $arguments
-	 * @return string
-	 */
-	public function toUrl( $arguments = [] );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:0666814e41d89fce9278f3e303ee93718ea30a7dfa94f6f72c20493c2af3e241
+size 493

@@ -1,30 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Composer\Installers;
-
-class DrupalInstaller extends BaseInstaller
-{
-    /** @var array<string, string> */
-    protected $locations = array(
-        'core'             => 'core/',
-        'module'           => 'modules/{$name}/',
-        'theme'            => 'themes/{$name}/',
-        'library'          => 'libraries/{$name}/',
-        'profile'          => 'profiles/{$name}/',
-        'database-driver'  => 'drivers/lib/Drupal/Driver/Database/{$name}/',
-        'drush'            => 'drush/{$name}/',
-        'custom-theme'     => 'themes/custom/{$name}/',
-        'custom-module'    => 'modules/custom/{$name}/',
-        'custom-profile'   => 'profiles/custom/{$name}/',
-        'drupal-multisite' => 'sites/{$name}/',
-        'console'          => 'console/{$name}/',
-        'console-language' => 'console/language/{$name}/',
-        'config'           => 'config/sync/',
-        'recipe'           => 'recipes/{$name}',
-    );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:e91d6552d3027ee171b05d5260a96c4ca0158253ed35aa7b7f463e199526fdfa
+size 1072

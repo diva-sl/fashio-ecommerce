@@ -1,29 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */ declare(strict_types=1);
-
-/*
- * This file is part of the Monolog package.
- *
- * (c) Jordi Boggiano <j.boggiano@seld.be>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- */
-
-namespace KadenceWP\KadenceBlocks\Monolog\Handler;
-
-trait WebRequestRecognizerTrait
-{
-    /**
-     * Checks if PHP's serving a web request
-     * @return bool
-     */
-    protected function isWebRequest(): bool
-    {
-        return 'cli' !== \PHP_SAPI && 'phpdbg' !== \PHP_SAPI;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:fe9374547d813b248a2cedf9b2034f0d3f54b8c99d5e929d77bdc6d1e0ee5da8
+size 641

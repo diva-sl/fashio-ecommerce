@@ -1,17 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Composer\Installers;
-
-class Redaxo5Installer extends BaseInstaller
-{
-    /** @var array<string, string> */
-    protected $locations = array(
-        'addon'          => 'redaxo/src/addons/{$name}/',
-        'bestyle-plugin' => 'redaxo/src/addons/be_style/plugins/{$name}/'
-    );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:31f94398854e86d57a3deb3ea1a564dabac59e124451345dfa340f56b4eac616
+size 416

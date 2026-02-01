@@ -1,27 +1,3 @@
-<?php
-/**
- * REST API Product Tags controller
- *
- * Handles requests to the products/tags endpoint.
- *
- * @package WooCommerce\RestApi
- * @since   2.6.0
- */
-
-defined( 'ABSPATH' ) || exit;
-
-/**
- * REST API Product Tags controller class.
- *
- * @package WooCommerce\RestApi
- * @extends WC_REST_Product_Tags_V1_Controller
- */
-class WC_REST_Product_Tags_V2_Controller extends WC_REST_Product_Tags_V1_Controller {
-
-	/**
-	 * Endpoint namespace.
-	 *
-	 * @var string
-	 */
-	protected $namespace = 'wc/v2';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:c40ee5d4f5edae856338f8526f68d243638a92ac7b3c25679914e2f618973ab7
+size 498

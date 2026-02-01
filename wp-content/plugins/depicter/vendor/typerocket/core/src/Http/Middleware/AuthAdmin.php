@@ -1,24 +1,3 @@
-<?php
-namespace TypeRocket\Http\Middleware;
-
-use TypeRocket\Exceptions\HttpError;
-
-/**
- * Class AuthAdmin
- *
- * Authenticate user as administrator and if the user is not
- * invalidate the response.
- *
- * @package TypeRocket\Http\Middleware
- */
-class AuthAdmin extends Middleware
-{
-    public function handle() {
-
-        if ( ! current_user_can('administrator') ) {
-            HttpError::abort(401);
-        }
-
-        $this->next->handle();
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:6488d18603f52e540f33d78eca57343e7dda601fe21fc1706b457adc9799c5df
+size 450

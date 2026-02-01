@@ -1,36 +1,3 @@
-<?php
-/**
- * Provider for order-related queries and operations.
- */
-
-namespace Automattic\WooCommerce\Admin\RemoteSpecs\RuleProcessors;
-
-defined( 'ABSPATH' ) || exit;
-
-/**
- * Provider for order-related queries and operations.
- */
-class OrdersProvider {
-	/**
-	 * Allowed order statuses for calculating milestones.
-	 *
-	 * @var array
-	 */
-	protected $allowed_statuses = array(
-		'pending',
-		'processing',
-		'completed',
-	);
-
-	/**
-	 * Returns the number of orders.
-	 *
-	 * @return integer The number of orders.
-	 */
-	public function get_order_count() {
-		$status_counts = array_map( 'wc_orders_count', $this->allowed_statuses );
-		$orders_count  = array_sum( $status_counts );
-
-		return $orders_count;
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:1e4680c60946a4836bb15bf9571f26f309f004f558c3d299a6cdea06276546ef
+size 705

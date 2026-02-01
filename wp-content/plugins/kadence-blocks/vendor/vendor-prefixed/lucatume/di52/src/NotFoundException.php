@@ -1,22 +1,3 @@
-<?php
-/**
- * An exception used to signal no binding was found for container ID.
- *
- * @package lucatume\DI52
- *
- * @license GPL-3.0
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\lucatume\DI52;
-
-use KadenceWP\KadenceBlocks\Psr\Container\NotFoundExceptionInterface;
-
-/**
- * Class NotFoundException
- *
- * @package lucatume\DI52
- */
-class NotFoundException extends ContainerException implements NotFoundExceptionInterface
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:cac4df71a6be27271931e84269f9500eb4d9fc9c75e3a2287a6ed3658d6b94fe
+size 481

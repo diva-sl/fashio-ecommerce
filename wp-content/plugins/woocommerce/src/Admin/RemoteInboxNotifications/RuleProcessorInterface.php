@@ -1,36 +1,3 @@
-<?php
-/**
- * Interface for a rule processor.
- *
- * @deprecated 9.4.0 Use \Automattic\WooCommerce\Admin\RemoteSpecs\RuleProcessors\RuleProcessorInterface instead.
- */
-
-namespace Automattic\WooCommerce\Admin\RemoteInboxNotifications;
-
-defined( 'ABSPATH' ) || exit;
-
-/**
- * Rule processor interface
- *
- * @deprecated 9.4.0 Use \Automattic\WooCommerce\Admin\RemoteSpecs\RuleProcessors\RuleProcessorInterface instead.
- */
-interface RuleProcessorInterface {
-	/**
-	 * Processes a rule, returning the boolean result of the processing.
-	 *
-	 * @param object $rule         The rule to process.
-	 * @param object $stored_state Stored state.
-	 *
-	 * @return bool The result of the processing.
-	 */
-	public function process( $rule, $stored_state );
-
-	/**
-	 * Validates the rule.
-	 *
-	 * @param object $rule The rule to validate.
-	 *
-	 * @return bool Pass/fail.
-	 */
-	public function validate( $rule );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:8588e6f3c5757ab044ebba753db7a64942d01ff9383c31746cc76cc4d0a2cfd0
+size 891

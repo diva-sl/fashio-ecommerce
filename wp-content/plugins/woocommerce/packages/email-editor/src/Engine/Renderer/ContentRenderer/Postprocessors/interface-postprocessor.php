@@ -1,22 +1,3 @@
-<?php
-/**
- * This file is part of the WooCommerce Email Editor package
- *
- * @package Automattic\WooCommerce\EmailEditor
- */
-
-declare(strict_types = 1);
-namespace Automattic\WooCommerce\EmailEditor\Engine\Renderer\ContentRenderer\Postprocessors;
-
-/**
- * Interface for postprocessors.
- */
-interface Postprocessor {
-	/**
-	 * Postprocess the HTML.
-	 *
-	 * @param string $html HTML to postprocess.
-	 * @return string
-	 */
-	public function postprocess( string $html ): string;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:9dc412007fe89732ae8b3857b80b6b739bd39958a3194cfedd6c779a4c318cda
+size 474

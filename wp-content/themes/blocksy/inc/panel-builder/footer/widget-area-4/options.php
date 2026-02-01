@@ -1,11 +1,3 @@
-<?php
-
-$options = blocksy_get_options(
-	get_template_directory() . '/inc/panel-builder/footer/widget-area-1/options.php',
-	[
-		'sidebarId' => 'ct-footer-sidebar-4'
-	],
-	false
-);
-
-
+version https://git-lfs.github.com/spec/v1
+oid sha256:d9db4d81655df1798dae3d557b41bb4e9804127a1aaa6dcb2e44d04ce209bc30
+size 180

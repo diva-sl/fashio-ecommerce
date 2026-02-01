@@ -1,10 +1,3 @@
-<?php
-namespace {{namespace}};
-
-use {{app}}\Models\{{model}};
-use TypeRocket\Controllers\WPTermController;
-
-class {{controller}} extends WPTermController
-{
-    protected $modelClass = {{mc}}::class;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:bccf03a43aab2a297911c1269fb52b44af173fc41edbaadafaef9968ad2a4a64
+size 200

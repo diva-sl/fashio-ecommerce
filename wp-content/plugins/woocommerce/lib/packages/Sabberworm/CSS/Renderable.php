@@ -1,25 +1,3 @@
-<?php
-
-namespace Automattic\WooCommerce\Vendor\Sabberworm\CSS;
-
-interface Renderable
-{
-    /**
-     * @return string
-     *
-     * @deprecated in V8.8.0, will be removed in V9.0.0. Use `render` instead.
-     */
-    public function __toString();
-
-    /**
-     * @param OutputFormat|null $oOutputFormat
-     *
-     * @return string
-     */
-    public function render($oOutputFormat);
-
-    /**
-     * @return int
-     */
-    public function getLineNo();
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:366faca7acfdf6d58a42d4b384cfb1d88b6333877b922f48a7a27ba76b2da5f5
+size 453

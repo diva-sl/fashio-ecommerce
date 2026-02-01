@@ -1,26 +1,3 @@
-<?php
-/**
- * Title: Blogging search template
- * Slug: twentytwentyfour/template-search-blogging
- * Template Types: search
- * Viewport width: 1400
- * Inserter: no
- */
-?>
-
-<!-- wp:template-part {"slug":"header","area":"header","tagName":"header"} /-->
-
-<!-- wp:group {"tagName":"main","style":{"spacing":{"blockGap":"0","margin":{"top":"0"}}},"layout":{"type":"constrained"}} -->
-<main class="wp-block-group" style="margin-top:0">
-	<!-- wp:group {"layout":{"type":"default"}} -->
-	<div class="wp-block-group">
-		<!-- wp:query-title {"type":"search","style":{"typography":{"lineHeight":"1"},"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|30"}}}} /-->
-		<!-- wp:pattern {"slug":"twentytwentyfour/hidden-search"} /-->
-	</div>
-	<!-- /wp:group -->
-
-	<!-- wp:pattern {"slug":"twentytwentyfour/posts-1-col"} /-->
-</main>
-<!-- /wp:group -->
-
-<!-- wp:template-part {"slug":"footer","area":"footer","tagName":"footer"} /-->
+version https://git-lfs.github.com/spec/v1
+oid sha256:f422ff850853d71c861fbb751311c5dffcd5bcde1b67377b091bdda913fa450d
+size 946

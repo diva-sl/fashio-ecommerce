@@ -1,19 +1,3 @@
-<?php
-
-// SPDX-FileCopyrightText: 2004-2023 Ryan Parman, Sam Sneddon, Ryan McCue
-// SPDX-License-Identifier: BSD-3-Clause
-
-declare(strict_types=1);
-
-namespace SimplePie\HTTP;
-
-use SimplePie\Exception as SimplePieException;
-
-/**
- * Client exception class
- *
- * @internal
- */
-final class ClientException extends SimplePieException
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:0eed18f70db77df7c10d07ff9b2c743b1e95031d7b23dfc377a75c8a2e40090a
+size 333

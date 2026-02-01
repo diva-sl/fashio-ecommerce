@@ -1,27 +1,3 @@
-<?php
-
-namespace FluentForm\Database;
-
-use FluentForm\Database\Migrations\Logs;
-use FluentForm\Database\Migrations\Forms;
-use FluentForm\Database\Migrations\FormMeta;
-use FluentForm\Database\Migrations\Submissions;
-use FluentForm\Database\Migrations\FormAnalytics;
-use FluentForm\Database\Migrations\SubmissionMeta;
-use FluentForm\Database\Migrations\ScheduledActions;
-use FluentForm\Database\Migrations\SubmissionDetails;
-
-class DBMigrator
-{
-    public static function run($network_wide = false)
-    {
-        Forms::migrate();
-        FormMeta::migrate();
-        Submissions::migrate(true);
-        SubmissionMeta::migrate();
-        FormAnalytics::migrate();
-        SubmissionDetails::migrate();
-        Logs::migrate();
-        ScheduledActions::migrate();
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:b1919535187cd075c1fff564c82c6edc1c0d4638b0a67cc8e523eabb5449ee9b
+size 771

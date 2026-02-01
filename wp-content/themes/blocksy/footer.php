@@ -1,31 +1,3 @@
-<?php
-/**
- * The template for displaying the footer
- *
- * Contains the closing of the #content div and all content after.
- *
- * @link https://developer.wordpress.org/themes/basics/template-files/#template-partials
- *
- * @package Blocksy
- */
-
-blocksy_after_current_template();
-do_action('blocksy:content:bottom');
-
-?>
-	</main>
-
-	<?php
-		do_action('blocksy:content:after');
-		do_action('blocksy:footer:before');
-
-		blocksy_output_footer();
-
-		do_action('blocksy:footer:after');
-	?>
-</div>
-
-<?php wp_footer(); ?>
-
-</body>
-</html>
+version https://git-lfs.github.com/spec/v1
+oid sha256:2b7593b87109217ad368d454953ca3155f9efd1505aeafc8696ea5590379113d
+size 527

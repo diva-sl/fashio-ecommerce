@@ -1,6 +1,3 @@
-<?php defined( 'ABSPATH' ) or exit(); ?>
-
-<div class="wrap">
-	<h1><?php _e( 'Looking for the WooCommerce Helper?', 'woocommerce' ); ?></h1>
-	<p><?php printf( __( 'We\'ve made things simpler and easier to manage moving forward. From now on you can manage all your WooCommerce purchases directly from the Extensions menu within the WooCommerce plugin itself. <a href="%s">View and manage</a> your extensions now.', 'woocommerce' ), esc_url( $helper_url ) ); ?></p>
-</div>
+version https://git-lfs.github.com/spec/v1
+oid sha256:75d21aab147c0f7f75a098c91fbaf3e87d7f4b45851312a5d1957e6a5aadeb83
+size 470

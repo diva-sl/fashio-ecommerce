@@ -1,14 +1,3 @@
-<?php
-namespace Automattic\WooCommerce\Blocks\BlockTypes;
-
-/**
- * CheckoutOrderSummaryFeeBlock class.
- */
-class CheckoutOrderSummaryFeeBlock extends AbstractInnerBlock {
-	/**
-	 * Block name.
-	 *
-	 * @var string
-	 */
-	protected $block_name = 'checkout-order-summary-fee-block';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:7cd9b657cc23347721b612bf47e5f91c6ab525afab20c03d18f60a1fea1ad4e5
+size 279

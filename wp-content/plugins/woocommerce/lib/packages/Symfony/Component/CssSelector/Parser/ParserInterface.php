@@ -1,34 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- */
-
-namespace Automattic\WooCommerce\Vendor\Symfony\Component\CssSelector\Parser;
-
-use Automattic\WooCommerce\Vendor\Symfony\Component\CssSelector\Node\SelectorNode;
-
-/**
- * CSS selector parser interface.
- *
- * This component is a port of the Python cssselect library,
- * which is copyright Ian Bicking, @see https://github.com/SimonSapin/cssselect.
- *
- * @author Jean-François Simon <jeanfrancois.simon@sensiolabs.com>
- *
- * @internal
- */
-interface ParserInterface
-{
-    /**
-     * Parses given selector source into an array of tokens.
-     *
-     * @return SelectorNode[]
-     */
-    public function parse(string $source): array;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5fd90f7181c71dc9f4481f89f37b4ce65b204d4e33b4b59343dce43c353809f9
+size 869

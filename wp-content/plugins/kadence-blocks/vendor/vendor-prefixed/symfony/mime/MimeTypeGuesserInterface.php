@@ -1,35 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\Mime;
-
-/**
- * Guesses the MIME type of a file.
- *
- * @author Fabien Potencier <fabien@symfony.com>
- */
-interface MimeTypeGuesserInterface
-{
-    /**
-     * Returns true if this guesser is supported.
-     */
-    public function isGuesserSupported(): bool;
-
-    /**
-     * Guesses the MIME type of the file with the given path.
-     *
-     * @throws \LogicException           If the guesser is not supported
-     * @throws \InvalidArgumentException If the file does not exist or is not readable
-     */
-    public function guessMimeType(string $path): ?string;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:479411504917c0aab131b9a82a3db71ad8b01bcbc739c821de95b0de875a1b76
+size 919

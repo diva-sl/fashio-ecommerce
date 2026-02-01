@@ -1,17 +1,3 @@
-<?php
-/**
- * @license BSD-3-Clause
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-declare(strict_types=1);
-
-namespace KadenceWP\KadenceBlocks\Dotenv\Exception;
-
-use InvalidArgumentException;
-
-final class InvalidPathException extends InvalidArgumentException implements ExceptionInterface
-{
-    //
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:301cd1134a03b5e6fcde592aa41dbc236a674705ab5867b7fd8953949a61b686
+size 326

@@ -1,18 +1,3 @@
-<?php
-
-namespace WPvividPsr\Log;
-
-/**
- * Describes log levels.
- */
-class LogLevel
-{
-    const EMERGENCY = 'emergency';
-    const ALERT     = 'alert';
-    const CRITICAL  = 'critical';
-    const ERROR     = 'error';
-    const WARNING   = 'warning';
-    const NOTICE    = 'notice';
-    const INFO      = 'info';
-    const DEBUG     = 'debug';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d3ac50843be17642bc7617a214682d39e7c00a437b8ddb9b70e6a8c4956b16dd
+size 343

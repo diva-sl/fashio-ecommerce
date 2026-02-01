@@ -1,28 +1,3 @@
-<?php
-
-namespace FluentForm\App\Services\Settings;
-
-class Validator
-{
-    /**
-     * Centralized validator for all the settings data.
-     *
-     * @param $key
-     * @param array $data
-     */
-    public static function validate($key, $data = [])
-    {
-        $key = ucwords($key);
-
-        $class = '\FluentForm\App\Services\Settings\Validator\\' . $key;
-
-        if (class_exists($class)) {
-            /**
-             * Validator class
-             *
-             * @var $class \FluentForm\App\Services\Settings\Validator\Validate
-             */
-            $class::validate($data);
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:56a8a127f462ecd128e82012748e188a4cdbc570cde176d89ffeae548af7bc68
+size 608

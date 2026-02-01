@@ -1,16 +1,3 @@
-<?php
-/**
- * WP_Exception class
- *
- * @package WordPress
- * @since 6.7.0
- */
-
-/**
- * Core base Exception class.
- *
- * Future, more specific, Exceptions should always extend this base class.
- *
- * @since 6.7.0
- */
-class WP_Exception extends Exception {}
+version https://git-lfs.github.com/spec/v1
+oid sha256:dc952b0d42f31798c84d0bd37b68beff7e8e66c3d88ee94d5d5d206a342fa6ef
+size 253

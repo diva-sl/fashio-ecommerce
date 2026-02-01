@@ -1,33 +1,3 @@
-<?php
-declare(strict_types=1);
-namespace Automattic\WooCommerce\StoreApi\Routes\V1\Agentic\Enums;
-
-/**
- * Session keys used in Agentic Checkout.
- */
-class SessionKey {
-	/**
-	 * Chosen shipping methods. This is not specific to Agentic Checkout.
-	 */
-	const CHOSEN_SHIPPING_METHODS = 'chosen_shipping_methods';
-
-	/**
-	 * Agentic session ID stored in WC session.
-	 */
-	const AGENTIC_CHECKOUT_SESSION_ID = 'agentic_checkout_session_id';
-
-	/**
-	 * Completed order ID.
-	 */
-	const AGENTIC_CHECKOUT_COMPLETED_ORDER_ID = 'agentic_checkout_completed_order_id';
-
-	/**
-	 * Whether payment is in progress.
-	 */
-	const AGENTIC_CHECKOUT_PAYMENT_IN_PROGRESS = 'agentic_checkout_payment_in_progress';
-
-	/**
-	 * Provider ID that authenticated the request.
-	 */
-	const AGENTIC_CHECKOUT_PROVIDER_ID = 'agentic_checkout_provider_id';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:0f1e0d1a20a5b8bea756af08a59f2d790dad02fed8cceb160fac04cbdef04f8a
+size 816

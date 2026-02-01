@@ -1,26 +1,3 @@
-<?php
-/**
- * This file is part of the WooCommerce Email Editor package
- *
- * @package Automattic\WooCommerce\EmailEditor
- */
-
-declare( strict_types = 1 );
-namespace Automattic\WooCommerce\EmailEditor\Validator\Schema;
-
-use Automattic\WooCommerce\EmailEditor\Validator\Schema;
-
-/**
- * Represents a schema for a boolean.
- * See: https://developer.wordpress.org/rest-api/extending-the-rest-api/schema/#primitive-types
- */
-class Boolean_Schema extends Schema {
-	/**
-	 * Schema definition.
-	 *
-	 * @var array
-	 */
-	protected $schema = array(
-		'type' => 'boolean',
-	);
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:9cbaa44a0386ef167bbcdd770f495775d2912b88cda53bd2ebb21e9990ce63ce
+size 566

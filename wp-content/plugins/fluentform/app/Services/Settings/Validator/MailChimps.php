@@ -1,27 +1,3 @@
-<?php
-
-namespace FluentForm\App\Services\Settings\Validator;
-
-class MailChimps extends Validate
-{
-    /**
-     * Produce the necessary validation rules and corresponding messages
-     *
-     * @return array
-     */
-    public static function validations()
-    {
-        return [
-            [
-                'name'              => 'required',
-                'list'              => 'required',
-                'fieldEmailAddress' => 'required',
-            ],
-            [
-                'name.required'              => 'The Name field is required.',
-                'list.required'              => 'The Mailchimp List field is required.',
-                'fieldEmailAddress.required' => 'The Email Address field is required.',
-            ],
-        ];
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:8ca750456944cb6d0f5219e6f61c9377dc58a02c96441845097e35ad60d5bca1
+size 765

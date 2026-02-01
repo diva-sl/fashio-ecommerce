@@ -1,17 +1,3 @@
-<?php declare( strict_types=1 );
-
-namespace KadenceWP\KadenceBlocks\Asset;
-
-use KadenceWP\KadenceBlocks\StellarWP\ProphecyMonorepo\Container\Contracts\Provider;
-
-final class Asset_Provider extends Provider {
-
-	/**
-	 * @inheritDoc
-	 */
-	public function register(): void {
-		$this->container->when( Asset::class )
-						->needs( '$plugin_url' )
-						->give( static fn(): string => KADENCE_BLOCKS_URL );
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d025f385b9e4f5a1c97389631e19a4b79a5ec0f46699d3561819332aba2d07a4
+size 407

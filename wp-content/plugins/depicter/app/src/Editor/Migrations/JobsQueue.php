@@ -1,28 +1,3 @@
-<?php
-namespace Depicter\Editor\Migrations;
-
-
-class JobsQueue
-{
-
-	public function migrate(){
-		$jobsList = \Depicter::storage()->filesystem()->scan(__DIR__);
-
-		$latestExecutedJob = \Depicter::options()->get('last_document_migration', 0 );
-		if ( $jobsList ) {
-			foreach( $jobsList as $key => $job ) {
-				if ( $job['name'] == 'JobsQueue.php' ) {
-					continue;
-				}
-	
-				$jobName = basename( $job['name'], '.php');
-				$jobVersion = str_replace( 'Version', '', $jobName );
-				if ( $jobVersion > $latestExecutedJob ) {
-					$jobClassName = "Depicter\Editor\Migrations\\" . $jobName;
-					( new $jobClassName() )->up();
-					\Depicter::options()->set( 'last_document_migration', $jobVersion );
-				}
-			}
-		}
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:c6ad8c67d85ec76953c17d63120ddbbd3a46d0aadb9a79c16a28c17cd9db6d4c
+size 745

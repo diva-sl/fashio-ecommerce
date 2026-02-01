@@ -1,26 +1,3 @@
-<?php
-/**
- * Admin report export download
- *
- * @package WooCommerce\Admin\Templates\Emails\HTML
- */
-
-defined( 'ABSPATH' ) || exit;
-
-/*
- * @hooked WC_Emails::email_header() Output the email header
- */
-do_action( 'woocommerce_email_header', $email_heading, $email );
-
-?>
-<a href="<?php echo esc_url( $download_url ); ?>">
-	<?php
-		/* translators: %s: report name */
-		echo esc_html( sprintf( __( 'Download your %s Report', 'woocommerce' ), $report_name ) );
-	?>
-</a>
-<?php
-/*
- * @hooked WC_Emails::email_footer() Output the email footer
- */
-do_action( 'woocommerce_email_footer', $email );
+version https://git-lfs.github.com/spec/v1
+oid sha256:8abaca13b44f198cc8c31c6add719762559a3bfa8f3834ac6950bbf5b609bcfe
+size 589

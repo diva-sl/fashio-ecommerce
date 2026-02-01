@@ -1,22 +1,3 @@
-<?php
-/**
- * @license GPL-2.0-only
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */ declare(strict_types=1);
-
-namespace KadenceWP\KadenceBlocks\StellarWP\ProphecyMonorepo\Log\Handlers;
-
-use KadenceWP\KadenceBlocks\Monolog\Handler\AbstractHandler;
-
-/**
- * Black hole.
- *
- * Any record it can handle will be thrown away.
- */
-final class NullHandler extends AbstractHandler
-{
-	public function handle(array $record): bool {
-		return $record['level'] >= $this->level;
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:fb0c3bcd2c8484559b1dea3f5dfcf799a3baa8062a16359998a770327f8d3b51
+size 492

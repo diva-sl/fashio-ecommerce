@@ -1,16 +1,3 @@
-<?php
-namespace WPvividGuzzleHttp\Promise;
-
-/**
- * Exception thrown when too many errors occur in the some() or any() methods.
- */
-class AggregateException extends RejectionException
-{
-    public function __construct($msg, array $reasons)
-    {
-        parent::__construct(
-            $reasons,
-            sprintf('%s; %d rejected promises', $msg, count($reasons))
-        );
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:82815498f10f990bf732003a26b66f81df373dac11f45e9ea236e41e2e738969
+size 386

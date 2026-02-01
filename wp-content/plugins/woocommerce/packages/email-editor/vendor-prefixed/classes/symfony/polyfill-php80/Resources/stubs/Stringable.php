@@ -1,20 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- */
-
-if (\PHP_VERSION_ID < 80000) {
-    interface EmailEditorVendor_Stringable
-    {
-        /**
-         * @return string
-         */
-        public function __toString();
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:1311c016dec8582e32af21f965fe3e325d8b05c91f8adefd89b0bfdd535e5809
+size 414

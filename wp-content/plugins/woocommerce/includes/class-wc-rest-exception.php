@@ -1,16 +1,3 @@
-<?php
-/**
- * WooCommerce REST Exception Class
- *
- * Extends Exception to provide additional data.
- *
- * @package WooCommerce\RestApi
- * @since   2.6.0
- */
-
-defined( 'ABSPATH' ) || exit;
-
-/**
- * WC_REST_Exception class.
- */
-class WC_REST_Exception extends WC_Data_Exception {}
+version https://git-lfs.github.com/spec/v1
+oid sha256:c5867519563e0c99ad86577fd8f058765d9fa01b4b1297a1e8afbf8f509c6cd8
+size 276

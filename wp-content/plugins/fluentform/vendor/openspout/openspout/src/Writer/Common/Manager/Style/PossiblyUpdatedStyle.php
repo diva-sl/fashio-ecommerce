@@ -1,31 +1,3 @@
-<?php
-
-namespace OpenSpout\Writer\Common\Manager\Style;
-
-use OpenSpout\Common\Entity\Style\Style;
-
-/**
- * Indicates if style is updated.
- * It allow to know if style registration must be done.
- */
-class PossiblyUpdatedStyle
-{
-    private $style;
-    private $isUpdated;
-
-    public function __construct(Style $style, bool $isUpdated)
-    {
-        $this->style = $style;
-        $this->isUpdated = $isUpdated;
-    }
-
-    public function getStyle(): Style
-    {
-        return $this->style;
-    }
-
-    public function isUpdated(): bool
-    {
-        return $this->isUpdated;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d0f7639f2532162dd7f5cbf13b932ad412ecf4dac41a2b2c5d382bc86cec7597
+size 582

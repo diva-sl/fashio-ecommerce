@@ -1,28 +1,3 @@
-<?php declare( strict_types=1 );
-
-namespace KadenceWP\KadenceBlocks\Optimizer\Image\Traits;
-
-trait Image_Key_Generator_Trait {
-
-	/**
-	 * Generate a unique key for indexing image data.
-	 *
-	 * @param string|null|bool $src   The image source URL.
-	 * @param string|null|bool $sizes The image sizes attribute.
-	 *
-	 * @return string|null A unique key or null if inputs are missing or non-string.
-	 */
-	private function generate_image_key( $src, $sizes ): ?string {
-		// Only allow actual strings.
-		if ( ! is_string( $src ) || ! is_string( $sizes ) ) {
-			return null;
-		}
-
-		// Bypass empty attributes.
-		if ( $src === '' || $sizes === '' ) {
-			return null;
-		}
-
-		return md5( $src . '|' . $sizes );
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:714a09b307d415337fddc4d70eda7d89a4c04bb9bf355e552229174d2d1ac85c
+size 704

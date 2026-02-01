@@ -1,22 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Contracts\Translation;
-
-/**
- * @author Nicolas Grekas <p@tchwork.com>
- */
-interface TranslatableInterface
-{
-    public function trans(TranslatorInterface $translator, ?string $locale = null): string;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:9b3e342a8bff8d90274b61c9a9d083bb732b623c6c08a458ac49b1c65aff2fe1
+size 551

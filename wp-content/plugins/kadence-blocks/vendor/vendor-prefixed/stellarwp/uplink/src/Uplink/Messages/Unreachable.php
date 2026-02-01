@@ -1,19 +1,3 @@
-<?php
-/**
- * @license GPL-2.0-or-later
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\StellarWP\Uplink\Messages;
-
-class Unreachable extends Message_Abstract {
-	/**
-	 * @inheritDoc
-	 */
-	public function get(): string {
-		$message = esc_html__( 'Sorry, key validation server is not available.', '%TEXTDOMAIN%' );
-
-		return $message;
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:bde4e26fac6418b81527081d3e32f5817cae363cb2df0ae02ee55612c33e8622
+size 397

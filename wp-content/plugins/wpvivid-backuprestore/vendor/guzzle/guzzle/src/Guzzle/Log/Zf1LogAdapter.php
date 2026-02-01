@@ -1,24 +1,3 @@
-<?php
-
-namespace Guzzle\Log;
-
-use Guzzle\Common\Version;
-
-/**
- * Adapts a Zend Framework 1 logger object
- * @deprecated
- * @codeCoverageIgnore
- */
-class Zf1LogAdapter extends AbstractLogAdapter
-{
-    public function __construct(\Zend_Log $logObject)
-    {
-        $this->log = $logObject;
-        Version::warn(__CLASS__ . ' is deprecated');
-    }
-
-    public function log($message, $priority = LOG_INFO, $extras = array())
-    {
-        $this->log->log($message, $priority, $extras);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:46db5c46d49990d196ed294ab24b88fcb3f4a8e852b87d1555f99536bd6a4811
+size 493

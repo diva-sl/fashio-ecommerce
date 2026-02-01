@@ -1,28 +1,3 @@
-<?php
-
-/**
- * Enable Query Log
- */
-if (!function_exists('fluentform_eql')) {
-    function fluentform_eql()
-    {
-        defined('SAVEQUERIES') || define('SAVEQUERIES', true);
-    }
-}
-
-/**
- * Get Query Log
- */
-if (!function_exists('fluentform_gql')) {
-    function fluentform_gql()
-    {
-        $result = [];
-        foreach ((array) $GLOBALS['wpdb']->queries as $key => $query) {
-            $result[++$key] = array_combine([
-                'query', 'execution_time',
-            ], array_slice($query, 0, 2));
-        }
-
-        return $result;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:2571f29f786ad159c2da772b19f090f9218eb875e6e963f73bdfdb5eae74d634
+size 557

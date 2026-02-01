@@ -1,27 +1,3 @@
-<?php
-namespace Depicter\Document\Models\Common;
-
-class InnerStyles
-{
-	/**
-	 * @var Styles|null
-	 */
-	public $items;
-
-	/**
-	 * @var array
-	 */
-	public $dynamicStyleProperties = [];
-
-    public function __set(string $name, $value) {
-        $this->dynamicStyleProperties[ $name ] = $value;
-    }
-
-    public function __get(string $name) {
-        return $this->dynamicStyleProperties[ $name ] ?? null;
-    }
-
-    public function __isset(string $name) {
-        return isset( $this->dynamicStyleProperties[ $name ] );
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:bb5dcf02e6f75c407ab01a9b9ad71f5b3e37c9136bb69630a01c3a915e6dd59a
+size 524

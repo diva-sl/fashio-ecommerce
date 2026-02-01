@@ -1,25 +1,3 @@
-<?php
-namespace {{namespace}};
-
-use TypeRocket\Console\Command;
-
-class {{command}} extends Command
-{
-    protected $command = [
-        '{{name}}',
-        'Short description here',
-        'Longer help text goes here.',
-    ];
-
-    protected function config()
-    {
-        // If you want to accept arguments
-        // $this->addArgument('arg', self::REQUIRED, 'Description');
-    }
-
-    public function exec()
-    {
-        // When command executes
-        $this->success('Execute!');
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d46b425a1d93d02f29e5a551d724e68da722fa81380c39ae199f2bd23fc3bdd4
+size 495

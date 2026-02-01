@@ -1,27 +1,3 @@
-<?php
-/**
- * REST API Tax Classes controller
- *
- * Handles requests to the /taxes/classes endpoint.
- *
- * @package WooCommerce\RestApi
- * @since   2.6.0
- */
-
-defined( 'ABSPATH' ) || exit;
-
-/**
- * REST API Tax Classes controller class.
- *
- * @package WooCommerce\RestApi
- * @extends WC_REST_Tax_Classes_V2_Controller
- */
-class WC_REST_Tax_Classes_Controller extends WC_REST_Tax_Classes_V2_Controller {
-
-	/**
-	 * Endpoint namespace.
-	 *
-	 * @var string
-	 */
-	protected $namespace = 'wc/v3';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:00ad5008eb0cb75ed0964fd83d986b2afa8cb13f9e7e25251214db71612118c7
+size 491

@@ -1,12 +1,3 @@
-<?php
-    do_action('fluentform/before_form_entry_app', $form_id);
-?>
-<div class="ff_form_entries" id="ff_form_entries_app">
-    <router-view
-        :form_id="<?php echo esc_attr($form_id); ?>"
-        :has_pdf="<?php echo esc_attr($has_pdf); ?>"></router-view>
-    <global-search></global-search>
-</div>
-<?php
-do_action('fluentform/after_form_entry_app', $form_id);
-?>
+version https://git-lfs.github.com/spec/v1
+oid sha256:93c5e326d6d4d7a7015734662c49df0c88204f7c421249511a68370ff3f5cafb
+size 371

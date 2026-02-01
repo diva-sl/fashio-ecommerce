@@ -1,15 +1,3 @@
-<?php declare( strict_types=1 );
-
-namespace KadenceWP\KadenceBlocks\Optimizer\Database;
-
-use KadenceWP\KadenceBlocks\Database\Query;
-use KadenceWP\KadenceBlocks\Optimizer\Optimizer_Provider;
-
-/**
- * A query builder wrapper for the Viewport_Hash table.
- *
- * @see Optimizer_Provider::register_viewport_query()
- */
-final class Viewport_Query extends Query {
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5db54f6e3c9b2bef31f59fe475a2d5765aee7bfc884f35d09ae421859d7a86f1
+size 359

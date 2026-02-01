@@ -1,31 +1,3 @@
-<?php
-
-declare( strict_types = 1 );
-
-namespace Automattic\WooCommerce\Enums;
-
-/**
- * Enum class for all the product tax statuses.
- */
-class ProductTaxStatus {
-	/**
-	 * Tax status for products that are taxable.
-	 *
-	 * @var string
-	 */
-	public const TAXABLE = 'taxable';
-
-	/**
-	 * Indicates that only the shipping cost should be taxed, not the product itself.
-	 *
-	 * @var string
-	 */
-	public const SHIPPING = 'shipping';
-
-	/**
-	 * Tax status for products that are not taxable.
-	 *
-	 * @var string
-	 */
-	public const NONE = 'none';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:7210b6d43be55aa865c8e67de0b55539b1a4d8c7fd95bf8980611bdc909e14e8
+size 533

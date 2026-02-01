@@ -1,16 +1,3 @@
-<?php
-/**
- * @package   WPEmerge
- * @author    Atanas Angelov <hi@atanas.dev>
- * @copyright 2017-2019 Atanas Angelov
- * @license   https://www.gnu.org/licenses/gpl-2.0.html GPL-2.0
- * @link      https://wpemerge.com/
- */
-
-namespace WPEmerge\View;
-
-use WPEmerge\Exceptions\Exception;
-
-class ViewNotFoundException extends Exception {
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:2ec3ba38062c4badb79568a1449eed63d69487d7d443662b227cfd912f66e520
+size 335

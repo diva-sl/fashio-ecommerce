@@ -1,21 +1,3 @@
-<?php
-
-return array(
-	'type'                 => 'object',
-	'properties'           => array(
-		'resource' => array(
-			'type'        => 'string',
-			'const'       => 'wordpress.org/plugins',
-			'description' => 'Identifies the file resource as a WordPress Core plugin',
-		),
-		'slug'     => array(
-			'type'        => 'string',
-			'description' => 'The slug of the WordPress Core plugin',
-		),
-	),
-	'required'             => array(
-		'resource',
-		'slug',
-	),
-	'additionalProperties' => false,
-);
+version https://git-lfs.github.com/spec/v1
+oid sha256:17fd79974bce6a824955774a12deeda63932fe32a959103071f753de6bf45c66
+size 496

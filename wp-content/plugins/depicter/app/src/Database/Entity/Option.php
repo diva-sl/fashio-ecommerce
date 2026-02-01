@@ -1,28 +1,3 @@
-<?php
-namespace Depicter\Database\Entity;
-
-use Averta\WordPress\Database\Entity\Model;
-
-class Option extends Model
-{
-	/**
-	 * Resource name.
-	 *
-	 * @var string
-	 */
-	protected $resource = 'depicter_options';
-
-	/**
-	 * Determines what fields can be saved without be explicitly.
-	 *
-	 * @var array
-	 */
-	protected $fillable = [
-        'option_name',
-        'option_value'
-    ];
-
-	protected $guard = [
-        'id'
-    ];
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:e5e8fb27048f08485eb4caf1207faaa37f172cdc0d26ea83e11ca10b8c0040e5
+size 425

@@ -1,23 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Composer\Installers;
-
-/**
- * Class DolibarrInstaller
- *
- * @package Composer\Installers
- * @author  Raphaël Doursenaud <rdoursenaud@gpcsolutions.fr>
- */
-class DolibarrInstaller extends BaseInstaller
-{
-    //TODO: Add support for scripts and themes
-    /** @var array<string, string> */
-    protected $locations = array(
-        'module' => 'htdocs/custom/{$name}/',
-    );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:b5b075c5a26f951d87a114289a4d61e76058a5d843f3d4808e83c03aa3c1600d
+size 510

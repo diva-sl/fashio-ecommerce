@@ -1,35 +1,3 @@
-<?php
-/**
- * @package   WPEmergeAppCore
- * @author    Atanas Angelov <hi@atanas.dev>
- * @copyright 2017-2020 Atanas Angelov
- * @license   https://www.gnu.org/licenses/gpl-2.0.html GPL-2.0
- * @link      https://wpemerge.com/
- */
-
-namespace WPEmergeAppCore\Avatar;
-
-use WPEmerge\ServiceProviders\ServiceProviderInterface;
-
-/**
- * Provide avatar dependencies.
- *
- * @codeCoverageIgnore
- */
-class AvatarServiceProvider implements ServiceProviderInterface {
-	/**
-	 * {@inheritDoc}
-	 */
-	public function register( $container ) {
-		$container['wpemerge_app_core.avatar.avatar'] = function() {
-			return new Avatar();
-		};
-	}
-
-	/**
-	 * {@inheritDoc}
-	 */
-	public function bootstrap( $container ) {
-		$container['wpemerge_app_core.avatar.avatar']->bootstrap();
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:fefe7adb80f7c06121819b972169b14a438b5b45e553119df2f77fa8085dfcb4
+size 757

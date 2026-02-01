@@ -1,33 +1,3 @@
-<?php
-
-namespace FluentForm\Framework\Response;
-
-class Response
-{
-    protected $app = null;
-
-    public function __construct($app)
-    {
-        $this->app = $app;
-    }
-
-    public function json($data = null, $code = 200)
-    {
-        return wp_send_json($data, $code);
-    }
-
-    public function send($data = null, $code = 200)
-    {
-        return new \WP_REST_Response($data, $code);
-    }
-
-    public function sendSuccess($data = null, $code = 200)
-    {
-         return new \WP_REST_Response($data, $code);
-    }
-
-    public function sendError($data = null, $code = 422)
-    {
-         return new \WP_REST_Response($data, $code);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5f12d0ba20f7b9f7558a6c82f4d0574a44a58133e40e9465bcb9cb366d8ab43e
+size 646

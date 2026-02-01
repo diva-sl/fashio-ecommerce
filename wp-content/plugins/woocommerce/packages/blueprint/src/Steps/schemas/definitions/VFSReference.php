@@ -1,18 +1,3 @@
-<?php
-
-return array(
-	'type'                 => 'object',
-	'properties'           => array(
-		'resource' => array(
-			'type'        => 'string',
-			'const'       => 'vfs',
-			'description' => 'Identifies the file resource as Virtual File System (VFS)',
-		),
-		'path'     => array(
-			'type'        => 'string',
-			'description' => 'The path to the file in the VFS',
-		),
-	),
-	'required'             => array( 'resource', 'path' ),
-	'additionalProperties' => false,
-);
+version https://git-lfs.github.com/spec/v1
+oid sha256:176baa7e3dd76f9cf055983fb35e3a3a4eae319e36d7f6f508cec240312fd86c
+size 468

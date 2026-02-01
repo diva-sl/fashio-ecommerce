@@ -1,23 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\HttpFoundation\Exception;
-
-/**
- * Thrown by Request::toArray() when the content cannot be JSON-decoded.
- *
- * @author Tobias Nyholm <tobias.nyholm@gmail.com>
- */
-final class JsonException extends \UnexpectedValueException implements RequestExceptionInterface
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:47ffbbae72842c8673964437d0752f35e6003a22f5f060a2394a6f2c2de8f594
+size 622

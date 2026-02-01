@@ -1,15 +1,3 @@
-<?php defined( 'ABSPATH' ) or exit(); ?>
-
-<a class="button button-update" href="<?php echo esc_url( $refresh_url ); ?>"><span class="dashicons dashicons-image-rotate"></span> <?php esc_html_e( 'Update', 'woocommerce' ); ?></a>
-<div class="user-info">
-	<header>
-		<p><?php esc_html_e( 'Connected to WooCommerce.com', 'woocommerce' ); ?> <span class="chevron dashicons dashicons-arrow-down-alt2"></span></p>
-	</header>
-	<section>
-		<p><?php echo get_avatar( $auth_user_data['email'], 48 ); ?> <?php echo esc_html( $auth_user_data['email'] ); ?></p>
-		<div class="actions">
-			<a class="" href="https://woocommerce.com/my-account/my-subscriptions/" target="_blank"><span class="dashicons dashicons-admin-generic"></span> <?php esc_html_e( 'My Subscriptions', 'woocommerce' ); ?></a>
-			<a class="" href="<?php echo esc_url( $disconnect_url ); ?>"><span class="dashicons dashicons-no"></span> <?php esc_html_e( 'Disconnect', 'woocommerce' ); ?></a>
-		</div>
-	</section>
-</div>
+version https://git-lfs.github.com/spec/v1
+oid sha256:bb2ad6fc2a5bc9667c1b62e82598ffe4e6e8f6963683257723f969a34e72c645
+size 973

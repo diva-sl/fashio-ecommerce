@@ -1,15 +1,3 @@
-<?php declare( strict_types=1 );
-
-namespace KadenceWP\KadenceBlocks\Optimizer\Skip_Rules\Rules;
-
-use KadenceWP\KadenceBlocks\Optimizer\Skip_Rules\Skip_Rule;
-
-final class Not_Found_Rule implements Skip_Rule {
-
-	/**
-	 * @inheritDoc
-	 */
-	public function should_skip(): bool {
-		return is_404();
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:0e9c657f73b8f0cb80941a3950f72911082480fda95de3c95576c74127ac1f84
+size 298

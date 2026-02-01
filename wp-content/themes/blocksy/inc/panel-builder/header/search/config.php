@@ -1,14 +1,3 @@
-<?php
-
-$config = [
-	'name' => __('Search', 'blocksy'),
-	'excluded_from' => ['offcanvas'],
-
-	'translation_keys' => [
-		['key' => 'search_label'],
-		['key' => 'header_search_placeholder']
-	],
-	'selective_refresh' => [
-		'icon'
-	]
-];
+version https://git-lfs.github.com/spec/v1
+oid sha256:d92022c9d8363cc4a6653cf6d9ebe8b3f2a31edcdfe06fefb3ceec2e524a2dee
+size 230

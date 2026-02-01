@@ -1,17 +1,3 @@
-<?php
-
-namespace TypeRocket\Database\Connectors;
-
-class WordPressCoreDatabaseConnector extends DatabaseConnector
-{
-    public function connect(?string $name = null, array $args = [])
-    {
-        /** @var \wpdb $wpdb */
-        global $wpdb;
-
-        $this->name = 'wp';
-        $this->wpdb = $wpdb;
-
-        return $this;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:7a3c81fd7de548002df576dc053cec4b672b525a6cf3f3a7d9a1dda08421a6ac
+size 331

@@ -1,34 +1,3 @@
-<?php
-
-namespace Depicter\WordPress;
-
-use WPEmerge\ServiceProviders\ServiceProviderInterface;
-
-/**
- * Register widgets.
- */
-class WidgetsServiceProvider implements ServiceProviderInterface {
-	/**
-	 * {@inheritDoc}
-	 */
-	public function register( $container ) {
-		// Nothing to register.
-	}
-
-	/**
-	 * {@inheritDoc}
-	 */
-	public function bootstrap( $container ) {
-		add_action( 'widgets_init', [$this, 'registerWidgets'] );
-	}
-
-	/**
-	 * Register widgets.
-	 *
-	 * @return void
-	 */
-	public function registerWidgets() {
-		// phpcs:ignore
-		// register_widget( MyWidgetClass::class );
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d6ac2991c22cee0f5001330e02209d8f691bf0f1b7b03b41084395bb2be411a1
+size 585

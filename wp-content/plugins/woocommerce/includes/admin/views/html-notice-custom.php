@@ -1,14 +1,3 @@
-<?php
-/**
- * Admin View: Custom Notices
- */
-
-if ( ! defined( 'ABSPATH' ) ) {
-	exit;
-}
-
-?>
-<div id="message" class="updated woocommerce-message">
-	<a class="woocommerce-message-close notice-dismiss" href="<?php echo esc_url( wp_nonce_url( add_query_arg( 'wc-hide-notice', $notice ), 'woocommerce_hide_notices_nonce', '_wc_notice_nonce' ) ); ?>"><?php _e( 'Dismiss', 'woocommerce' ); ?></a>
-	<?php echo wp_kses_post( wpautop( $notice_html ) ); ?>
-</div>
+version https://git-lfs.github.com/spec/v1
+oid sha256:e442b892f22d340c3632093f7911417aaba3281c75758a35186d1d7b8c734862
+size 452

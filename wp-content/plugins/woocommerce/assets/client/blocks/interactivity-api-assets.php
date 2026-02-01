@@ -1,1 +1,3 @@
-<?php return array('@wordpress/interactivity.js' => array('dependencies' => array(), 'version' => '4e1b61f85f1f60ae4954', 'type' => 'module'), '@wordpress/interactivity-router.js' => array('dependencies' => array('@wordpress/interactivity', array('id' => '@wordpress/a11y', 'import' => 'dynamic')), 'version' => 'f73ad437f7b77c997fcf', 'type' => 'module'));
+version https://git-lfs.github.com/spec/v1
+oid sha256:ab4132c87354de19e3884b3827db77d05ff3f2eebc2ab0a0e0434ad10eeb3653
+size 358

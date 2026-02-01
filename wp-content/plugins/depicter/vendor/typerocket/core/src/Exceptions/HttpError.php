@@ -1,18 +1,3 @@
-<?php
-namespace TypeRocket\Exceptions;
-
-class HttpError extends \Requests_Exception_HTTP
-{
-    /**
-     * Get WP Error
-     *
-     * @param int $code
-     * @param null|string $message
-     * @return mixed
-     */
-    public static function abort($code = 404, $message = null)
-    {
-        $class = static::get_class($code);
-        throw new $class($message);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:8969b105fe5dc8fd0a8de1bb2522f0e77a2afd0221fe694a275b3894ae49f629
+size 369

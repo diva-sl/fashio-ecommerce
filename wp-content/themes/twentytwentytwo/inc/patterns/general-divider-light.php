@@ -1,13 +1,3 @@
-<?php
-/**
- * Divider with image and color (light) block pattern
- */
-return array(
-	'title'      => __( 'Divider with image and color (light)', 'twentytwentytwo' ),
-	'categories' => array( 'featured' ),
-	'content'    => '<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"1rem","right":"0px","bottom":"1rem","left":"0px"}}},"backgroundColor":"secondary"} -->
-					<div class="wp-block-group alignfull has-secondary-background-color has-background" style="padding-top:1rem;padding-right:0px;padding-bottom:1rem;padding-left:0px"><!-- wp:image {"id":473,"width":3001,"height":246,"sizeSlug":"full","linkDestination":"none"} -->
-					<figure class="wp-block-image size-full is-resized"><img src="' . esc_url( get_template_directory_uri() ) . '/assets/images/divider-black.png" alt="" class="wp-image-473" width="3001" height="246"/></figure>
-					<!-- /wp:image --></div>
-					<!-- /wp:group -->',
-);
+version https://git-lfs.github.com/spec/v1
+oid sha256:6e01b6990e9b65e1e369860e157320cf29c1fa9dfa45559608af4f754ea8d183
+size 914

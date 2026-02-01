@@ -1,16 +1,3 @@
-<?php
-
-declare(strict_types=1);
-
-/*
- * (c) Rob Bast <rob.bast@gmail.com>
- *
- * For the full copyright and license information, please view
- * the LICENSE file that was distributed with this source code.
- */
-
-namespace Automattic\WooCommerce\Vendor\League\ISO3166\Exception;
-
-final class DomainException extends \DomainException implements ISO3166Exception
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:3229091e67f48cba2c5b9921108c352f08028d4d1798f607fa83d65151c8d447
+size 360

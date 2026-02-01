@@ -1,25 +1,3 @@
-<?php
-
-return array(
-	'type'                 => 'object',
-	'properties'           => array(
-		'resource' => array(
-			'type'        => 'string',
-			'const'       => 'url',
-			'description' => 'Identifies the file resource as a URL',
-		),
-		'url'      => array(
-			'type'        => 'string',
-			'description' => 'The URL of the file',
-		),
-		'caption'  => array(
-			'type'        => 'string',
-			'description' => 'Optional caption for displaying a progress message',
-		),
-	),
-	'required'             => array(
-		'resource',
-		'url',
-	),
-	'additionalProperties' => false,
-);
+version https://git-lfs.github.com/spec/v1
+oid sha256:b184da0993d6ce12d15b0a8e560050e253c9590a67fb5881096c27a20fd41a89
+size 573

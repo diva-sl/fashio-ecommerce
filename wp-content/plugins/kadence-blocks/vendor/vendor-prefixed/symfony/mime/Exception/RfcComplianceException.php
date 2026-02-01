@@ -1,21 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\Mime\Exception;
-
-/**
- * @author Fabien Potencier <fabien@symfony.com>
- */
-class RfcComplianceException extends \InvalidArgumentException implements ExceptionInterface
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:4352d5f72114b47bd3c86d888880787a02c66ef155b958fa93ba306ff0445929
+size 530

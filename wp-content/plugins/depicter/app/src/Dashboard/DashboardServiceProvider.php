@@ -1,30 +1,3 @@
-<?php
-namespace Depicter\Dashboard;
-
-use WPEmerge\ServiceProviders\ServiceProviderInterface;
-
-/**
- * Loads dashboard.
- */
-class DashboardServiceProvider implements ServiceProviderInterface {
-
-	/**
-	 * {@inheritDoc}
-	 */
-	/**
-	 * {@inheritDoc}
-	 */
-	public function register( $container ) {
-		$container[ 'depicter.dashboard.page' ] = function () {
-			return new DashboardPage();
-		};
-	}
-
-	/**
-	 * {@inheritDoc}
-	 */
-	public function bootstrap( $container ) {
-		\Depicter::resolve('depicter.dashboard.page')->bootstrap();
-	}
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:ed10cc2de0e8239fe4bce43aa2060035b02ee578888a0646017386ad22f33f05
+size 527

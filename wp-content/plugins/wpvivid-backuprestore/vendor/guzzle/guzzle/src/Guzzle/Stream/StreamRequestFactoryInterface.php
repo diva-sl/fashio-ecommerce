@@ -1,24 +1,3 @@
-<?php
-
-namespace Guzzle\Stream;
-
-use Guzzle\Http\Message\RequestInterface;
-
-/**
- * Interface used for creating streams from requests
- */
-interface StreamRequestFactoryInterface
-{
-    /**
-     * Create a stream based on a request object
-     *
-     * @param RequestInterface $request Base the stream on a request
-     * @param array|resource   $context A stream_context_options resource or array of parameters used to create a
-     *                                  stream context.
-     * @param array            $params  Optional array of parameters specific to the factory
-     *
-     * @return StreamInterface Returns a stream object
-     * @throws \Guzzle\Common\Exception\RuntimeException if the stream cannot be opened or an error occurs
-     */
-    public function fromRequest(RequestInterface $request, $context = array(), array $params = array());
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:c4bfb58d11a957df422bc8743538179c854d8801bcf4a1db8fde4d5d3b53f51b
+size 859

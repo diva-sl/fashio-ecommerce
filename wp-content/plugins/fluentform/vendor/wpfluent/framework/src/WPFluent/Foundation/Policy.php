@@ -1,15 +1,3 @@
-<?php
-
-namespace FluentForm\Framework\Foundation;
-
-abstract class Policy
-{
-    /**
-     * Fallback method even if verifyRequest is not implemented.
-     * @return bool true
-     */
-    public function __returnTrue()
-    {
-        return true;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:240df0fdb8b12c0bf97ac213bd5feedd8f9a6f9d1b1c9ee251e37f924982b6c0
+size 251

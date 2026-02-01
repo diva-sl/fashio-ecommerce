@@ -1,32 +1,3 @@
-<?php
-namespace Depicter\Document\Migrations;
-
-// no direct access allowed
-use Depicter\Document\Migrations\DataMigration\BackgroundImage;
-
-if ( ! defined( 'ABSPATH' ) ) {
-    die();
-}
-
-/**
- * Migration for slider data
- *
- * @package Depicter\Database
- */
-class DocumentMigration {
-
-	/**
-	 * Migrate Background Image
-	 *
-	 * @return BackgroundImage
-	 */
-	public function BackgroundImage(): BackgroundImage{
-		return new BackgroundImage();
-	}
-
-	public function apply( $slider_content ) {
-		$slider_content = $this->BackgroundImage()->migrate( $slider_content );
-
-		return $slider_content;
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d299c313352b21df2f106d01adeb5f6a9e5adba3897bb82d6e824c3be4b84e77
+size 593

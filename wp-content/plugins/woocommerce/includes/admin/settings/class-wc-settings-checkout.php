@@ -1,11 +1,3 @@
-<?php // @codingStandardsIgnoreFile.
-/**
- * Settings class file.
- *
- * @deprecated 3.4.0 Replaced with class-wc-settings-payment-gateways.php.
- * @todo remove in 4.0.
- */
-
-defined( 'ABSPATH' ) || exit;
-
-return include __DIR__ . '/class-wc-settings-payment-gateways.php';
+version https://git-lfs.github.com/spec/v1
+oid sha256:63e937f55e3b9069c5b98b6bbf477327f079593143f85e5063d1c4ecc6f20c91
+size 271

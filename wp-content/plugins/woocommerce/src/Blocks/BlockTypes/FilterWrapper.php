@@ -1,23 +1,3 @@
-<?php
-namespace Automattic\WooCommerce\Blocks\BlockTypes;
-
-/**
- * FilterWrapper class.
- */
-class FilterWrapper extends AbstractBlock {
-	/**
-	 * Block name.
-	 *
-	 * @var string
-	 */
-	protected $block_name = 'filter-wrapper';
-
-	/**
-	 * Get the frontend style handle for this block type.
-	 *
-	 * @return null
-	 */
-	protected function get_block_type_style() {
-		return null;
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:41417646da642a4446efa1b738cc7a3c5928c70caddc69f9dc359150da487218
+size 376

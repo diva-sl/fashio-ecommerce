@@ -1,28 +1,3 @@
-<?php
-
-namespace Depicter\GuzzleHttp;
-
-use Depicter\Psr\Http\Message\MessageInterface;
-
-final class BodySummarizer implements BodySummarizerInterface
-{
-    /**
-     * @var int|null
-     */
-    private $truncateAt;
-
-    public function __construct(int $truncateAt = null)
-    {
-        $this->truncateAt = $truncateAt;
-    }
-
-    /**
-     * Returns a summarized message body.
-     */
-    public function summarize(MessageInterface $message): ?string
-    {
-        return $this->truncateAt === null
-            ? \Depicter\GuzzleHttp\Psr7\Message::bodySummary($message)
-            : \Depicter\GuzzleHttp\Psr7\Message::bodySummary($message, $this->truncateAt);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:486f0844b28e77f5daf5a51ffc2e6c55dea71a0c8771f9f119bffe537cc8b556
+size 667

@@ -1,25 +1,3 @@
-<?php
-
-namespace OpenSpout\Writer\Common\Manager;
-
-use OpenSpout\Common\Entity\Row;
-
-class RowManager
-{
-    /**
-     * Detect whether a row is considered empty.
-     * An empty row has all of its cells empty.
-     *
-     * @return bool
-     */
-    public function isEmpty(Row $row)
-    {
-        foreach ($row->getCells() as $cell) {
-            if (!$cell->isEmpty()) {
-                return false;
-            }
-        }
-
-        return true;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:045a185d119959b97e59ca4a2e0ca7b77465bd817b315280266e53e6f7b093eb
+size 455

@@ -1,29 +1,3 @@
-<?php
-namespace Averta\Core\Utility;
-
-class Date {
-
-	/**
-	 * Converts one date time format to another format
-	 *
-	 * @param string $dateTime
-	 * @param string $toFormat
-	 * @param string $fromFormat
-	 * @param string $timeZone
-	 *
-	 * @return string
-	 */
-	public static function covertDateFormat( $dateTime, $toFormat = 'M d, Y H:i:s', $fromFormat = 'Y-m-d H:i:s', $timeZone = 'UTC' ){
-		$dateTimeClass = \DateTime::createFromFormat(
-			$fromFormat,
-			$dateTime,
-			new \DateTimeZone( $timeZone )
-		);
-
-		if ( $dateTimeClass === false ) {
-			return $dateTime;
-		}
-
-		return $dateTimeClass->format( $toFormat );
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:f19d29558c1725ae299d8df2ff22e57664cae2bc2007c703960fdca8e533f930
+size 617

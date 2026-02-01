@@ -1,23 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\HttpFoundation\File\Exception;
-
-/**
- * Thrown when an UPLOAD_ERR_INI_SIZE error occurred with UploadedFile.
- *
- * @author Florent Mata <florentmata@gmail.com>
- */
-class IniSizeFileException extends FileException
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:b902072a1389d607c6a76561a6ecfce93a5980856f3a0f76206bd672d485d252
+size 575

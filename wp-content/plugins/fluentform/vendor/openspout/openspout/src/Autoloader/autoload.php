@@ -1,15 +1,3 @@
-<?php
-
-namespace OpenSpout\Autoloader;
-
-require_once 'Psr4Autoloader.php';
-
-/**
- * @var string
- *             Full path to "src/Spout" which is what we want "OpenSpout" to map to
- */
-$srcBaseDirectory = \dirname(__DIR__);
-
-$loader = new Psr4Autoloader();
-$loader->register();
-$loader->addNamespace('OpenSpout', $srcBaseDirectory);
+version https://git-lfs.github.com/spec/v1
+oid sha256:d3b09dec9079436bd63ca5600b4b4927428fa8ee4eced115a2ff055110bcf1d0
+size 331

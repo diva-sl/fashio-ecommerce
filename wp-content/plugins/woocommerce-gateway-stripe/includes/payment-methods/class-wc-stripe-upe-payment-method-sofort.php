@@ -1,36 +1,3 @@
-<?php
-if ( ! defined( 'ABSPATH' ) ) {
-	exit;
-}
-
-/**
- * Sofort Payment Method class extending UPE base class
- */
-class WC_Stripe_UPE_Payment_Method_Sofort extends WC_Stripe_UPE_Payment_Method {
-	use WC_Stripe_Subscriptions_Trait;
-
-	const STRIPE_ID = WC_Stripe_Payment_Methods::SOFORT;
-
-	/**
-	 * Constructor for Sofort payment method
-	 */
-	public function __construct() {
-		parent::__construct();
-		$this->stripe_id            = self::STRIPE_ID;
-		$this->title                = __( 'Sofort', 'woocommerce-gateway-stripe' );
-		$this->is_reusable          = true;
-		$this->supported_currencies = [ WC_Stripe_Currency_Code::EURO ];
-		$this->label                = __( 'Sofort', 'woocommerce-gateway-stripe' );
-		$this->supports[]           = 'tokenization';
-		$this->description          = __(
-			'Accept secure bank transfers from Austria, Belgium, Germany, Italy, Netherlands, and Spain.',
-			'woocommerce-gateway-stripe'
-		);
-
-		// Add support for pre-orders.
-		$this->maybe_init_pre_orders();
-
-		// Init subscription so it can process subscription payments.
-		$this->maybe_init_subscriptions();
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5ee7f0c6988fce04ae9e994695d605e601c05d950206bdc2904521a0265fe053
+size 1099

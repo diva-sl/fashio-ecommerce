@@ -1,16 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- */
-
-if (\PHP_VERSION_ID < 80000 && extension_loaded('tokenizer')) {
-    class WC_Vendor_PhpToken extends Symfony\Polyfill\Php80\WC_Vendor_PhpToken
-    {
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:9333c80317aa0d427d8eeb69594f4201f4afa33b0f58124b97971156df2d3bca
+size 395

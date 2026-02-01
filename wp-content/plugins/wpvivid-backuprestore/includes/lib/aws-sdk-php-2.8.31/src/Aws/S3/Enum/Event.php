@@ -1,27 +1,3 @@
-<?php
-/**
- * Copyright 2010-2013 Amazon.com, Inc. or its affiliates. All Rights Reserved.
- *
- * Licensed under the Apache License, Version 2.0 (the "License").
- * You may not use this file except in compliance with the License.
- * A copy of the License is located at
- *
- * http://aws.amazon.com/apache2.0
- *
- * or in the "license" file accompanying this file. This file is distributed
- * on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either
- * express or implied. See the License for the specific language governing
- * permissions and limitations under the License.
- */
-
-namespace Aws\S3\Enum;
-
-use Aws\Common\Enum;
-
-/**
- * Contains enumerable Event values
- */
-class Event extends Enum
-{
-    const REDUCED_REDUNDANCY_LOST_OBJECT = 's3:ReducedRedundancyLostObject';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:2cd57bc7a754076f8f341c78260c73945a08103e22c7c73418161cf53d7aabfe
+size 788

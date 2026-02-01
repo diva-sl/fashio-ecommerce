@@ -1,20 +1,3 @@
-<?php
-
-namespace Automattic\WooCommerce\EmailEditorVendor\Sabberworm\CSS\Value;
-
-/**
- * This class is used to represent all multivalued rules like `font: bold 12px/3 Helvetica, Verdana, sans-serif;`
- * (where the value would be a whitespace-separated list of the primitive value `bold`, a slash-separated list
- * and a comma-separated list).
- */
-class RuleValueList extends ValueList
-{
-    /**
-     * @param string $sSeparator
-     * @param int $iLineNo
-     */
-    public function __construct($sSeparator = ',', $iLineNo = 0)
-    {
-        parent::__construct([], $sSeparator, $iLineNo);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:fc4e2b7efca697fab6d5d018f2302ce459308305c68589e8dda608349e34285e
+size 597

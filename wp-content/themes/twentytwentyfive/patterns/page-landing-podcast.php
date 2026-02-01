@@ -1,23 +1,3 @@
-<?php
-/**
- * Title: Landing page for podcast
- * Slug: twentytwentyfive/page-landing-podcast
- * Categories: twentytwentyfive_page, featured
- * Keywords: starter
- * Block Types: core/post-content
- * Post Types: page, wp_template
- * Viewport width: 1400
- * Description: A landing page for the podcast with a hero section, description, logos, grid with videos and newsletter signup.
- *
- * @package WordPress
- * @subpackage Twenty_Twenty_Five
- * @since Twenty Twenty-Five 1.0
- */
-
-?>
-
-<!-- wp:pattern {"slug":"twentytwentyfive/hero-podcast"} /-->
-<!-- wp:pattern {"slug":"twentytwentyfive/heading-and-paragraph-with-image"} /-->
-<!-- wp:pattern {"slug":"twentytwentyfive/logos"} /-->
-<!-- wp:pattern {"slug":"twentytwentyfive/grid-videos"} /-->
-<!-- wp:pattern {"slug":"twentytwentyfive/cta-newsletter"} /-->
+version https://git-lfs.github.com/spec/v1
+oid sha256:f0eec78695bca2cbd86d8c5eaf785a1e6113313035afb9989ee822db074372dc
+size 804

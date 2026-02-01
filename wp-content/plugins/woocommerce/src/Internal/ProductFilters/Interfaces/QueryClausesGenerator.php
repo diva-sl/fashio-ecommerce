@@ -1,27 +1,3 @@
-<?php
-/**
- * ClausesProviderInterface interface file.
- */
-
-declare(strict_types=1);
-
-namespace Automattic\WooCommerce\Internal\ProductFilters\Interfaces;
-
-defined( 'ABSPATH' ) || exit;
-
-/**
- * QueryClausesGenerator interface.
- *
- * @internal For exclusive usage of WooCommerce core, backwards compatibility not guaranteed.
- */
-interface QueryClausesGenerator {
-
-	/**
-	 * Add conditional query clauses based on the filter params in query vars.
-	 *
-	 * @param array     $args     Query args.
-	 * @param \WP_Query $wp_query WP_Query object.
-	 * @return array
-	 */
-	public function add_query_clauses( array $args, \WP_Query $wp_query ): array;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:fe0d964b085ed9967bb465729956d47faec01acd430f2a4fb0c0266a301f7b8b
+size 642

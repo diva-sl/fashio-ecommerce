@@ -1,23 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\HttpFoundation\File\Exception;
-
-/**
- * Thrown when an UPLOAD_ERR_NO_FILE error occurred with UploadedFile.
- *
- * @author Florent Mata <florentmata@gmail.com>
- */
-class NoFileException extends FileException
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:c4fc825f0ce4458906336fd94aa1d0c2fb820e187279b0a988bcf79db0fe977c
+size 569

@@ -1,30 +1,3 @@
-<?php declare( strict_types=1 );
-
-namespace KadenceWP\KadenceBlocks\Optimizer\Skip_Rules;
-
-/**
- * Holds the collection of rules that determine whether to skip operations.
- */
-final class Rule_Collection {
-
-	/**
-	 * @var Skip_Rule[]
-	 */
-	private array $rules;
-
-	/**
-	 * @param Skip_Rule[] $rules
-	 */
-	public function __construct( array $rules ) {
-		$this->rules = $rules;
-	}
-
-	/**
-	 * Get all the rules in the collection.
-	 *
-	 * @return Skip_Rule[]
-	 */
-	public function all(): array {
-		return $this->rules;
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:44047f22ee6ff8e58aa565f18cf3c8980bd9af7ec35eb5094811a1948c6e6d14
+size 516

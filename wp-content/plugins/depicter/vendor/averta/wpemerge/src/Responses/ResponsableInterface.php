@@ -1,21 +1,3 @@
-<?php
-/**
- * @package   WPEmerge
- * @author    Atanas Angelov <hi@atanas.dev>
- * @copyright 2017-2019 Atanas Angelov
- * @license   https://www.gnu.org/licenses/gpl-2.0.html GPL-2.0
- * @link      https://wpemerge.com/
- */
-
-namespace WPEmerge\Responses;
-
-use Psr\Http\Message\ResponseInterface;
-
-interface ResponsableInterface {
-	/**
-	 * Convert to Psr\Http\Message\ResponseInterface.
-	 *
-	 * @return ResponseInterface
-	 */
-	public function toResponse();
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:01c9be25076663e9da9a327f4c323594ba2cd3bcaaaee68633c6e63d0ef7aa66
+size 455

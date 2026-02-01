@@ -1,20 +1,3 @@
-<?php
-
-// SPDX-FileCopyrightText: 2004-2023 Ryan Parman, Sam Sneddon, Ryan McCue
-// SPDX-License-Identifier: BSD-3-Clause
-
-declare(strict_types=1);
-
-use SimplePie\Cache\DB;
-
-class_exists('SimplePie\Cache\DB');
-
-// @trigger_error(sprintf('Using the "SimplePie_Cache_DB" class is deprecated since SimplePie 1.7.0, use "SimplePie\Cache\DB" instead.'), \E_USER_DEPRECATED);
-
-/** @phpstan-ignore-next-line */
-if (\false) {
-    /** @deprecated since SimplePie 1.7.0, use "SimplePie\Cache\DB" instead */
-    abstract class SimplePie_Cache_DB extends DB
-    {
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:ac3dbfa6d626a710a1d91bbf7883e31cb5b259a4ffd54bcb01a8f072c7049fb0
+size 560

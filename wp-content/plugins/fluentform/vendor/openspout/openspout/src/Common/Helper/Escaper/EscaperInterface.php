@@ -1,27 +1,3 @@
-<?php
-
-namespace OpenSpout\Common\Helper\Escaper;
-
-/**
- * Interface EscaperInterface.
- */
-interface EscaperInterface
-{
-    /**
-     * Escapes the given string to make it compatible with PHP.
-     *
-     * @param string $string The string to escape
-     *
-     * @return string The escaped string
-     */
-    public function escape($string);
-
-    /**
-     * Unescapes the given string to make it compatible with PHP.
-     *
-     * @param string $string The string to unescape
-     *
-     * @return string The unescaped string
-     */
-    public function unescape($string);
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d8b90b6d55aeca52524578e60ecea4752c22750984d048534e5c8b2194269b84
+size 574

@@ -1,35 +1,3 @@
-<?php
-
-namespace FluentForm\Framework\Helpers;
-
-use FluentForm\Framework\Support\Arr;
-use FluentForm\Framework\Support\Helper;
-
-class ArrayHelper extends Arr
-{
-    /**
-     * Return the default value of the given value.
-     *
-     * @param  mixed $value
-     * @return mixed
-     */
-    public static function value($value)
-    {
-        return Helper::value($value);
-    }
-
-    public static function isTrue($array, $key)
-    {
-        $value = static::get($array, $key);
-
-        if (is_bool($value)) {
-            return $value;
-        }
-
-        if ('false' == $value || '0' == $value || !$value) {
-            return false;
-        }
-
-        return true;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:184abb5c3bb22d5f8d97b29aa5b59dd0ce56682adb240158b256c141a486ac1b
+size 671

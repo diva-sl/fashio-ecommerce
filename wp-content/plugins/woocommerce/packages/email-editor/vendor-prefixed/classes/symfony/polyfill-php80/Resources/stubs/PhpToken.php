@@ -1,16 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- */
-
-if (\PHP_VERSION_ID < 80000 && extension_loaded('tokenizer')) {
-    class EmailEditorVendor_PhpToken extends Symfony\Polyfill\Php80\EmailEditorVendor_PhpToken
-    {
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d754966085e1992c4252e4e945bde075d94aef8d533a78d1d75c530a9080963e
+size 411

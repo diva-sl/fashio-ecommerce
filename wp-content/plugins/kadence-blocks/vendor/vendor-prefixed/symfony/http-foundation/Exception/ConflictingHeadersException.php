@@ -1,23 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\HttpFoundation\Exception;
-
-/**
- * The HTTP request contains headers with conflicting information.
- *
- * @author Magnus Nordlander <magnus@fervo.se>
- */
-class ConflictingHeadersException extends \UnexpectedValueException implements RequestExceptionInterface
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:4f1edad5205f108815f44eb70dc2a306ddbc6600f8744617df53adb007b01dba
+size 620

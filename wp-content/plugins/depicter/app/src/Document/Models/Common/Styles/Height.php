@@ -1,24 +1,3 @@
-<?php
-namespace Depicter\Document\Models\Common\Styles;
-
-
-use Depicter\Document\CSS\Breakpoints;
-
-class Height extends States
-{
-	/**
-	 * style name
-	 */
-	const NAME = 'height';
-
-	public function set( $css ) {
-		$devices = Breakpoints::names();
-		foreach ( $devices as $device ) {
-			if ( !empty( $this->{$device}->value ) ) {
-				$css[ $device ][ self::NAME ] = $this->{$device}->value . $this->{$device}->unit;
-			}
-		}
-
-		return $css;
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:aad716609b71dbdcf8225ebbc1a48e417be3f87745ad3dd88396439db1ce2d47
+size 442

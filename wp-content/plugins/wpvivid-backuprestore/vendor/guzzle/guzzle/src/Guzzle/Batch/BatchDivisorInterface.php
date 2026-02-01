@@ -1,18 +1,3 @@
-<?php
-
-namespace Guzzle\Batch;
-
-/**
- * Interface used for dividing a queue of items into an array of batches
- */
-interface BatchDivisorInterface
-{
-    /**
-     * Divide a queue of items into an array batches
-     *
-     * @param \SplQueue $queue Queue of items to divide into batches. Items are removed as they are iterated.
-     *
-     * @return array|\Traversable Returns an array or Traversable object that contains arrays of items to transfer
-     */
-    public function createBatches(\SplQueue $queue);
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:f786346b2000a68b199c336cb751e1af60d57ab26b03383481f531c55c35ccf9
+size 510

@@ -1,23 +1,3 @@
-<?php
-/**
- * Stripe Co-branded cards compatibility class.
- *
- * @package WooCommerce Stripe
- * @since 8.3.0
- */
-
-if ( ! defined( 'ABSPATH' ) ) {
-	exit;
-}
-
-class WC_Stripe_Co_Branded_CC_Compatibility {
-	const MIN_WC_VERSION = '8.9.0';
-	/**
-	 * Determines whether the current version of WooCommerce is supported.
-	 *
-	 * @return bool
-	 */
-	public static function is_wc_supported() {
-		return 'beta' !== WC_VERSION && version_compare( WC_VERSION, self::MIN_WC_VERSION, '>' );
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:7518de27c8ffca64bee1343287801d2ff601e640e287b8e0b14bbeba618e9ac1
+size 478

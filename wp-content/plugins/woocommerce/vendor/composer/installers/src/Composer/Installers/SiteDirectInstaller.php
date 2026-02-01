@@ -1,25 +1,3 @@
-<?php
-
-namespace Composer\Installers;
-
-class SiteDirectInstaller extends BaseInstaller
-{
-    protected $locations = array(
-        'module' => 'modules/{$vendor}/{$name}/',
-        'plugin' => 'plugins/{$vendor}/{$name}/'
-    );
-
-    public function inflectPackageVars($vars)
-    {
-        return $this->parseVars($vars);
-    }
-
-    protected function parseVars($vars)
-    {
-        $vars['vendor'] = strtolower($vars['vendor']) == 'sitedirect' ? 'SiteDirect' : $vars['vendor'];
-        $vars['name'] = str_replace(array('-', '_'), ' ', $vars['name']);
-        $vars['name'] = str_replace(' ', '', ucwords($vars['name']));
-
-        return $vars;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:77378bbac691d94d2ae67f631648e34b2d1d232ee62304fa7f47af7c48e463cc
+size 654

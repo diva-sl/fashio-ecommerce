@@ -1,17 +1,3 @@
-<?php
-namespace TypeRocket\Http;
-
-use TypeRocket\Models\Model;
-
-class WordPressRestAPI
-{
-    public static function registerModelMetaFields(Model $model)
-    {
-        $type = $model->getRestMetaType();
-        $fields = $model->getRestMetaFieldsCompiled();
-
-        foreach ($fields as $field => $args) {
-            register_meta($type, $field, $args);
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:fc66144556958217275b9fc99323b0d1c000f371ee277b86b34c0f186e9fb4e4
+size 372

@@ -1,1 +1,3 @@
-<?php return array('dependencies' => array('react-jsx-runtime', 'wc-blocks-shared-context', 'wc-settings', 'wc-types', 'wp-api-fetch', 'wp-block-editor', 'wp-blocks', 'wp-components', 'wp-compose', 'wp-core-data', 'wp-data', 'wp-element', 'wp-i18n', 'wp-polyfill', 'wp-url'), 'version' => '68a9c66c46c60c834163');
+version https://git-lfs.github.com/spec/v1
+oid sha256:eb7e92c54a6fa9682a658962a3e0d95b12448f497d5952c599680f28addc7985
+size 314

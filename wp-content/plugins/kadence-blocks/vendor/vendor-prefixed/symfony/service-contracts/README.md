@@ -1,9 +1,3 @@
-Symfony Service Contracts
-=========================
-
-A set of abstractions extracted out of the Symfony components.
-
-Can be used to build on semantics that the Symfony components proved useful - and
-that already have battle tested implementations.
-
-See https://github.com/symfony/contracts/blob/main/README.md for more information.
+version https://git-lfs.github.com/spec/v1
+oid sha256:ff2443bc8f164950f38610c70ab43762a8de15ca23b88c16cd8ccfac0311fe3d
+size 332

@@ -1,24 +1,3 @@
-<?php
-/**
- * @license GPL-2.0-or-later
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-namespace KadenceWP\KadenceBlocks\enshrined\svgSanitize\data;
-
-/**
- * Interface TagInterface
- *
- * @package KadenceWP\KadenceBlocks\enshrined\svgSanitize\tags
- */
-interface TagInterface
-{
-
-    /**
-     * Returns an array of tags
-     *
-     * @return array
-     */
-    public static function getTags();
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:6be8e27c09b13ace04c5062b0bd8212953bbc439816a399e4d1b22b2218a3ff7
+size 417

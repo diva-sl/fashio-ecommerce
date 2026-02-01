@@ -1,23 +1,3 @@
-<?php
-
-namespace FluentForm\Framework\Database\Orm;
-
-use DateTime as PHPDateTime;
-use FluentForm\Framework\Database\Orm\ModelHelperTrait;
-
-Class DateTime extends PHPDateTime
-{
-    use ModelHelperTrait;
-
-    public function __construct($datetime = "now", $timezone = null)
-    {
-        $timezone = $timezone ?: $this->getTimezone();
-
-        parent::__construct($datetime, $timezone);
-    }
-
-    public function __toString()
-    {
-        return $this->format($this->getDateFormat());
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:123a76ab95125f848a2483cc096a8016c09802c68c9aedfc8b40fdbedabcef73
+size 493

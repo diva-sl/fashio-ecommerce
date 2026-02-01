@@ -1,36 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Composer\Installers;
-
-use Composer\Package\PackageInterface;
-
-class ExpressionEngineInstaller extends BaseInstaller
-{
-    /** @var array<string, string> */
-    private $ee2Locations = array(
-        'addon'   => 'system/expressionengine/third_party/{$name}/',
-        'theme'   => 'themes/third_party/{$name}/',
-    );
-
-    /** @var array<string, string> */
-    private $ee3Locations = array(
-        'addon'   => 'system/user/addons/{$name}/',
-        'theme'   => 'themes/user/{$name}/',
-    );
-
-    public function getLocations(string $frameworkType): array
-    {
-        if ($frameworkType === 'ee2') {
-            $this->locations = $this->ee2Locations;
-        } else {
-            $this->locations = $this->ee3Locations;
-        }
-
-        return $this->locations;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:dbe9526f33f85ff2139d6be848c515f24bda324d08b170707b88363a7099e891
+size 914

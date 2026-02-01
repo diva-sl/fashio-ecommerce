@@ -1,23 +1,3 @@
-<?php
-
-spl_autoload_register(function ($class) {
-    $namespace = 'FluentConversational';
-    
-    if (substr($class, 0, strlen($namespace)) !== $namespace) {
-        return;
-    }
-
-    $className = str_replace(
-        array('\\', $namespace, strtolower($namespace)),
-        array('/', 'src/classes', ''),
-        $class
-    );
-
-    $basePath = plugin_dir_path(__FILE__);
-
-    $file = $basePath.trim($className, '/').'.php';
-
-    if (is_readable($file)) {
-        include $file;
-    }
-});
+version https://git-lfs.github.com/spec/v1
+oid sha256:5bf43a3a8c2655964b525a283892321c2342959d376bd54cdf1d2848715ac85d
+size 491

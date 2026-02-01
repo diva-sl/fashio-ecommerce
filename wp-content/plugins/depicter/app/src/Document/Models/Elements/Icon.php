@@ -1,18 +1,3 @@
-<?php
-
-namespace Depicter\Document\Models\Elements;
-
-use Depicter\Document\Models\Element;
-use Depicter\Html\Html;
-
-class Icon extends Element
-{
-	/**
-	 * @throws \JsonMapper_Exception
-	 */
-	public function render(){
-		$args = $this->getDefaultAttributes();
-
-		return Html::div( $args, $this->options->content );
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:af708a6bd8740d68a85ca9af945178a86333eb9f34fac37740fe4312948853d3
+size 317

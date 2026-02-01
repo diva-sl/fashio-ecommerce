@@ -1,29 +1,3 @@
-<?php
-/**
- * Class for stock stats report querying
- *
- * $report = new \Automattic\WooCommerce\Admin\API\Reports\Stock\Stats\Query();
- * $mydata = $report->get_data();
- */
-
-namespace Automattic\WooCommerce\Admin\API\Reports\Stock\Stats;
-
-defined( 'ABSPATH' ) || exit;
-
-/**
- * API\Reports\Stock\Stats\Query
- * This query takes no arguments, so we do not inherit from GenericQuery.
- */
-class Query extends \WC_Object_Query {
-
-	/**
-	 * Get product data based on the current query vars.
-	 *
-	 * @return array
-	 */
-	public function get_data() {
-		$data_store = \WC_Data_Store::load( 'report-stock-stats' );
-		$results    = $data_store->get_data();
-		return apply_filters( 'woocommerce_analytics_stock_stats_query', $results );
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:c1d349344e51fe7d8862b236ccce0917a47756a1b61bf16e1db7e75cd2b9fce4
+size 727

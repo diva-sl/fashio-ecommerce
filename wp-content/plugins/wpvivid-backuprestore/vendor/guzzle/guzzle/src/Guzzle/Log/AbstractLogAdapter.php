@@ -1,16 +1,3 @@
-<?php
-
-namespace Guzzle\Log;
-
-/**
- * Adapter class that allows Guzzle to log data using various logging implementations
- */
-abstract class AbstractLogAdapter implements LogAdapterInterface
-{
-    protected $log;
-
-    public function getLogObject()
-    {
-        return $this->log;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:ee0810e8072ce33971fd38d7de138b1ba903fde83c91b685af52882c736425cb
+size 288

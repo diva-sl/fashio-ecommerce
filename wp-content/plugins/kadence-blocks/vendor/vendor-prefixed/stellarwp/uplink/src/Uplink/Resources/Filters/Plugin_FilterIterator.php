@@ -1,35 +1,3 @@
-<?php
-/**
- * @license GPL-2.0-or-later
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */ declare( strict_types=1 );
-
-namespace KadenceWP\KadenceBlocks\StellarWP\Uplink\Resources\Filters;
-
-use Countable;
-use FilterIterator;
-use KadenceWP\KadenceBlocks\StellarWP\Uplink\Resources\Plugin;
-
-/**
- * @method Plugin current()
- */
-class Plugin_FilterIterator extends FilterIterator implements Countable {
-
-	/**
-	 * @inheritDoc
-	 */
-	public function accept(): bool {
-		$resource = $this->getInnerIterator()->current();
-
-		return 'plugin' === $resource->get_type();
-	}
-
-	/**
-	 * @inheritDoc
-	 */
-	public function count() : int {
-		return iterator_count( $this );
-	}
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:ad5b23bb35403681c4c7e9391e058b3ef817cbc2552aed3ac1aed8a001d992cf
+size 682

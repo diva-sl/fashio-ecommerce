@@ -1,16 +1,3 @@
-<?php
-
-namespace Box\Spout\Common;
-
-/**
- * Class Type
- * This class references the supported types
- *
- * @api
- */
-abstract class Type
-{
-    const CSV = 'csv';
-    const XLSX = 'xlsx';
-    const ODS = 'ods';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:37fe37c774ce80c372ee08c915467f224568dee46c81a215232f523a94dd1bb2
+size 209

@@ -1,28 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Contracts\HttpClient;
-
-/**
- * Yields response chunks, returned by HttpClientInterface::stream().
- *
- * @author Nicolas Grekas <p@tchwork.com>
- *
- * @extends \Iterator<ResponseInterface, ChunkInterface>
- */
-interface ResponseStreamInterface extends \Iterator
-{
-    public function key(): ResponseInterface;
-
-    public function current(): ChunkInterface;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d8b963443d8d38fd5ee2d5af3433e8255cfcd394098a4f295b4a68df2489615b
+size 705

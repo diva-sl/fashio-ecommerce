@@ -1,33 +1,3 @@
-<?php
-
-namespace Depicter\Document\Models\Traits;
-
-use Depicter\Document\CSS\Breakpoints;
-
-trait HoverAbleStyleTrait {
-
-	/**
-	 * @var array
-	 */
-	protected $hoverEnabled = [];
-
-	public function setHoverStatus( $hoverEnabledList ){
-		$this->hoverEnabled = (array) $hoverEnabledList;
-		return $this;
-	}
-
-	public function inHoverState(){
-		return ! empty( $this->hoverEnabled );
-	}
-
-	public function isHoverEnabled( $breakpoint = 'default' ){
-		return !empty( $this->hoverEnabled[$breakpoint] );
-	}
-
-	public function isHoverDisabled( $breakpoint = 'default' ){
-		return isset( $this->hoverEnabled[$breakpoint] ) && ! $this->hoverEnabled[$breakpoint];
-	}
-
-}
-
-
+version https://git-lfs.github.com/spec/v1
+oid sha256:a8d056280d5fe45e71492e06eaacb5bdd35d3c5ae79d77243b927400f8976e9b
+size 656

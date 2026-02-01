@@ -1,15 +1,3 @@
-<?php
-namespace {{namespace}};
-
-use TypeRocket\Utility\Jobs\Interfaces\AllowOneInSchedule;
-use TypeRocket\Utility\Jobs\Interfaces\WithoutOverlapping;
-use TypeRocket\Utility\Jobs\Job;
-
-class {{class}} extends Job
-{
-    public function handle()
-    {
-        // Do stuff when job is called
-        $payload = $this->payload;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5093fc2391d2a0ecb64e5e5121d9ff42fdfb2c00062127e342b8daf793087ace
+size 330

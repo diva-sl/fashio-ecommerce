@@ -1,26 +1,3 @@
-<?php
-
-namespace Guzzle\Http\Message\Header;
-
-use Guzzle\Http\Message\Header;
-
-/**
- * Default header factory implementation
- */
-class HeaderFactory implements HeaderFactoryInterface
-{
-    /** @var array */
-    protected $mapping = array(
-        'cache-control' => 'Guzzle\Http\Message\Header\CacheControl',
-        'link'          => 'Guzzle\Http\Message\Header\Link',
-    );
-
-    public function createHeader($header, $value = null)
-    {
-        $lowercase = strtolower($header);
-
-        return isset($this->mapping[$lowercase])
-            ? new $this->mapping[$lowercase]($header, $value)
-            : new Header($header, $value);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:3c1d665635935371ec6945f70e10db47176c89b3e77ba37f32a3d7942f618d41
+size 646

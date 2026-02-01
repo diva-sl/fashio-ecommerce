@@ -1,14 +1,3 @@
-<?php
-/**
- * Class Aliases for graceful Backwards compatibility.
- *
- * This file is autoloaded via composer.json and maps the old namespaces to deprecation handlers.
- */
-
-declare(strict_types=1);
-
-use Automattic\WooCommerce\Admin\Features\Navigation\RemovedDeprecated;
-
-class_alias( RemovedDeprecated::class, \Automattic\WooCommerce\Admin\Features\Navigation\Screen::class );
-class_alias( RemovedDeprecated::class, \Automattic\WooCommerce\Admin\Features\Navigation\Menu::class );
-class_alias( RemovedDeprecated::class, \Automattic\WooCommerce\Admin\Features\Navigation\CoreMenu::class );
+version https://git-lfs.github.com/spec/v1
+oid sha256:64654395287dff0e5c8bfa6f576582b579043e93d94eb59724374362c95e4e16
+size 588

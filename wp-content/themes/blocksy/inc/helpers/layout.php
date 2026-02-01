@@ -1,13 +1,3 @@
-<?php
-
-function blocksy_normalize_layout($render_layout = [], $default_render_layout = []) {
-	$render_ids = array_column($render_layout, 'id');
-
-	foreach ($default_render_layout as $item) {
-		if (! in_array($item['id'], $render_ids)) {
-			$render_layout[] = $item;
-		}
-	}
-
-	return $render_layout;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:38ee57c3d1931c075db30420c958a181b23ca8285952ec8c765fcab06ba976eb
+size 299

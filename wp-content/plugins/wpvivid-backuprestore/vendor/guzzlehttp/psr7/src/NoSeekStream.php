@@ -1,25 +1,3 @@
-<?php
-
-namespace WPvividGuzzleHttp\Psr7;
-
-use WPvividPsr\Http\Message\StreamInterface;
-
-/**
- * Stream decorator that prevents a stream from being seeked.
- *
- * @final
- */
-class NoSeekStream implements StreamInterface
-{
-    use StreamDecoratorTrait;
-
-    public function seek($offset, $whence = SEEK_SET)
-    {
-        throw new \RuntimeException('Cannot seek a NoSeekStream');
-    }
-
-    public function isSeekable()
-    {
-        return false;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:dd0fa1cadcf85fdc8e925f4b11aa85a23406d7ba66b4209f07708890a410a6c8
+size 453

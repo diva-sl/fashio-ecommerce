@@ -1,23 +1,3 @@
-<?php
-
-namespace Automattic\WooCommerce\Blueprint;
-
-use Automattic\WooCommerce\Blueprint\Exporters\ExportInstallPluginSteps;
-use Automattic\WooCommerce\Blueprint\Exporters\ExportInstallThemeSteps;
-
-/**
- * Built-in exporters.
- */
-class BuiltInExporters {
-	/**
-	 * Get all built-in exporters.
-	 *
-	 * @return array List of all built-in exporters.
-	 */
-	public function get_all() {
-		return array(
-			new ExportInstallPluginSteps(),
-			new ExportInstallThemeSteps(),
-		);
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:92b3fcbaa04c225b2d6682153fcf5fc36484d6a3634e17d08336659a57180108
+size 474

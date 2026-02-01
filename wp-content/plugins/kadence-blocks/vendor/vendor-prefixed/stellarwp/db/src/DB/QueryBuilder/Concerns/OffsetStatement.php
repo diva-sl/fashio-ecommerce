@@ -1,35 +1,3 @@
-<?php
-/**
- * @license GPL-2.0
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\StellarWP\DB\QueryBuilder\Concerns;
-
-/**
- * @since 1.0.0
- */
-trait OffsetStatement {
-	/**
-	 * @var int
-	 */
-	protected $offset;
-
-	/**
-	 * @param  int  $offset
-	 *
-	 * @return $this
-	 */
-	public function offset( $offset ) {
-		$this->offset = (int) $offset;
-
-		return $this;
-	}
-
-	protected function getOffsetSQL() {
-		return $this->limit && $this->offset
-			? [ "OFFSET {$this->offset}" ]
-			: [];
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:601993bc0307b35a69183151c104b0dd9bec65d17dfb2c946e1cd68e2b1e4840
+size 539

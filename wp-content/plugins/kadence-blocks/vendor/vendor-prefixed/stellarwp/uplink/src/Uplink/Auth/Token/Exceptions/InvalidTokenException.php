@@ -1,12 +1,3 @@
-<?php
-/**
- * @license GPL-2.0-or-later
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */ declare( strict_types=1 );
-
-namespace KadenceWP\KadenceBlocks\StellarWP\Uplink\Auth\Token\Exceptions;
-
-final class InvalidTokenException extends \Exception {
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:60175cbc708958ad5d7fdc866a1d0199bb41afaba6c5c1f88de9a9ad960205e6
+size 273

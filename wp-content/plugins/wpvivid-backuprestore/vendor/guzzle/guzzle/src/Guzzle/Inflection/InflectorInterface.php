@@ -1,27 +1,3 @@
-<?php
-
-namespace Guzzle\Inflection;
-
-/**
- * Inflector interface used to convert the casing of words
- */
-interface InflectorInterface
-{
-    /**
-     * Converts strings from camel case to snake case (e.g. CamelCase camel_case).
-     *
-     * @param string $word Word to convert to snake case
-     *
-     * @return string
-     */
-    public function snake($word);
-
-    /**
-     * Converts strings from snake_case to upper CamelCase
-     *
-     * @param string $word Value to convert into upper CamelCase
-     *
-     * @return string
-     */
-    public function camel($word);
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:e4fb1a459d91c461cf92b86772c66e209b626c8cb602527b544d229b4e94f303
+size 574

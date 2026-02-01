@@ -1,29 +1,3 @@
-<?php
-namespace {{namespace}};
-
-use {{user}};
-use TypeRocket\Models\AuthUser;
-use TypeRocket\Auth\Policy;
-
-class {{auth}} extends Policy
-{
-    public function update(AuthUser $auth, $object)
-    {
-        return false;
-    }
-
-    public function create(AuthUser $auth, $object)
-    {
-        return false;
-    }
-
-    public function read(AuthUser $auth, $object)
-    {
-        return false;
-    }
-
-    public function destroy(AuthUser $auth, $object)
-    {
-        return false;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:2dc6d8898a37057e9032fdd955c9d94886edc21f6d132b8fa837fe6029bf3eb8
+size 486

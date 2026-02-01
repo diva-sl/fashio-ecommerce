@@ -1,18 +1,3 @@
-<?php
-if ( ! defined( 'ABSPATH' ) ) {
-	exit; // Exit if accessed directly
-}
-?>
-
-<?php do_action( 'woocommerce_email_header', $email_heading, $email ); ?>
-
-<p>
-	<?php
-	// translators: 1) name of the blog, 2) link to payment re-authentication URL, note: no full stop due to url at the end
-	echo wp_kses( sprintf( _x( 'The automatic payment to renew your subscription with %1$s has failed. To reactivate the subscription, please login and authorize the renewal from your account page: %2$s', 'In failed renewal authentication email', 'woocommerce-gateway-stripe' ), esc_html( get_bloginfo( 'name' ) ), '<a href="' . esc_url( $authorization_url ) . '">' . esc_html__( 'Authorize the payment &raquo;', 'woocommerce-gateway-stripe' ) . '</a>' ), [ 'a' => [ 'href' => true ] ] );
-	?>
-</p>
-
-<?php do_action( 'woocommerce_subscriptions_email_order_details', $order, $sent_to_admin, $plain_text, $email ); ?>
-
-<?php do_action( 'woocommerce_email_footer', $email ); ?>
+version https://git-lfs.github.com/spec/v1
+oid sha256:627684c3cbadb91a95253dbf19f6830de6cf30bc3b611546a3dd2018016b3abe
+size 958

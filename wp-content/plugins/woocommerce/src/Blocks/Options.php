@@ -1,11 +1,3 @@
-<?php
-namespace Automattic\WooCommerce\Blocks;
-
-/**
- * Contains all the option names used by the plugin.
- */
-class Options {
-
-	const WC_BLOCK_VERSION                                       = 'wc_blocks_version';
-	const WC_BLOCK_USE_BLOCKIFIED_PRODUCT_GRID_BLOCK_AS_TEMPLATE = 'wc_blocks_use_blockified_product_grid_block_as_template';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:56a0f4e03443dc8523c95a2cb708166fb4cd4c0e07b5ad286d431e11e7cf6e4f
+size 336

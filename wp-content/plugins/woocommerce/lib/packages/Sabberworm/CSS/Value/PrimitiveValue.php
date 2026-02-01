@@ -1,14 +1,3 @@
-<?php
-
-namespace Automattic\WooCommerce\Vendor\Sabberworm\CSS\Value;
-
-abstract class PrimitiveValue extends Value
-{
-    /**
-     * @param int $iLineNo
-     */
-    public function __construct($iLineNo = 0)
-    {
-        parent::__construct($iLineNo);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:05396be18de7c4b6127fea3754a1edce00f49356465700a826197ef0cf285ced
+size 258

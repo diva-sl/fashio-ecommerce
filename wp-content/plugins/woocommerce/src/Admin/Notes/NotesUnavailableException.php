@@ -1,15 +1,3 @@
-<?php
-/**
- * WooCommerce Admin Notes Unavailable Exception Class
- *
- * Exception class thrown when an attempt to use notes is made but notes are unavailable.
- */
-
-namespace Automattic\WooCommerce\Admin\Notes;
-
-defined( 'ABSPATH' ) || exit;
-
-/**
- * Notes\NotesUnavailableException class.
- */
-class NotesUnavailableException extends \WC_Data_Exception {}
+version https://git-lfs.github.com/spec/v1
+oid sha256:6d50cef74536bdb59b2e40320d46497fa3a805268f44c116967f2fe33a365fc3
+size 353

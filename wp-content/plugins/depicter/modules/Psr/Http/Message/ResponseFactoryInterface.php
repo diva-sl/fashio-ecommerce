@@ -1,18 +1,3 @@
-<?php
-
-namespace Depicter\Psr\Http\Message;
-
-interface ResponseFactoryInterface
-{
-    /**
-     * Create a new response.
-     *
-     * @param int $code HTTP status code; defaults to 200
-     * @param string $reasonPhrase Reason phrase to associate with status code
-     *     in generated response; if none is provided implementations MAY use
-     *     the defaults as suggested in the HTTP specification.
-     *
-     * @return ResponseInterface
-     */
-    public function createResponse(int $code = 200, string $reasonPhrase = ''): ResponseInterface;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:bd091562aa3f51d139cce628ce5e15c8194f4081ac2dd0b59a71fac4112d017a
+size 555

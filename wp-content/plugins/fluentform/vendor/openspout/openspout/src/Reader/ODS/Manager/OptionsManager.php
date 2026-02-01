@@ -1,32 +1,3 @@
-<?php
-
-namespace OpenSpout\Reader\ODS\Manager;
-
-use OpenSpout\Common\Manager\OptionsManagerAbstract;
-use OpenSpout\Reader\Common\Entity\Options;
-
-/**
- * ODS Reader options manager.
- */
-class OptionsManager extends OptionsManagerAbstract
-{
-    /**
-     * {@inheritdoc}
-     */
-    protected function getSupportedOptions()
-    {
-        return [
-            Options::SHOULD_FORMAT_DATES,
-            Options::SHOULD_PRESERVE_EMPTY_ROWS,
-        ];
-    }
-
-    /**
-     * {@inheritdoc}
-     */
-    protected function setDefaultOptions()
-    {
-        $this->setOption(Options::SHOULD_FORMAT_DATES, false);
-        $this->setOption(Options::SHOULD_PRESERVE_EMPTY_ROWS, false);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d68c272dc1ecc7cc90ca9bd991a3ece51428fc776697d41d62d03a932b6a9cdd
+size 680

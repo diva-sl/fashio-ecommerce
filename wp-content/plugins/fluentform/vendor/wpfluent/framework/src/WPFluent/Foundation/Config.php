@@ -1,30 +1,3 @@
-<?php
-
-namespace FluentForm\Framework\Foundation;
-
-use FluentForm\Framework\Support\Arr;
-
-class Config
-{
-    protected $data = null;
-
-    public function __construct($data)
-    {
-        $this->data = $data;
-    }
-
-    public function all()
-    {
-        return $this->get();
-    }
-
-    public function get($key = null, $default = null)
-    {
-        return $key ? Arr::get($this->data, $key, $default) : $this->data;
-    }
-
-    public function set($key, $value)
-    {
-        Arr::set($this->data, $key, $value);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:8575ca08fdf9469209cf0a404e4a78c288a80ca024b8d788930854e160e24836
+size 522

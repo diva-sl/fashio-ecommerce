@@ -1,26 +1,3 @@
-<?php
-/**
- * @license GPL-2.0-or-later
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */ declare( strict_types=1 );
-
-namespace KadenceWP\KadenceBlocks\StellarWP\Uplink\View;
-
-use KadenceWP\KadenceBlocks\StellarWP\Uplink\Contracts\Abstract_Provider;
-use KadenceWP\KadenceBlocks\StellarWP\Uplink\View\Contracts\View;
-
-final class Provider extends Abstract_Provider {
-
-	/**
-	 * Configure the View Renderer.
-	 */
-	public function register() {
-		$this->container->singleton(
-			WordPress_View::class,
-			new WordPress_View( __DIR__ . '/../../views' )
-		);
-
-		$this->container->bind( View::class, $this->container->get( WordPress_View::class ) );
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:8a687b3e78de0a2a8d869f409caf6022001154971facd87898faa7aaa56a6220
+size 669

@@ -1,27 +1,3 @@
-<?php
-namespace WPvividGuzzleHttp\Exception;
-
-use WPvividPsr\Http\Message\StreamInterface;
-
-/**
- * Exception thrown when a seek fails on a stream.
- */
-class SeekException extends \RuntimeException implements GuzzleException
-{
-    private $stream;
-
-    public function __construct(StreamInterface $stream, $pos = 0, $msg = '')
-    {
-        $this->stream = $stream;
-        $msg = $msg ?: 'Could not seek the stream to position ' . $pos;
-        parent::__construct($msg);
-    }
-
-    /**
-     * @return StreamInterface
-     */
-    public function getStream()
-    {
-        return $this->stream;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:3145c5006d0c686a57b68da305c6ced992b22d46dbf8f6f7794fdec239652600
+size 602

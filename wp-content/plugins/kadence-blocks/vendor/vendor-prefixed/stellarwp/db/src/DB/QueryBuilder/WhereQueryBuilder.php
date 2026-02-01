@@ -1,24 +1,3 @@
-<?php
-/**
- * @license GPL-2.0
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\StellarWP\DB\QueryBuilder;
-
-use KadenceWP\KadenceBlocks\StellarWP\DB\QueryBuilder\Concerns\WhereClause;
-
-/**
- * @since 1.0.0
- */
-class WhereQueryBuilder {
-	use WhereClause;
-
-	/**
-	 * @return string[]
-	 */
-	public function getSQL() {
-		return $this->getWhereSQL();
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:4062cccb9109ab23c034c9e80f359e3111d62ccebe7d8df472f5569a2c34c971
+size 407

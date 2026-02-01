@@ -1,22 +1,3 @@
-<?php
-/**
- * @license BSD-3-Clause
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-declare(strict_types=1);
-
-namespace KadenceWP\KadenceBlocks\Dotenv\Store;
-
-interface StoreInterface
-{
-    /**
-     * Read the content of the environment file(s).
-     *
-     * @throws \KadenceWP\KadenceBlocks\Dotenv\Exception\InvalidEncodingException|\KadenceWP\KadenceBlocks\Dotenv\Exception\InvalidPathException
-     *
-     * @return string
-     */
-    public function read();
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:b94e336b286dcfff667131a980ed5db57cffbf4a1723816d0883e4c0b8767418
+size 490

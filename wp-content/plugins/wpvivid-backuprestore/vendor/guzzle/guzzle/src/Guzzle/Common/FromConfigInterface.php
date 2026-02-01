@@ -1,18 +1,3 @@
-<?php
-
-namespace Guzzle\Common;
-
-/**
- * Interfaces that adds a factory method which is used to instantiate a class from an array of configuration options.
- */
-interface FromConfigInterface
-{
-    /**
-     * Static factory method used to turn an array or collection of configuration data into an instantiated object.
-     *
-     * @param array|Collection $config Configuration data
-     *
-     * @return FromConfigInterface
-     */
-    public static function factory($config = array());
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:0abc99781d3aca1d00d75840e1944c405100204d1ecbc6a45c990285fc162349
+size 487

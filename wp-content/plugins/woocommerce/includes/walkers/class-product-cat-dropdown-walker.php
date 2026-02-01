@@ -1,11 +1,3 @@
-<?php
-/**
- * Legacy WC_Product_Cat_Dropdown_Walker file
- *
- * @package WooCommerce\Classes\Walkers
- * @deprecated 3.4.0
- */
-
-defined( 'ABSPATH' ) || exit;
-
-require dirname( __FILE__ ) . '/class-wc-product-cat-dropdown-walker.php';
+version https://git-lfs.github.com/spec/v1
+oid sha256:3831b2016598b53f6edad34b6a9bbf4d7c19b46ea25095f1956d4cb6b45bfe83
+size 231

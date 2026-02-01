@@ -1,18 +1,3 @@
-<?php
-
-namespace Guzzle\Service\Command\LocationVisitor\Request;
-
-use Guzzle\Http\Message\RequestInterface;
-use Guzzle\Service\Command\CommandInterface;
-use Guzzle\Service\Description\Parameter;
-
-/**
- * Visitor used to apply a parameter to a POST field
- */
-class PostFieldVisitor extends AbstractRequestVisitor
-{
-    public function visit(CommandInterface $command, RequestInterface $request, Parameter $param, $value)
-    {
-        $request->setPostField($param->getWireName(), $this->prepareValue($value, $param));
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:6e840ad1b27dd8b3f4a3e17d819c408eb01191d0c660779cd8ee548e473068c3
+size 525

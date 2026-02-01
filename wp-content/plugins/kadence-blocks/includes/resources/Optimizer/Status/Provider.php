@@ -1,27 +1,3 @@
-<?php declare( strict_types=1 );
-
-namespace KadenceWP\KadenceBlocks\Optimizer\Status;
-
-use KadenceWP\KadenceBlocks\Optimizer\Status\Meta;
-use KadenceWP\KadenceBlocks\StellarWP\ProphecyMonorepo\Container\Contracts\Provider as Provider_Contract;
-
-final class Provider extends Provider_Contract {
-
-	public function register(): void {
-		$this->container->singleton( Meta::class, Meta::class );
-
-		add_action(
-			'init',
-			$this->container->callback( Meta::class, 'register_meta' )
-		);
-
-		add_action(
-			'updated_post_meta',
-			function ( $meta_id, $post_id, $meta_key, $value ) {
-				$this->container->get( Meta::class )->maybe_clear_optimizer_data( $post_id, $meta_key, $value );
-			},
-			10,
-			4
-		);
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:575f79d1acd24dd40982ebbe3bfe02d313ece3afc9b84bfc245642781e43dfba
+size 707

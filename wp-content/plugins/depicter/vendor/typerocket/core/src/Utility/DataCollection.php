@@ -1,30 +1,3 @@
-<?php
-namespace TypeRocket\Utility;
-
-use TypeRocket\Interfaces\Formable;
-use TypeRocket\Models\Traits\FieldValue;
-
-class DataCollection implements Formable
-{
-    use FieldValue;
-
-    protected $data;
-
-    /**
-     * DataCollection
-     *
-     * @param array|object $data
-     */
-    public function __construct($data)
-    {
-        $this->data = $data;
-    }
-
-    /**
-     * @return array|object
-     */
-    public function getFormFields()
-    {
-        return $this->data;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:41a1171e4f47332d07222b8be848e4c4d8edbf717f6bf151b3d7715621724171
+size 481

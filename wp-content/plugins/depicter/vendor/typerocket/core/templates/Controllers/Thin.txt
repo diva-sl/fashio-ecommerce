@@ -1,9 +1,3 @@
-<?php
-namespace {{namespace}};
-
-use TypeRocket\Controllers\Controller;
-
-class {{controller}} extends Controller
-{
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:308305a18028dd4220aa314088683231b05b53e7150b9b5ba488ae3cdf020183
+size 117

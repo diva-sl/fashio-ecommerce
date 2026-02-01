@@ -1,17 +1,3 @@
-<?php
-
-// SPDX-FileCopyrightText: 2004-2023 Ryan Parman, Sam Sneddon, Ryan McCue
-// SPDX-License-Identifier: BSD-3-Clause
-
-declare(strict_types=1);
-
-/**
- * SimplePie class.
- *
- * Class for backward compatibility.
- *
- * @deprecated Use {@see SimplePie} directly
- */
-class SimplePie_Core extends SimplePie
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:92b7b9142dd088c9c1606d80dc771038ec333d45f140db5510b7652f58025b83
+size 308

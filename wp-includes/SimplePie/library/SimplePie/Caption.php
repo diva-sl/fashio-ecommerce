@@ -1,20 +1,3 @@
-<?php
-
-// SPDX-FileCopyrightText: 2004-2023 Ryan Parman, Sam Sneddon, Ryan McCue
-// SPDX-License-Identifier: BSD-3-Clause
-
-declare(strict_types=1);
-
-use SimplePie\Caption;
-
-class_exists('SimplePie\Caption');
-
-// @trigger_error(sprintf('Using the "SimplePie_Caption" class is deprecated since SimplePie 1.7.0, use "SimplePie\Caption" instead.'), \E_USER_DEPRECATED);
-
-/** @phpstan-ignore-next-line */
-if (\false) {
-    /** @deprecated since SimplePie 1.7.0, use "SimplePie\Caption" instead */
-    class SimplePie_Caption extends Caption
-    {
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:9db2576afc1d520c8aabc890ab89fabd64d7cb55e0d112837d474dd97872825a
+size 550

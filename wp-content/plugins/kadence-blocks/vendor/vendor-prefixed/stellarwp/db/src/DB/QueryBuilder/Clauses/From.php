@@ -1,34 +1,3 @@
-<?php
-/**
- * @license GPL-2.0
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\StellarWP\DB\QueryBuilder\Clauses;
-
-use KadenceWP\KadenceBlocks\StellarWP\DB\QueryBuilder\QueryBuilder;
-
-/**
- * @since 1.0.0
- */
-class From {
-	/**
-	 * @var string|RawSQL
-	 */
-	public $table;
-
-	/**
-	 * @var string
-	 */
-	public $alias;
-
-	/**
-	 * @param  string|RawSQL  $table
-	 * @param  string|null  $alias
-	 */
-	public function __construct( $table, $alias = '' ) {
-		$this->table = QueryBuilder::prefixTable( $table );
-		$this->alias = is_scalar( $alias ) ? trim( (string) $alias ) : '';
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:1431d182312a02919913cb1bee1085fa92226b6081c63a160abc89542a6043dd
+size 631

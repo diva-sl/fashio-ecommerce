@@ -1,27 +1,3 @@
-<?php
-
-namespace Guzzle\Http\QueryAggregator;
-
-use Guzzle\Http\QueryString;
-
-/**
- * Aggregates nested query string variables using PHP style []
- */
-class PhpAggregator implements QueryAggregatorInterface
-{
-    public function aggregate($key, $value, QueryString $query)
-    {
-        $ret = array();
-
-        foreach ($value as $k => $v) {
-            $k = "{$key}[{$k}]";
-            if (is_array($v)) {
-                $ret = array_merge($ret, self::aggregate($k, $v, $query));
-            } else {
-                $ret[$query->encodeValue($k)] = $query->encodeValue($v);
-            }
-        }
-
-        return $ret;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:f61c516b93c6df5557b43312e9b2897816913bb83a2f07aaed3add02e5b7529e
+size 628

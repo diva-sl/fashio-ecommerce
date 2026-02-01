@@ -1,13 +1,3 @@
-<?php
-function includeIfExists($file)
-{
-    if (file_exists($file)) {
-        return include $file;
-    }
-}
-if ((!$loader = includeIfExists(__DIR__ . '/../vendor/autoload.php')) && (!$loader = includeIfExists(__DIR__ . '/../../../autoload.php'))) {
-    die('You must set up the project dependencies, run the following commands:'.PHP_EOL.
-        'curl -s http://getcomposer.org/installer | php'.PHP_EOL.
-        'php composer.phar install'.PHP_EOL);
-}
-return $loader;
+version https://git-lfs.github.com/spec/v1
+oid sha256:9a026219ec053c169a3096bec1720c97aa5e338353cd37336df2e6ac9a85fef9
+size 468

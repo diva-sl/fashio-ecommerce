@@ -1,17 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Composer\Installers;
-
-class KodiCMSInstaller extends BaseInstaller
-{
-    /** @var array<string, string> */
-    protected $locations = array(
-        'plugin' => 'cms/plugins/{$name}/',
-        'media'  => 'cms/media/vendor/{$name}/'
-    );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:bc6c5a545585b9f79ec4ffe47a64ca81aa85db906aff61643a35b8d15de15107
+size 376

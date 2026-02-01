@@ -1,22 +1,3 @@
-<?php
-/**
- * Copyright 2010-2013 Amazon.com, Inc. or its affiliates. All Rights Reserved.
- *
- * Licensed under the Apache License, Version 2.0 (the "License").
- * You may not use this file except in compliance with the License.
- * A copy of the License is located at
- *
- * http://aws.amazon.com/apache2.0
- *
- * or in the "license" file accompanying this file. This file is distributed
- * on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either
- * express or implied. See the License for the specific language governing
- * permissions and limitations under the License.
- */
-
-namespace Aws\S3\Exception;
-
-/**
- * The AWS Access Key Id you provided does not exist in our records.
- */
-class InvalidAccessKeyIdException extends S3Exception {}
+version https://git-lfs.github.com/spec/v1
+oid sha256:c7774837d994bb8db3fd3556cd25b16e5b32e66c7612923b085900198b6556f5
+size 755

@@ -1,18 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Composer\Installers;
-
-class KnownInstaller extends BaseInstaller
-{
-    /** @var array<string, string> */
-    protected $locations = array(
-        'plugin'    => 'IdnoPlugins/{$name}/',
-        'theme'     => 'Themes/{$name}/',
-        'console'   => 'ConsolePlugins/{$name}/',
-    );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:f426d85e43c53a1347b233f64f79cca8e41489336c541e4905013eebea446b01
+size 421

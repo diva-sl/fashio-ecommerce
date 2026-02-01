@@ -1,32 +1,3 @@
-<?php
-namespace TypeRocket\Utility\Validators;
-
-use TypeRocket\Utility\Validator;
-
-class MinLengthValidator extends ValidatorRule
-{
-    public CONST KEY = 'min';
-
-    public function validate(): bool
-    {
-        /**
-         * @var $option
-         * @var $option2
-         * @var $option3
-         * @var $full_name
-         * @var $field_name
-         * @var $value
-         * @var $type
-         * @var Validator $validator
-         */
-        extract($this->args);
-
-        $option = (int) $option;
-
-        if( mb_strlen($value) < $option ) {
-            $this->error = sprintf(__("must be at least %s characters.",'typerocket-domain'), $option);
-        }
-
-        return !$this->error;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:8ef46680a6118d7777df731ae779221501c44eb937c4cf5e571853f79a4ef3e0
+size 702

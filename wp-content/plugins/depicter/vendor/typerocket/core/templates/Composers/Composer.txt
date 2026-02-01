@@ -1,9 +1,3 @@
-<?php
-namespace {{namespace}};
-
-use TypeRocket\Template\Composer;
-
-class {{class}} extends Composer
-{
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d87fc1f3954f2ff2117a8b8242e3d4cd98f6f493db2cca544169f4a1bacbce70
+size 104

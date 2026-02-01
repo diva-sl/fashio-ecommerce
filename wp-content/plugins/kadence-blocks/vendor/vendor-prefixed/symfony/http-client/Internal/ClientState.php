@@ -1,28 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\HttpClient\Internal;
-
-/**
- * Internal representation of the client state.
- *
- * @author Alexander M. Turek <me@derrabus.de>
- *
- * @internal
- */
-class ClientState
-{
-    public $handlesActivity = [];
-    public $openHandles = [];
-    public $lastTimeout;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:2b7cfae7a83838f5dc75dfb111fbb0b6a035fc27854abb92f1d8e1724c8dc62f
+size 614

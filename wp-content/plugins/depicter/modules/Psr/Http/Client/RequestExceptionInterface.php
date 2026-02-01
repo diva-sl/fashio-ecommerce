@@ -1,24 +1,3 @@
-<?php
-
-namespace Depicter\Psr\Http\Client;
-
-use Depicter\Psr\Http\Message\RequestInterface;
-
-/**
- * Exception for when a request failed.
- *
- * Examples:
- *      - Request is invalid (e.g. method is missing)
- *      - Runtime request errors (e.g. the body stream is not seekable)
- */
-interface RequestExceptionInterface extends ClientExceptionInterface
-{
-    /**
-     * Returns the request.
-     *
-     * The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
-     *
-     * @return RequestInterface
-     */
-    public function getRequest(): RequestInterface;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:c97fa0a6cd8d7ea5168692ef11787b1c9317da73ce307560f4495dbcf13140a5
+size 604

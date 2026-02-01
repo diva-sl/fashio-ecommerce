@@ -1,15 +1,3 @@
-<?php
-/**
- * Load up extra automatic mappings for the CSV importer.
- *
- * @package WooCommerce\Admin\Importers
- */
-
-if ( ! defined( 'ABSPATH' ) ) {
-	exit;
-}
-
-require dirname( __FILE__ ) . '/default.php';
-require dirname( __FILE__ ) . '/generic.php';
-require dirname( __FILE__ ) . '/shopify.php';
-require dirname( __FILE__ ) . '/wordpress.php';
+version https://git-lfs.github.com/spec/v1
+oid sha256:3c839f212513864c5f7435e64040bd9dec2d94643066372497caf61640fad80e
+size 344

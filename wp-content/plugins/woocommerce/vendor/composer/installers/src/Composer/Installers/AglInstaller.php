@@ -1,21 +1,3 @@
-<?php
-namespace Composer\Installers;
-
-class AglInstaller extends BaseInstaller
-{
-    protected $locations = array(
-        'module' => 'More/{$name}/',
-    );
-
-    /**
-     * Format package name to CamelCase
-     */
-    public function inflectPackageVars($vars)
-    {
-        $vars['name'] = preg_replace_callback('/(?:^|_|-)(.?)/', function ($matches) {
-            return strtoupper($matches[1]);
-        }, $vars['name']);
-
-        return $vars;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:bc006e283bbd7472e767e9619b7ea1e3cf0561a8b8d41a4259a9a1746c6bcd02
+size 457

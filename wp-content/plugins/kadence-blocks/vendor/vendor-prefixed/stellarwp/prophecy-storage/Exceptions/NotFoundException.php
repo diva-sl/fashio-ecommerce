@@ -1,17 +1,3 @@
-<?php
-/**
- * @license GPL-2.0-only
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */ declare(strict_types=1);
-
-namespace KadenceWP\KadenceBlocks\StellarWP\ProphecyMonorepo\Storage\Exceptions;
-
-use Exception;
-
-final class NotFoundException extends StorageException
-{
-	public static function pathNotFound(string $path, ?Exception $previous = null): NotFoundException {
-		return new self(sprintf('The path "%s" does not exist', $path), 0, $previous);
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:0eb355657082f4925502efe79c8b1e8c95172661ade8aac7484423be64a02511
+size 476

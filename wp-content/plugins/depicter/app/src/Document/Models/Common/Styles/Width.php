@@ -1,24 +1,3 @@
-<?php
-namespace Depicter\Document\Models\Common\Styles;
-
-
-use Depicter\Document\CSS\Breakpoints;
-
-class Width extends States
-{
-	/**
-	 * style name
-	 */
-	const NAME = 'width';
-
-	public function set( $css ) {
-		$devices = Breakpoints::names();
-		foreach ( $devices as $device ) {
-			if ( !empty( $this->{$device}->value ) ) {
-				$css[ $device ][ self::NAME ] = $this->{$device}->value . $this->{$device}->unit;
-			}
-		}
-
-		return $css;
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:f5107891d09c7cabab69f822575c8f19adba034688ca93d721e7b53485f83ee9
+size 440

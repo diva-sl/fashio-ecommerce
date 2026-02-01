@@ -1,23 +1,3 @@
-<?php
-namespace Automattic\WooCommerce\Blocks;
-
-use Automattic\WooCommerce\Admin\Notes\Note;
-use Automattic\WooCommerce\Admin\Notes\Notes;
-
-/**
- * A class used to display inbox messages to merchants in the WooCommerce Admin dashboard.
- *
- * @package Automattic\WooCommerce\Blocks
- * @since x.x.x
- */
-class InboxNotifications {
-
-	const SURFACE_CART_CHECKOUT_NOTE_NAME = 'surface_cart_checkout';
-
-	/**
-	 * Deletes the note.
-	 */
-	public static function delete_surface_cart_checkout_blocks_notification() {
-		Notes::delete_notes_with_name( self::SURFACE_CART_CHECKOUT_NOTE_NAME );
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:630c757e457eb1953d498b5e651552888fbd453915b957fa6a9043edc967ab3b
+size 583

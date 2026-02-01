@@ -1,24 +1,3 @@
-<?php
-namespace TypeRocket\Http\Middleware;
-
-use TypeRocket\Exceptions\HttpError;
-
-/**
- * Class CanManageOptions
- *
- * Validate that the user can manage options and if the user can
- * not invalidate the response.
- *
- * @package TypeRocket\Http\Middleware
- */
-class CanManageOptions extends Middleware
-{
-    public function handle() {
-
-        if ( ! current_user_can( 'manage_options' ) && ! $this->isHook() ) {
-            HttpError::abort(401);
-        }
-
-        $this->next->handle();
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:77d1c2f47a9464738c7dae9ea1e13015a6b50dde507bf6de806132976b85a6b0
+size 496

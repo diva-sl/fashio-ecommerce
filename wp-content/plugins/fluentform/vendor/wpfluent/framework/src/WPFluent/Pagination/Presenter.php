@@ -1,19 +1,3 @@
-<?php
-
-namespace FluentForm\Framework\Pagination;
-
-interface Presenter
-{
-    /**
-     * Render the given paginator.
-     *
-     * @return string
-     */
-    public function render();
-    /**
-     * Determine if the underlying paginator being presented has pages to show.
-     *
-     * @return bool
-     */
-    public function hasPages();
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:04808d3b6d5d4b4d838e8c0a2dc15a49371edba85abcc7cf6b161fda9d0ce993
+size 340

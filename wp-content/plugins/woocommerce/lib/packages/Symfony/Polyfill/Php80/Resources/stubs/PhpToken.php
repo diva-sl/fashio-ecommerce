@@ -1,16 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- */
-
-if (\PHP_VERSION_ID < 80000 && extension_loaded('tokenizer')) {
-    class PhpToken extends Automattic\WooCommerce\Vendor\Symfony\Polyfill\Php80\PhpToken
-    {
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:85d8baf82965830c6530bd5ddaadfce5e95f5731c0b06aedf203aa8fb692d548
+size 405

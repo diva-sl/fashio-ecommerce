@@ -1,19 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Composer\Installers;
-
-class WordPressInstaller extends BaseInstaller
-{
-    /** @var array<string, string> */
-    protected $locations = array(
-        'plugin'    => 'wp-content/plugins/{$name}/',
-        'theme'     => 'wp-content/themes/{$name}/',
-        'muplugin'  => 'wp-content/mu-plugins/{$name}/',
-        'dropin'    => 'wp-content/{$name}/',
-    );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:6d5191e93c5ec368541c97e5d653bc7662f0a8336b554f64ed0aac34e570dd3f
+size 496

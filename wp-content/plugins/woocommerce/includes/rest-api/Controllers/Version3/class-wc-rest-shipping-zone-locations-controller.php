@@ -1,27 +1,3 @@
-<?php
-/**
- * REST API Shipping Zone Locations controller
- *
- * Handles requests to the /shipping/zones/<id>/locations endpoint.
- *
- * @package WooCommerce\RestApi
- * @since   3.0.0
- */
-
-defined( 'ABSPATH' ) || exit;
-
-/**
- * REST API Shipping Zone Locations class.
- *
- * @package WooCommerce\RestApi
- * @extends WC_REST_Shipping_Zone_Locations_V2_Controller
- */
-class WC_REST_Shipping_Zone_Locations_Controller extends WC_REST_Shipping_Zone_Locations_V2_Controller {
-
-	/**
-	 * Endpoint namespace.
-	 *
-	 * @var string
-	 */
-	protected $namespace = 'wc/v3';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:c20690256d17672ff06bd98036d68d9f047e95aa6e32956653a04a1788b40058
+size 556

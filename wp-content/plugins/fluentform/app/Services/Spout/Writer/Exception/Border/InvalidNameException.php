@@ -1,16 +1,3 @@
-<?php
-
-namespace Box\Spout\Writer\Exception\Border;
-
-use Box\Spout\Writer\Exception\WriterException;
-use Box\Spout\Writer\Style\BorderPart;
-
-class InvalidNameException extends WriterException
-{
-    public function __construct($name)
-    {
-        $msg = '%s is not a valid name identifier for a border. Valid identifiers are: %s.';
-
-        parent::__construct(sprintf($msg, $name, implode(',', BorderPart::getAllowedNames())));
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:acd6aa2bf6dbe0aac96dbd08c3c9c533da01f3550689e44fb137ae4165c67ce1
+size 437

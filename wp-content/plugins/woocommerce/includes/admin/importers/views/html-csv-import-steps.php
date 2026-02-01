@@ -1,26 +1,3 @@
-<?php
-/**
- * Admin View: Steps
- *
- * @package WooCommerce\Admin\Importers
- */
-
-if ( ! defined( 'ABSPATH' ) ) {
-	exit;
-}
-?>
-<ol class="wc-progress-steps">
-	<?php foreach ( $this->steps as $step_key => $step ) : ?>
-		<?php
-		$step_class = '';
-		if ( $step_key === $this->step ) {
-			$step_class = 'active';
-		} elseif ( array_search( $this->step, array_keys( $this->steps ), true ) > array_search( $step_key, array_keys( $this->steps ), true ) ) {
-			$step_class = 'done';
-		}
-		?>
-		<li class="<?php echo esc_attr( $step_class ); ?>">
-			<?php echo esc_html( $step['name'] ); ?>
-		</li>
-	<?php endforeach; ?>
-</ol>
+version https://git-lfs.github.com/spec/v1
+oid sha256:7ea15330c8489b75cb0016e6627de3a196b6a0cd7b3ec3ae67fd99c95a8e9928
+size 614

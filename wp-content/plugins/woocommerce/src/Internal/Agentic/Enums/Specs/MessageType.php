@@ -1,23 +1,3 @@
-<?php
-declare(strict_types=1);
-namespace Automattic\WooCommerce\Internal\Agentic\Enums\Specs;
-
-/**
- * Message types as defined in the Agentic Commerce Protocol.
- */
-class MessageType {
-	/**
-	 * Informational message.
-	 */
-	const INFO = 'info';
-
-	/**
-	 * Warning message (deprecated in favor of info).
-	 */
-	const WARNING = 'warning';
-
-	/**
-	 * Error message.
-	 */
-	const ERROR = 'error';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:6262f6973eadd8f12f6c4d7b077d002dcc86c2a3f2fd7e99ca17f9fc65bd1022
+size 390

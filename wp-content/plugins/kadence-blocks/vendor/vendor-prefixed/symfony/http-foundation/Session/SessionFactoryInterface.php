@@ -1,22 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\HttpFoundation\Session;
-
-/**
- * @author Kevin Bond <kevinbond@gmail.com>
- */
-interface SessionFactoryInterface
-{
-    public function createSession(): SessionInterface;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:4c27057cf911e25f9e00a693443ae1c5ebc5fb960ef2c787f54f190f95a2233c
+size 529

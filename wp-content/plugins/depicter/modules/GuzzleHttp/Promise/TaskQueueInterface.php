@@ -1,24 +1,3 @@
-<?php
-
-declare(strict_types=1);
-
-namespace Depicter\GuzzleHttp\Promise;
-
-interface TaskQueueInterface
-{
-    /**
-     * Returns true if the queue is empty.
-     */
-    public function isEmpty(): bool;
-
-    /**
-     * Adds a task to the queue that will be executed the next time run is
-     * called.
-     */
-    public function add(callable $task): void;
-
-    /**
-     * Execute all of the pending task in the queue.
-     */
-    public function run(): void;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:e81d4467a7d5502a128364879c35224f708dd298476ae575f8163f48f6410970
+size 459

@@ -1,29 +1,3 @@
-<?php
-namespace TypeRocket\Elements\Traits;
-
-trait Limits
-{
-    protected $limit = 99999;
-
-    /**
-     * Limit Number of Items
-     *
-     * @param int $limit
-     * @return $this
-     */
-    public function setLimit($limit)
-    {
-        $this->limit = (int) $limit;
-        return $this;
-    }
-
-    /**
-     * Get Item Limit
-     *
-     * @return int
-     */
-    public function getLimit()
-    {
-        return $this->limit;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:a65c8ee895aa6b804e464f41c7881e6d0c99be1c0839742dcdf620ec332d711b
+size 435

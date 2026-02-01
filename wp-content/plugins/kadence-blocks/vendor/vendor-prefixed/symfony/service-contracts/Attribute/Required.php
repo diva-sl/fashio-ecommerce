@@ -1,27 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Contracts\Service\Attribute;
-
-/**
- * A required dependency.
- *
- * This attribute indicates that a property holds a required dependency. The annotated property or method should be
- * considered during the instantiation process of the containing class.
- *
- * @author Alexander M. Turek <me@derrabus.de>
- */
-#[\Attribute(\Attribute::TARGET_METHOD | \Attribute::TARGET_PROPERTY)]
-final class Required
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:69598decfdbd6516ed9ee05cb803312d4a5998888b032df70c1c01e30d3607d5
+size 750

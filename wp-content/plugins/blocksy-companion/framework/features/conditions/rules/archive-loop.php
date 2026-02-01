@@ -1,22 +1,3 @@
-<?php
-
-$rules = [
-	[
-		'id' => 'card_post_with_taxonomy_ids',
-		'title' => __('Archive Item with Taxonomy ID', 'blocksy-companion'),
-	]
-];
-
-if (function_exists('is_shop')) {
-	$rules[] = [
-		'id' => 'card_product_with_taxonomy_ids',
-		'title' => __('WooCommerce Archive Item with Taxonomy ID', 'blocksy-companion'),
-	];
-}
-
-$options = [
-	[
-		'title' => __('Archive Loop Speciffic', 'blocksy-companion'),
-		'rules' => $rules
-	]
-];
+version https://git-lfs.github.com/spec/v1
+oid sha256:75bda5452bc2e10dcbf1822d1eed0afcedf29066c402fa00243cdb8b6340c260
+size 428

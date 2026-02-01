@@ -1,15 +1,3 @@
-<?php
-
-declare( strict_types = 1 );
-
-namespace Automattic\WooCommerce\Admin\API\AI;
-
-defined( 'ABSPATH' ) || exit;
-
-/**
- * Store Title controller
- *
- * @internal
- * @deprecated This class can't be removed due https://github.com/woocommerce/woocommerce/issues/52311.
- */
-class StoreTitle {}
+version https://git-lfs.github.com/spec/v1
+oid sha256:4e1608d00b3b692c0247a922960ce4add9038db184bf12422c17d747a0781099
+size 290

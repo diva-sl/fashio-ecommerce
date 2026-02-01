@@ -1,17 +1,3 @@
-<?php
-/**
- * @license BSD-3-Clause
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-declare(strict_types=1);
-
-namespace KadenceWP\KadenceBlocks\Dotenv\Exception;
-
-use InvalidArgumentException;
-
-final class InvalidEncodingException extends InvalidArgumentException implements ExceptionInterface
-{
-    //
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5239f72b5fe54d37373a44dc4a02884720400500f9dca6609db43cba57dbe4f0
+size 330

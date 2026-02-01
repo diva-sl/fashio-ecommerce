@@ -1,27 +1,3 @@
-<?php
-
-namespace Composer\Installers;
-
-class LanManagementSystemInstaller extends BaseInstaller
-{
-
-    protected $locations = array(
-        'plugin' => 'plugins/{$name}/',
-        'template' => 'templates/{$name}/',
-        'document-template' => 'documents/templates/{$name}/',
-        'userpanel-module' => 'userpanel/modules/{$name}/',
-    );
-
-    /**
-     * Format package name to CamelCase
-     */
-    public function inflectPackageVars($vars)
-    {
-        $vars['name'] = strtolower(preg_replace('/(?<=\\w)([A-Z])/', '_\\1', $vars['name']));
-        $vars['name'] = str_replace(array('-', '_'), ' ', $vars['name']);
-        $vars['name'] = str_replace(' ', '', ucwords($vars['name']));
-
-        return $vars;
-    }
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:38c27c0e8e19609af1e2cd2b376922ec6fe1eca2a0de3fb60f65c7db48bcbd55
+size 726

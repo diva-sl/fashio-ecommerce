@@ -1,23 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\HttpFoundation\File\Exception;
-
-/**
- * Thrown when an UPLOAD_ERR_PARTIAL error occurred with UploadedFile.
- *
- * @author Florent Mata <florentmata@gmail.com>
- */
-class PartialFileException extends FileException
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:1e9b3298ceb4910d75c871dd6c26aa66c097ba7e7123dd187b8252fc4a1521c8
+size 574

@@ -1,21 +1,3 @@
-<?php
-declare(strict_types=1);
-
-namespace Automattic\WooCommerce\Blocks\BlockTypes\Accordion;
-
-use Automattic\WooCommerce\Blocks\BlockTypes\AbstractBlock;
-use Automattic\WooCommerce\Blocks\BlockTypes\EnableBlockJsonAssetsTrait;
-/**
- * AccordionPanel class.
- */
-class AccordionPanel extends AbstractBlock {
-
-	use EnableBlockJsonAssetsTrait;
-
-	/**
-	 * Block name.
-	 *
-	 * @var string
-	 */
-	protected $block_name = 'accordion-panel';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:6409d12947ee2c7d0acd3c32ad569414c0e38d5b426de9aae356b3f0c7dbcce6
+size 433

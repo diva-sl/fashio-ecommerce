@@ -1,11 +1,3 @@
-<div class="akismet-box">
-	<h2><?php esc_html_e( 'Manual Configuration', 'akismet' ); ?></h2>
-	<p>
-		<?php
-
-		/* translators: %s is the wp-config.php file */
-		printf( esc_html__( 'An Akismet API key has been defined in the %s file for this site.', 'akismet' ), '<code>wp-config.php</code>' );
-
-		?>
-	</p>
-</div>
+version https://git-lfs.github.com/spec/v1
+oid sha256:c3677e5594e3d52a8176fcfbc5768b362ab21f9aed718e12bf2cb9bb939563b7
+size 312

@@ -1,17 +1,3 @@
-<?php declare( strict_types=1 );
-
-namespace KadenceWP\KadenceBlocks\Optimizer\Skip_Rules;
-
-/**
- * Defines a rule for determining whether to skip a specific operation.
- */
-interface Skip_Rule {
-
-	/**
-	 * Whether the result of this rule will skip
-	 * the associated operation.
-	 *
-	 * @return bool
-	 */
-	public function should_skip(): bool;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:2e7f59fefdba8f6f5d89225383823e4e3215af43ad359605c1769d26aff3264e
+size 341

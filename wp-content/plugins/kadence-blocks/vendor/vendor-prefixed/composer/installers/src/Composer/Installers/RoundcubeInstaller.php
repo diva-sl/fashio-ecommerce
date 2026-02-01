@@ -1,26 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Composer\Installers;
-
-class RoundcubeInstaller extends BaseInstaller
-{
-    /** @var array<string, string> */
-    protected $locations = array(
-        'plugin' => 'plugins/{$name}/',
-    );
-
-    /**
-     * Lowercase name and changes the name to a underscores
-     */
-    public function inflectPackageVars(array $vars): array
-    {
-        $vars['name'] = strtolower(str_replace('-', '_', $vars['name']));
-
-        return $vars;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:115fca2a1766d07419d4251d95c33745c1995ab2fc47ba2e90323c19bea0370d
+size 571

@@ -1,28 +1,3 @@
-<?php
-
-namespace FluentForm\App\Modules\Payments\PaymentMethods\Stripe\API;
-
-if (!defined('ABSPATH')) {
-    exit; // Exit if accessed directly.
-}
-
-use FluentForm\Framework\Helpers\ArrayHelper;
-
-if (!defined('ABSPATH')) {
-    exit;
-}
-
-class Account
-{
-    use RequestProcessor;
-    public static function retrive($accountId, $key)
-    {
-        ApiRequest::set_secret_key($key);
-        if ($accountId) {
-            $account = ApiRequest::retrieve('accounts/' . $accountId);
-        } else {
-            $account = ApiRequest::retrieve('account');
-        }
-        return self::processResponse($account);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:b65e7038d1a397f3d48b24b987d759cb38bb25754392b1bac6640e844481e370
+size 613

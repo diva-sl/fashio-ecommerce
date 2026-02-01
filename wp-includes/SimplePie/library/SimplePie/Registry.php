@@ -1,20 +1,3 @@
-<?php
-
-// SPDX-FileCopyrightText: 2004-2023 Ryan Parman, Sam Sneddon, Ryan McCue
-// SPDX-License-Identifier: BSD-3-Clause
-
-declare(strict_types=1);
-
-use SimplePie\Registry;
-
-class_exists('SimplePie\Registry');
-
-// @trigger_error(sprintf('Using the "SimplePie_Registry" class is deprecated since SimplePie 1.7.0, use "SimplePie\Registry" instead.'), \E_USER_DEPRECATED);
-
-/** @phpstan-ignore-next-line */
-if (\false) {
-    /** @deprecated since SimplePie 1.7.0, use "SimplePie\Registry" instead */
-    class SimplePie_Registry extends Registry
-    {
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d97ffe8d444a9deb6281cbb14b3f4e626c0ccd187ed71f875af4f030158f5862
+size 557

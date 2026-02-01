@@ -1,34 +1,3 @@
-<?php
-namespace Depicter\WordPress;
-
-use WPEmerge\ServiceProviders\ServiceProviderInterface;
-
-/**
- * Register a session for Flash and OldInput to work with.
- */
-class SessionServiceProvider implements ServiceProviderInterface {
-	/**
-	 * {@inheritDoc}
-	 */
-	public function register( $container ) {
-		// Nothing to register.
-	}
-
-	/**
-	 * {@inheritDoc}
-	 */
-	public function bootstrap( $container ) {
-		add_action( 'init', [$this, 'startSession'] );
-	}
-
-	/**
-	 * Start a new session.
-	 *
-	 * @return void
-	 */
-	public function startSession() {
-		if ( session_status() === PHP_SESSION_NONE ) {
-			session_start();
-		}
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:a913485a7f338aa6f18fb4eaa14679f48736ab83a74d5c49c50e55a38f107153
+size 620

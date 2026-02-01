@@ -1,21 +1,3 @@
-<?php
-
-$attr = apply_filters('blocksy:hero:wrapper-attr', $attr);
-
-$prefix = blocksy_manager()->screen->get_prefix();
-
-if (empty(trim($elements))) {
-	return;
-}
-
-?>
-
-<div <?php echo blocksy_attr_to_html($attr) ?>>
-	<?php if ($prefix === 'courses_single' && function_exists('tutor')) { ?>
-		<?php echo $elements ?>
-	<?php } else { ?>
-		<header class="entry-header">
-			<?php echo $elements ?>
-		</header>
-	<?php } ?>
-</div>
+version https://git-lfs.github.com/spec/v1
+oid sha256:73fa7251179dcd84e57bb40b871d75d28892864ccc16e201a4450deeb83fb035
+size 421

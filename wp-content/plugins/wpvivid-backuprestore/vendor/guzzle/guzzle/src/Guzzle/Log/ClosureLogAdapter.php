@@ -1,23 +1,3 @@
-<?php
-
-namespace Guzzle\Log;
-
-/**
- * Logs messages using Closures. Closures combined with filtering can trigger application events based on log messages.
- */
-class ClosureLogAdapter extends AbstractLogAdapter
-{
-    public function __construct($logObject)
-    {
-        if (!is_callable($logObject)) {
-            throw new \InvalidArgumentException('Object must be callable');
-        }
-
-        $this->log = $logObject;
-    }
-
-    public function log($message, $priority = LOG_INFO, $extras = array())
-    {
-        call_user_func($this->log, $message, $priority, $extras);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:edfb1c5b9e26a36db9e94ebb14012e085dadc937e9154e9efe08420f6edaf0fd
+size 583

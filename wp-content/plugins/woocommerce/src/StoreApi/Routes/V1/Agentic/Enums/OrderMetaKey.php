@@ -1,18 +1,3 @@
-<?php
-declare(strict_types=1);
-namespace Automattic\WooCommerce\StoreApi\Routes\V1\Agentic\Enums;
-
-/**
- * Order meta keys used in Agentic Checkout.
- */
-class OrderMetaKey {
-	/**
-	 * Agentic checkout session ID for this order.
-	 */
-	const AGENTIC_CHECKOUT_SESSION_ID = '_agentic_checkout_session_id';
-
-	/**
-	 * Meta key for canceled checkout order.
-	 */
-	const AGENTIC_CHECKOUT_CANCELED = '_agentic_checkout_canceled';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:27c7dba61599a32f8647050c5ed2fbbc9198e767906c290129f6f41fe3c996b7
+size 420

@@ -1,27 +1,3 @@
-<?php
-/**
- * REST API WC System Status Tools Controller
- *
- * Handles requests to the /system_status/tools/* endpoints.
- *
- * @package WooCommerce\RestApi
- * @since   3.0.0
- */
-
-defined( 'ABSPATH' ) || exit;
-
-/**
- * System status tools controller.
- *
- * @package WooCommerce\RestApi
- * @extends WC_REST_System_Status_Tools_V2_Controller
- */
-class WC_REST_System_Status_Tools_Controller extends WC_REST_System_Status_Tools_V2_Controller {
-
-	/**
-	 * Endpoint namespace.
-	 *
-	 * @var string
-	 */
-	protected $namespace = 'wc/v3';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:1255ad79edb44d24c1df6785bc7b63dd8d41201ab9dd26ba93cefecbf1c78970
+size 528

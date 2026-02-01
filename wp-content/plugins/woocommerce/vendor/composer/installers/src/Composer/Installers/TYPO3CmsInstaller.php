@@ -1,16 +1,3 @@
-<?php
-namespace Composer\Installers;
-
-/**
- * Extension installer for TYPO3 CMS
- *
- * @deprecated since 1.0.25, use https://packagist.org/packages/typo3/cms-composer-installers instead
- *
- * @author Sascha Egerer <sascha.egerer@dkd.de>
- */
-class TYPO3CmsInstaller extends BaseInstaller
-{
-    protected $locations = array(
-        'extension'   => 'typo3conf/ext/{$name}/',
-    );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:f8faf163de1fc9add6439c713192acac0b1fada65363fd2f3d0c92ec5df46210
+size 381

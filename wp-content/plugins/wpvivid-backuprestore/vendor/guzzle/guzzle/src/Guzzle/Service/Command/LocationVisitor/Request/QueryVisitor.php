@@ -1,18 +1,3 @@
-<?php
-
-namespace Guzzle\Service\Command\LocationVisitor\Request;
-
-use Guzzle\Http\Message\RequestInterface;
-use Guzzle\Service\Command\CommandInterface;
-use Guzzle\Service\Description\Parameter;
-
-/**
- * Visitor used to apply a parameter to a request's query string
- */
-class QueryVisitor extends AbstractRequestVisitor
-{
-    public function visit(CommandInterface $command, RequestInterface $request, Parameter $param, $value)
-    {
-        $request->getQuery()->set($param->getWireName(), $this->prepareValue($value, $param));
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:ea7c8060f8473924bc3cd5775746b4be3e85f2ca7d291df6d894f76bd354c771
+size 536

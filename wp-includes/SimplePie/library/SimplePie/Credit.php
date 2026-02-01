@@ -1,20 +1,3 @@
-<?php
-
-// SPDX-FileCopyrightText: 2004-2023 Ryan Parman, Sam Sneddon, Ryan McCue
-// SPDX-License-Identifier: BSD-3-Clause
-
-declare(strict_types=1);
-
-use SimplePie\Credit;
-
-class_exists('SimplePie\Credit');
-
-// @trigger_error(sprintf('Using the "SimplePie_Credit" class is deprecated since SimplePie 1.7.0, use "SimplePie\Credit" instead.'), \E_USER_DEPRECATED);
-
-/** @phpstan-ignore-next-line */
-if (\false) {
-    /** @deprecated since SimplePie 1.7.0, use "SimplePie\Credit" instead */
-    class SimplePie_Credit extends Credit
-    {
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5f2e5791e40c78565d7d0f6911035a35bbfaaa340f3d9b2f6509ca533ec883c5
+size 543

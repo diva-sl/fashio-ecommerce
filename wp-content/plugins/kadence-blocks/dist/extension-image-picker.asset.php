@@ -1,1 +1,3 @@
-<?php return array('dependencies' => array('kadence-icons', 'lodash', 'react', 'react-jsx-runtime', 'wp-api-fetch', 'wp-components', 'wp-data', 'wp-element', 'wp-i18n', 'wp-keycodes', 'wp-primitives'), 'version' => 'acda014f67d73d712912');
+version https://git-lfs.github.com/spec/v1
+oid sha256:1e437428460e611a4417c8f50cea2e5541cd556c3bcf9bdc40fc1a179d2277fa
+size 240

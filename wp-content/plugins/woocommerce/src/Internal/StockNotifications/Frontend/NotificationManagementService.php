@@ -1,33 +1,3 @@
-<?php
-
-declare( strict_types=1 );
-
-namespace Automattic\WooCommerce\Internal\StockNotifications\Frontend;
-
-use Automattic\WooCommerce\Internal\StockNotifications\Notification;
-
-/**
- * Notification management service.
- */
-class NotificationManagementService {
-
-	/**
-	 * Get resend verification email URL.
-	 *
-	 * @param Notification $notification The notification.
-	 * @return string The resend verification email URL.
-	 */
-	public function get_resend_verification_email_url( Notification $notification ): string {
-		$url = add_query_arg(
-			array(
-				'wc_bis_resend_notification' => $notification->get_id(),
-			),
-			$notification->get_product_permalink()
-		);
-
-		return wp_nonce_url(
-			$url,
-			'wc_bis_resend_verification_email_nonce'
-		);
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:10b78ba440fa3edd908cf3388ca41795baa4523f0cab5c3ee28ad66eeb6af971
+size 749

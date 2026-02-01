@@ -1,12 +1,3 @@
-<?php
-
-namespace Automattic\WooCommerce\Vendor\Sabberworm\CSS\Parsing;
-
-/**
- * Thrown if the CSS parser encounters end of file it did not expect.
- *
- * Extends `UnexpectedTokenException` in order to preserve backwards compatibility.
- */
-class UnexpectedEOFException extends UnexpectedTokenException
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:0ba2d2fdc8b0bb595195e9547d633697fd2f153c59246b8f9acdeb0d7e1bcbf3
+size 303

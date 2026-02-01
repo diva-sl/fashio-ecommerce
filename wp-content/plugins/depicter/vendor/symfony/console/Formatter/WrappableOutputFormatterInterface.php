@@ -1,25 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- */
-
-namespace Symfony\Component\Console\Formatter;
-
-/**
- * Formatter interface for console output that supports word wrapping.
- *
- * @author Roland Franssen <franssen.roland@gmail.com>
- */
-interface WrappableOutputFormatterInterface extends OutputFormatterInterface
-{
-    /**
-     * Formats a message according to the given styles, wrapping at `$width` (0 means no wrapping).
-     */
-    public function formatAndWrap(?string $message, int $width);
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:da8a778bcb62ff79b6602d23fb66ea4af10fc599b14d9e5e5cb4e79eac88f865
+size 685

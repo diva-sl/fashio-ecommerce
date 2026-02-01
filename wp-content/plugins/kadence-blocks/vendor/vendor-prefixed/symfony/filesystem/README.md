@@ -1,13 +1,3 @@
-Filesystem Component
-====================
-
-The Filesystem component provides basic utilities for the filesystem.
-
-Resources
----------
-
- * [Documentation](https://symfony.com/doc/current/components/filesystem.html)
- * [Contributing](https://symfony.com/doc/current/contributing/index.html)
- * [Report issues](https://github.com/symfony/symfony/issues) and
-   [send Pull Requests](https://github.com/symfony/symfony/pulls)
-   in the [main Symfony repository](https://github.com/symfony/symfony)
+version https://git-lfs.github.com/spec/v1
+oid sha256:6333a46a072e557d054895348f1cc3952b8b7fb05b3053afd0de62b4b36222d4
+size 493

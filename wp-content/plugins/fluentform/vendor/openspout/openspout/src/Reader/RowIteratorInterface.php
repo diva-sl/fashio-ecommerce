@@ -1,22 +1,3 @@
-<?php
-
-declare(strict_types=1);
-
-namespace OpenSpout\Reader;
-
-use OpenSpout\Common\Entity\Row;
-
-interface RowIteratorInterface extends IteratorInterface
-{
-    /**
-     * Cleans up what was created to iterate over the object.
-     */
-    #[\ReturnTypeWillChange]
-    public function end();
-
-    /**
-     * @return null|Row
-     */
-    #[\ReturnTypeWillChange]
-    public function current();
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:7f23db0ed4c527ccf220c01d45fbb099f77eb8ef5ea78dd3ccbef51c9ff78118
+size 392

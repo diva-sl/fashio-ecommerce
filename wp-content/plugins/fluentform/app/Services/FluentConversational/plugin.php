@@ -1,8 +1,3 @@
-<?php
-
-defined('ABSPATH') or die;
-
-define('FLUENT_CONVERSATIONAL_FORM', true);
-define('FLUENT_CONVERSATIONAL_FORM_VERSION', '1.0.0');
-define('FLUENT_CONVERSATIONAL_FORM_DIR_URL', plugin_dir_url(__FILE__));
-define('FLUENT_CONVERSATIONAL_FORM_DIR_PATH', plugin_dir_path(__FILE__));
+version https://git-lfs.github.com/spec/v1
+oid sha256:6e40f74834a321676e4031e0190b490a9e9da9ccc2689a91f04ce7c524d6b3b0
+size 280

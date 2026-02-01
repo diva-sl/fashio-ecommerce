@@ -1,21 +1,3 @@
-<?php
-/**
- * @license GPL-2.0-or-later
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\StellarWP\Uplink\Messages;
-
-class Unlicensed extends Message_Abstract {
-	/**
-	 * @inheritDoc
-	 */
-	public function get(): string {
-        $message  = '<div class="notice notice-warning"><p>';
-        $message .= esc_html__( 'No license entered.', '%TEXTDOMAIN%' );
-        $message .= '</p></div>';
-
-		return $message;
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:22d51f6b00d881d69fe6e38f38c47f6289f2dadf76ee531cae1b5d2d02770ccf
+size 472

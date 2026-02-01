@@ -1,18 +1,3 @@
-<?php
-namespace Depicter\Controllers\Admin;
-
-use WPEmerge\Requests\Request;
-use WPEmerge\View\ViewInterface;
-
-class DashboardController {
-	/**
-	 * Handle the index page.
-	 *
-	 * @param Request        $request
-	 * @param string         $view     the view that WordPress was trying to load
-	 * @return ViewInterface
-	 */
-	public function index( Request $request, $view ) {
-		return \Depicter::view( 'admin/dashboard/index.php' )->with([]);
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:1771101a2e51a8f565b1fe04ed558e116e06608c9cc9f0f8a6c765eb34b027ab
+size 443

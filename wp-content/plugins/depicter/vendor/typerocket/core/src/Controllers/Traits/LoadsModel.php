@@ -1,32 +1,3 @@
-<?php
-namespace TypeRocket\Controllers\Traits;
-
-use TypeRocket\Models\Model;
-
-trait LoadsModel
-{
-
-    /**
-     * Set Model
-     *
-     * @param Model $model
-     * @return $this
-     */
-    public function setModel(Model $model)
-    {
-        $this->modelClass = $model;
-
-        return $this;
-    }
-
-    /**
-     * Get Model
-     *
-     * @return mixed
-     */
-    public function getModel()
-    {
-        return $this->modelClass;
-    }
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:97905c4975cb33a2f5b81891706e8d4d6c2983d66ddb63e2dec89fd78a8fb043
+size 441

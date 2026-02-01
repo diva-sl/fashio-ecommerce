@@ -1,34 +1,3 @@
-<?php
-
-namespace FluentForm\Framework\Validator\Contracts;
-
-interface File
-{
-    /**
-     * Returns whether the file was uploaded successfully.
-     *
-     * @return bool
-     */
-    public function isValid();
-
-    /**
-     * Gets the path without filename
-     *
-     * @return string
-     */
-    public function getPath();
-
-    /**
-     * Take an educated guess of the file's extension.
-     *
-     * @return mixed|null
-     */
-    public function guessExtension();
-
-    /**
-     * Returns the original file extension.
-     *
-     * @return string
-     */
-    public function getClientOriginalExtension();
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:47d7318e7a4c58f3e9d9fef28fd27a6c4c821b4b14c682eb5204f743b79e2183
+size 610

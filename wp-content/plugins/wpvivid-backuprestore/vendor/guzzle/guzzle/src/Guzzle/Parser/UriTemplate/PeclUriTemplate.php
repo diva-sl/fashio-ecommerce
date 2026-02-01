@@ -1,26 +1,3 @@
-<?php
-
-namespace Guzzle\Parser\UriTemplate;
-
-use Guzzle\Common\Exception\RuntimeException;
-
-/**
- * Expands URI templates using the uri_template pecl extension (pecl install uri_template-beta)
- *
- * @link http://pecl.php.net/package/uri_template
- * @link https://github.com/ioseb/uri-template
- */
-class PeclUriTemplate implements UriTemplateInterface
-{
-    public function __construct()
-    {
-        if (!extension_loaded('uri_template')) {
-            throw new RuntimeException('uri_template PECL extension must be installed to use PeclUriTemplate');
-        }
-    }
-
-    public function expand($template, array $variables)
-    {
-        return uri_template($template, $variables);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:e4213e10407a63a160f6e0865a7dbd24c2856ebca2da52236e4840447e0e1c81
+size 692

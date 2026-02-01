@@ -1,11 +1,3 @@
-<?php // @codingStandardsIgnoreFile.
-/**
- * Settings class file.
- *
- * @deprecated 3.4.0 Replaced with class-wc-settings-advanced.php.
- * @todo remove in 4.0.
- */
-
-defined( 'ABSPATH' ) || exit;
-
-return include __DIR__ . '/class-wc-settings-advanced.php';
+version https://git-lfs.github.com/spec/v1
+oid sha256:7a6a1becee1ef1fc076c3ecc28b4c231622724800a50fc23f6afacbc34b0f11f
+size 255

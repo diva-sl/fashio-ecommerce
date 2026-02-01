@@ -1,13 +1,3 @@
-<?php
-
-namespace WPvividPsr\Cache;
-
-/**
- * Exception interface for invalid cache arguments.
- *
- * Any time an invalid argument is passed into a method it must throw an
- * exception class which implements Psr\Cache\InvalidArgumentException.
- */
-interface InvalidArgumentException extends CacheException
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:152805aa342b16308781604193e8ba313d09ebfd7117d68aaa130edf3dd496c1
+size 306

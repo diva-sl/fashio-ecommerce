@@ -1,20 +1,3 @@
-<?php
-
-// SPDX-FileCopyrightText: 2004-2023 Ryan Parman, Sam Sneddon, Ryan McCue
-// SPDX-License-Identifier: BSD-3-Clause
-
-declare(strict_types=1);
-
-use SimplePie\File;
-
-class_exists('SimplePie\File');
-
-// @trigger_error(sprintf('Using the "SimplePie_File" class is deprecated since SimplePie 1.7.0, use "SimplePie\File" instead.'), \E_USER_DEPRECATED);
-
-/** @phpstan-ignore-next-line */
-if (\false) {
-    /** @deprecated since SimplePie 1.7.0, use "SimplePie\File" instead */
-    class SimplePie_File extends File
-    {
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d8f4e47e75173a9cbec524ab3faca086aa80a1f08e71b5de0b0430c1d74e3aff
+size 529

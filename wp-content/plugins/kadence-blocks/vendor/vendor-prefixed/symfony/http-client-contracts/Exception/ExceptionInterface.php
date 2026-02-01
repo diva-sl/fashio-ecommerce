@@ -1,23 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Contracts\HttpClient\Exception;
-
-/**
- * The base interface for all exceptions in the contract.
- *
- * @author Nicolas Grekas <p@tchwork.com>
- */
-interface ExceptionInterface extends \Throwable
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:6debe45c10efed47a53c87f3af569d01cfd876be8ec0f3ea7527d42c14b799df
+size 545

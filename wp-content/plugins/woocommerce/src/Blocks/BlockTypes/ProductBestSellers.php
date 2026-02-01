@@ -1,24 +1,3 @@
-<?php
-namespace Automattic\WooCommerce\Blocks\BlockTypes;
-
-/**
- * ProductBestSellers class.
- */
-class ProductBestSellers extends AbstractProductGrid {
-
-	/**
-	 * Block name.
-	 *
-	 * @var string
-	 */
-	protected $block_name = 'product-best-sellers';
-
-	/**
-	 * Set args specific to this block
-	 *
-	 * @param array $query_args Query args.
-	 */
-	protected function set_block_query_args( &$query_args ) {
-		$query_args['orderby'] = 'popularity';
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:aa4922748b48f4a0880e29af182430064ad2842569323f9243d00f037fa2e296
+size 444

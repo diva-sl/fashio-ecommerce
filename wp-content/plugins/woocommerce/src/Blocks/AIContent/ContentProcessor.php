@@ -1,13 +1,3 @@
-<?php
-
-namespace Automattic\WooCommerce\Blocks\AIContent;
-
-/**
- * ContentProcessor class.
- *
- * Process images for content
- *
- * @internal
- * @deprecated This class can't be removed due https://github.com/woocommerce/woocommerce/issues/52311.
- */
-class ContentProcessor {}
+version https://git-lfs.github.com/spec/v1
+oid sha256:e83883d4ed573ad7a05ed91ead478310c21832a00dbf0626d23fe4207e4b4493
+size 273

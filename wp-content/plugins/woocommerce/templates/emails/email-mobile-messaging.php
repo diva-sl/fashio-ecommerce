@@ -1,20 +1,3 @@
-<?php
-/**
- * Email mobile messaging
- *
- * This template can be overridden by copying it to yourtheme/woocommerce/emails/email-mobile-messaging.php.
- *
- * HOWEVER, on occasion WooCommerce will need to update template files and you
- * (the theme developer) will need to copy the new files to your theme to
- * maintain compatibility. We try to do this as little as possible, but it does
- * happen. When this occurs the version of the template file will be bumped and
- * the readme will list any important changes.
- *
- * @see https://woocommerce.com/document/template-structure/
- * @package WooCommerce\Templates\Emails
- * @version 7.0
- */
-
-use Automattic\WooCommerce\Internal\Orders\MobileMessagingHandler;
-
-echo wp_kses_post( MobileMessagingHandler::prepare_mobile_message( $order, $blog_id, $now, $domain ) );
+version https://git-lfs.github.com/spec/v1
+oid sha256:d8514e69db9b6bdbf8a2f35011ac1ad9480f71cb9bab727334e25943b1d5a8e2
+size 809

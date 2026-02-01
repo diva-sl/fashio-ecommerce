@@ -1,20 +1,3 @@
-<?php
-
-namespace Depicter\Psr\Http\Client;
-
-use Depicter\Psr\Http\Message\RequestInterface;
-use Depicter\Psr\Http\Message\ResponseInterface;
-
-interface ClientInterface
-{
-    /**
-     * Sends a PSR-7 request and returns a PSR-7 response.
-     *
-     * @param RequestInterface $request
-     *
-     * @return ResponseInterface
-     *
-     * @throws \Depicter\Psr\Http\Client\ClientExceptionInterface If an error happens while processing the request.
-     */
-    public function sendRequest(RequestInterface $request): ResponseInterface;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:b864577cd2365c733bcf4932739d4566fbafcd2cd1e3301cb0d985fcef590c2f
+size 536

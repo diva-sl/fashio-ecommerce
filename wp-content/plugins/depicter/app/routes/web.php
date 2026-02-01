@@ -1,14 +1,3 @@
-<?php
-/**
- * Web Routes.
- * WARNING: Do not use \Depicter::route()->all() here, otherwise you will override
- * ALL web requests which you most likely do not want to.
- *
- * @link https://docs.wpemerge.com/#/framework/routing/methods
- *
- * @package Depicter
- */
-
-if ( ! defined( 'ABSPATH' ) ) {
-	exit;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:9c2b42080f1844183e13e40279e1b5e1fe8961f124e6908facda51da19039e77
+size 302

@@ -1,24 +1,3 @@
-<?php
-
-namespace Automattic\WooCommerce\EmailEditorVendor\Sabberworm\CSS\Parsing;
-
-use Automattic\WooCommerce\EmailEditorVendor\Sabberworm\CSS\Position\Position;
-use Automattic\WooCommerce\EmailEditorVendor\Sabberworm\CSS\Position\Positionable;
-
-class SourceException extends \Exception implements Positionable
-{
-    use Position;
-
-    /**
-     * @param string $sMessage
-     * @param int $iLineNo
-     */
-    public function __construct($sMessage, $iLineNo = 0)
-    {
-        $this->setPosition($iLineNo);
-        if (!empty($iLineNo)) {
-            $sMessage .= " [line no: $iLineNo]";
-        }
-        parent::__construct($sMessage);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:11f0720e87271058feab76358c7d575789bd8c5c7512120651f776da082ec8b5
+size 646

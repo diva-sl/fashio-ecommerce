@@ -1,27 +1,3 @@
-<?php
-namespace Depicter\Editor\Migrations;
-
-
-use Averta\WordPress\Utility\JSON;
-
-class Version202203091150
-{
-
-	public function up(){
-		$documents = \Depicter::documentRepository()->all();
-		if ( !empty( $documents ) && $documents->count() > 0 ) {
-			foreach( $documents as $document ) {
-				if ( empty( $document->content ) ) {
-					continue;
-				}
-
-				$content = JSON::decode( $document->content );
-				if ( isset( $content->computedValues ) ) {
-					unset( $content->computedValues );
-					$document->content = JSON::encode($content);
-					$document->update();
-				}
-			}
-		}
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:27abfa0236c1f4cde16d924f21cb92d60ceaf88001507e63dd578eda72703597
+size 585

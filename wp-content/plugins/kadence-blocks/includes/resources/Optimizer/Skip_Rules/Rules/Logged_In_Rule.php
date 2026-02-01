@@ -1,15 +1,3 @@
-<?php declare( strict_types=1 );
-
-namespace KadenceWP\KadenceBlocks\Optimizer\Skip_Rules\Rules;
-
-use KadenceWP\KadenceBlocks\Optimizer\Skip_Rules\Skip_Rule;
-
-final class Logged_In_Rule implements Skip_Rule {
-
-	/**
-	 * @inheritDoc
-	 */
-	public function should_skip(): bool {
-		return is_user_logged_in();
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:89d734363aaaa10f31c18f9199febb78cac45024ecf55e045dadec837dd0140f
+size 309

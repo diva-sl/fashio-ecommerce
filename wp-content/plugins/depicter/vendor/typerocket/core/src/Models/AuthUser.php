@@ -1,29 +1,3 @@
-<?php
-namespace TypeRocket\Models;
-
-/**
- * Class is only a stub for the container
- *
- * Container loads App\User
- */
-interface AuthUser
-{
-    public const ALIAS = 'user';
-
-    /**
-     * @return bool
-     */
-    public function isCurrent();
-
-    /**
-     * @param $capability
-     *
-     * @return bool
-     */
-    public function isCapable($capability);
-
-    /**
-     * @return int
-     */
-    public function getID();
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:27819ff190175cc6ac451d0472eb4feb57f76a5cf66585d2f75a03b8c963db53
+size 421

@@ -1,1 +1,3 @@
-<?php return array('dependencies' => array('lodash', 'moment', 'react', 'wc-currency', 'wc-navigation', 'wc-remote-logging', 'wc-tracks', 'wp-api-fetch', 'wp-components', 'wp-data', 'wp-element', 'wp-html-entities', 'wp-i18n', 'wp-url'), 'version' => '8786e98cd9efad3d2802');
+version https://git-lfs.github.com/spec/v1
+oid sha256:ed82af05ead2936155e13f4cdacb1c6c68199561096e69e51cd5fad1395c6dc5
+size 276

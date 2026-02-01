@@ -1,31 +1,3 @@
-<?php
-
-namespace OpenSpout\Common\Manager;
-
-/**
- * Interface OptionsManagerInterface.
- */
-interface OptionsManagerInterface
-{
-    /**
-     * @param string $optionName
-     * @param mixed  $optionValue
-     */
-    public function setOption($optionName, $optionValue);
-
-    /**
-     * @param string $optionName
-     *
-     * @return null|mixed The set option or NULL if no option with given name found
-     */
-    public function getOption($optionName);
-
-    /**
-     * Add an option to the internal list of options
-     * Used only for mergeCells() for now.
-     *
-     * @param mixed $optionName
-     * @param mixed $optionValue
-     */
-    public function addOption($optionName, $optionValue);
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:8970ac71dff6f58e6932ec53004dc98eba7d227dc7981cbadca04439b49f83db
+size 697

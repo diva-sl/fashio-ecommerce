@@ -1,22 +1,3 @@
-<?php
-declare(strict_types=1);
-namespace Automattic\WooCommerce\Blocks\Utils;
-
-/**
- * Utility class to get product data consumable by the blocks.
- *
- * @internal
- */
-class ProductDataUtils {
-	/**
-	 * Get the product data.
-	 *
-	 * @param \WC_Product $product Product object.
-	 * @return array The product data.
-	 */
-	public static function get_product_data( \WC_Product $product ) {
-		return array(
-			'price_html' => $product->get_price_html(),
-		);
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:33878b0f1ae4f5b3f5b55ddf742e111ba0a8e4acfc868544a59a1203bb74f0db
+size 455

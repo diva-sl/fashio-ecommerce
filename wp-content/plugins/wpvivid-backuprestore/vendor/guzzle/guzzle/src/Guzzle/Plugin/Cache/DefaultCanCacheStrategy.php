@@ -1,32 +1,3 @@
-<?php
-
-namespace Guzzle\Plugin\Cache;
-
-use Guzzle\Http\Message\RequestInterface;
-use Guzzle\Http\Message\Response;
-
-/**
- * Default strategy used to determine of an HTTP request can be cached
- */
-class DefaultCanCacheStrategy implements CanCacheStrategyInterface
-{
-    public function canCacheRequest(RequestInterface $request)
-    {
-        // Only GET and HEAD requests can be cached
-        if ($request->getMethod() != RequestInterface::GET && $request->getMethod() != RequestInterface::HEAD) {
-            return false;
-        }
-
-        // Never cache requests when using no-store
-        if ($request->hasHeader('Cache-Control') && $request->getHeader('Cache-Control')->hasDirective('no-store')) {
-            return false;
-        }
-
-        return true;
-    }
-
-    public function canCacheResponse(Response $response)
-    {
-        return $response->isSuccessful() && $response->canCache();
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:f668c179c0381c971802884e206e2783ddb4796f3e69ff79552dd689a245c9e2
+size 908

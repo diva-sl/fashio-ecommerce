@@ -1,21 +1,3 @@
-<?php
-/**
- * Title: Shop homepage
- * Slug: twentytwentyfive/page-shop-home
- * Categories: twentytwentyfive_page
- * Keywords: starter
- * Block Types: core/post-content
- * Post Types: page, wp_template
- * Viewport width: 1400
- * Description: A shop homepage pattern.
- *
- * @package WordPress
- * @subpackage Twenty_Twenty_Five
- * @since Twenty Twenty-Five 1.0
- */
-
-?>
-
-<!-- wp:pattern {"slug":"twentytwentyfive/banner-intro-image"} /-->
-<!-- wp:pattern {"slug":"twentytwentyfive/grid-with-categories"} /-->
-<!-- wp:pattern {"slug":"twentytwentyfive/media-instagram-grid"} /-->
+version https://git-lfs.github.com/spec/v1
+oid sha256:a16cea3ccf9e704f34a5d94b63a271595c9ca21b5000b1ca060644e8f308f5eb
+size 574

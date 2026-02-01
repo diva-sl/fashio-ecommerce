@@ -1,14 +1,3 @@
-<?php
-namespace Automattic\WooCommerce\Blocks\BlockTypes;
-
-/**
- * CheckoutFieldsBlock class.
- */
-class CheckoutFieldsBlock extends AbstractInnerBlock {
-	/**
-	 * Block name.
-	 *
-	 * @var string
-	 */
-	protected $block_name = 'checkout-fields-block';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:ca7626000aec5df92952cf83dfa2bbd7712908314fdf84f62241673f2718843d
+size 250

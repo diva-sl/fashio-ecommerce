@@ -1,16 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- */
-
-if (\PHP_VERSION_ID < 70300) {
-    class JsonException extends Exception
-    {
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5f94bb4a09128fdc746ec822ce3a4a3881ef7db07e2fd1136a6af6c5cce2bccd
+size 325

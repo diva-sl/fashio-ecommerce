@@ -1,1 +1,3 @@
-<?php return array('dependencies' => array('wp-api-fetch', 'wp-data', 'wp-hooks', 'wp-i18n', 'wp-url'), 'version' => 'a1a86e071a9e95ed3f75');
+version https://git-lfs.github.com/spec/v1
+oid sha256:c5613e9ca249875e161dcaccd41d0beabac6b355aab5f3b29273e3e14da20f4c
+size 142

@@ -1,36 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\Filesystem\Exception;
-
-/**
- * Exception class thrown when a file couldn't be found.
- *
- * @author Fabien Potencier <fabien@symfony.com>
- * @author Christian Gärtner <christiangaertner.film@googlemail.com>
- */
-class FileNotFoundException extends IOException
-{
-    public function __construct(?string $message = null, int $code = 0, ?\Throwable $previous = null, ?string $path = null)
-    {
-        if (null === $message) {
-            if (null === $path) {
-                $message = 'File could not be found.';
-            } else {
-                $message = sprintf('File "%s" could not be found.', $path);
-            }
-        }
-
-        parent::__construct($message, $code, $previous, $path);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:70ecc8f65c769abc6b5daf72e245eb9dc461c9eebd9d4fa299f9a2256f965a68
+size 1065

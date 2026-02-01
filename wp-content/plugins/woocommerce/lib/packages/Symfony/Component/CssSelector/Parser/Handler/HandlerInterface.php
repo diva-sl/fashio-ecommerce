@@ -1,30 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- */
-
-namespace Automattic\WooCommerce\Vendor\Symfony\Component\CssSelector\Parser\Handler;
-
-use Automattic\WooCommerce\Vendor\Symfony\Component\CssSelector\Parser\Reader;
-use Automattic\WooCommerce\Vendor\Symfony\Component\CssSelector\Parser\TokenStream;
-
-/**
- * CSS selector handler interface.
- *
- * This component is a port of the Python cssselect library,
- * which is copyright Ian Bicking, @see https://github.com/SimonSapin/cssselect.
- *
- * @author Jean-François Simon <jeanfrancois.simon@sensiolabs.com>
- *
- * @internal
- */
-interface HandlerInterface
-{
-    public function handle(Reader $reader, TokenStream $stream): bool;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:6a3c9e1d436ada1172d183ee25782d80acb184a95e65a0edb37f9da9525bcb25
+size 866

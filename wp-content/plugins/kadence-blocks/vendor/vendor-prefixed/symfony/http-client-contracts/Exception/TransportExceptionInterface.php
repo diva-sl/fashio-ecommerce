@@ -1,23 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Contracts\HttpClient\Exception;
-
-/**
- * When any error happens at the transport level.
- *
- * @author Nicolas Grekas <p@tchwork.com>
- */
-interface TransportExceptionInterface extends ExceptionInterface
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:0a3d52a401da646f7100322db7160ea943779556f8a93a77d08746dd16f9ef91
+size 554

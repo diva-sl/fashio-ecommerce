@@ -1,24 +1,3 @@
-<?php
-namespace Automattic\WooCommerce\Blocks\BlockTypes;
-
-/**
- * ProductTopRated class.
- */
-class ProductTopRated extends AbstractProductGrid {
-
-	/**
-	 * Block name.
-	 *
-	 * @var string
-	 */
-	protected $block_name = 'product-top-rated';
-
-	/**
-	 * Force orderby to rating.
-	 *
-	 * @param array $query_args Query args.
-	 */
-	protected function set_block_query_args( &$query_args ) {
-		$query_args['orderby'] = 'rating';
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:17a0c4a3d3e3c9c818662ff55d2ec321134aa0667f90a744ca7c14c9eeebe0e3
+size 424

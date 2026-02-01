@@ -1,15 +1,3 @@
-<?php
-
-add_action('wpcvt_before_add_to_cart', function() {
-    ob_start();
-});
-
-add_action('wpcvt_after_add_to_cart', function() {
-    $content = str_replace(
-        '<div class="wpcvt-add-to-cart',
-        '<div class="wpcvt-add-to-cart ct-product-add-to-cart',
-        ob_get_clean()
-    );
-
-    echo $content;
-});
+version https://git-lfs.github.com/spec/v1
+oid sha256:887031b80329f54b05a157518c85c983d7e3810d26b4ac60a234e46a4ea834a7
+size 317

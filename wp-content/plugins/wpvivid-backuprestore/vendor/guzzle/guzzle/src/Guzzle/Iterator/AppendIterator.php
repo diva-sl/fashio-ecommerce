@@ -1,19 +1,3 @@
-<?php
-
-namespace Guzzle\Iterator;
-
-/**
- * AppendIterator that is not affected by https://bugs.php.net/bug.php?id=49104
- */
-class AppendIterator extends \AppendIterator
-{
-    /**
-     * Works around the bug in which PHP calls rewind() and next() when appending
-     *
-     * @param \Iterator $iterator Iterator to append
-     */
-    public function append(\Iterator $iterator)
-    {
-        $this->getArrayIterator()->append($iterator);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:ad782a2b59295f1307cf0e3f90c9835b04ef2f30d4393e01fb6156076a7091c0
+size 444

@@ -1,17 +1,3 @@
-<?php
-
-namespace FluentForm\App\Hooks\Handlers;
-
-class DeactivationHandler
-{
-    public function handle()
-    {
-        $this->disableCronSchedule();
-    }
-
-    private function disableCronSchedule()
-    {
-        wp_clear_scheduled_hook('fluentform_do_scheduled_tasks');
-        wp_clear_scheduled_hook('fluentform_do_email_report_scheduled_tasks');
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:8d5290e813c14e5af8adf84c9dbef2b9b9ae5ba0f46fa1a60ddbcae82fd04265
+size 359

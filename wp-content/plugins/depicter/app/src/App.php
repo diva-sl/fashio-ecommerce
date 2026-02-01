@@ -1,19 +1,3 @@
-<?php
-/**
- * Depicter Container
- *
- * 
- * @package    depicter
- * @license    LICENSE.txt
- * @author     averta
- * @link       https://depicter.com/
-*/
-use Depicter\Application\AppMixin;
-use WPEmerge\Application\ApplicationTrait;
-
-/**
- * @mixin AppMixin
- */
-class Depicter {
-	use ApplicationTrait;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:fbb682a4befe34138abf797fa88281bc6682ba6674dd8392a6d7704f095a3381
+size 300

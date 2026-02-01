@@ -1,21 +1,3 @@
-<?php
-
-namespace Guzzle\Service\Command\Factory;
-
-use Guzzle\Service\Command\CommandInterface;
-
-/**
- * Interface for creating commands by name
- */
-interface FactoryInterface
-{
-    /**
-     * Create a command by name
-     *
-     * @param string $name Command to create
-     * @param array  $args Command arguments
-     *
-     * @return CommandInterface|null
-     */
-    public function factory($name, array $args = array());
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:921398e8569df41b9cb6532873faffe55e280a0e0751bdae4dcf898729550bc7
+size 426

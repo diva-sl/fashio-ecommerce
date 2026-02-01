@@ -1,22 +1,3 @@
-<?php
-/**
- * Copyright 2010-2013 Amazon.com, Inc. or its affiliates. All Rights Reserved.
- *
- * Licensed under the Apache License, Version 2.0 (the "License").
- * You may not use this file except in compliance with the License.
- * A copy of the License is located at
- *
- * http://aws.amazon.com/apache2.0
- *
- * or in the "license" file accompanying this file. This file is distributed
- * on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either
- * express or implied. See the License for the specific language governing
- * permissions and limitations under the License.
- */
-
-namespace Aws\S3\Exception;
-
-/**
- * The bucket POST must contain the specified field name. If it is specified, please check the order of the fields.
- */
-class UserKeyMustBeSpecifiedException extends S3Exception {}
+version https://git-lfs.github.com/spec/v1
+oid sha256:956bea60444c68536aca819925b23d61ef3f3032742bfb82131e62fa55883b30
+size 806

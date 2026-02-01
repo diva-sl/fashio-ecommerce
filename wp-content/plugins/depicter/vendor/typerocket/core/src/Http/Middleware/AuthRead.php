@@ -1,24 +1,3 @@
-<?php
-namespace TypeRocket\Http\Middleware;
-
-use TypeRocket\Exceptions\HttpError;
-
-/**
- * Class AuthRead
- *
- * Authenticate user has read access and if the user does not
- * invalidate the response.
- *
- * @package TypeRocket\Http\Middleware
- */
-class AuthRead extends Middleware
-{
-    public function handle() {
-
-        if ( ! current_user_can('read') ) {
-            HttpError::abort(401);
-        }
-
-        $this->next->handle();
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:b72bfcae5585bf54ae2d6df9636349b71834c4fd69a43ca79e58e48291d476ae
+size 441

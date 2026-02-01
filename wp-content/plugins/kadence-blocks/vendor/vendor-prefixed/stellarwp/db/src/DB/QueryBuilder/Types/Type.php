@@ -1,24 +1,3 @@
-<?php
-/**
- * @license GPL-2.0
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\StellarWP\DB\QueryBuilder\Types;
-
-use ReflectionClass;
-
-/**
- * @since 1.0.0
- */
-abstract class Type {
-	/**
-	 * Get Defined Types
-	 *
-	 * @return array
-	 */
-	public static function getTypes() {
-		return ( new ReflectionClass( static::class ) )->getConstants();
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:678d559ec067c2fd1a8531cd60003c284e1fbbd82d29317de46aff4bc05c2ca1
+size 403

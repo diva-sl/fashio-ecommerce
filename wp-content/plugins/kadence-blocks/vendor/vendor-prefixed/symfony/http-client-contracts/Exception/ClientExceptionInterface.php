@@ -1,23 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Contracts\HttpClient\Exception;
-
-/**
- * When a 4xx response is returned.
- *
- * @author Nicolas Grekas <p@tchwork.com>
- */
-interface ClientExceptionInterface extends HttpExceptionInterface
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:b0790d22ee46591cb07957f75f3afe4460596f055fadaf15993b716244996516
+size 541

@@ -1,22 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\Mime;
-
-/**
- * @author Fabien Potencier <fabien@symfony.com>
- */
-interface BodyRendererInterface
-{
-    public function render(Message $message): void;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:6b93eea0ce97d88eccd35185ea4ef72c91ba798ab98f667ad99af55fceef29bc
+size 511

@@ -1,31 +1,3 @@
-<?php
-namespace TypeRocket\Http\Middleware
-{
-    class CheckSpamHoneypot extends Middleware
-    {
-        public function handle()
-        {
-            if( ! $this->request->isGet() ) {
-                $honey = $this->request->checkHoneypot();
-                if ( !$honey ) {
-                    add_action('typerocket_honeypot_touched', 'typerocket_honeypot_touched', 20, 2);
-                    $this->response->setError('honeypot', true);
-                    $this->response->setMessage('A tasty treat.', 'error');
-                    do_action('typerocket_honeypot_touched', $this->response);
-                }
-            }
-
-            $this->next->handle();
-        }
-    }
-}
-
-namespace
-{
-    use TypeRocket\Http\Response;
-
-    function typerocket_honeypot_touched(Response $response)
-    {
-        $response->exitAny(200);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5496728420dad7f5f6f4e3e6cea2f92a6aea6dca1f61e6f4d883c5003efd2967
+size 841

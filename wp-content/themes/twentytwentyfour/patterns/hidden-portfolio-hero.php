@@ -1,19 +1,3 @@
-<?php
-/**
- * Title: Portfolio hero
- * Slug: twentytwentyfour/hidden-portfolio-hero
- * Inserter: no
- */
-?>
-
-<!-- wp:spacer {"height":"var:preset|spacing|50","style":{"layout":{}}} -->
-<div style="height:var(--wp--preset--spacing--50)" aria-hidden="true" class="wp-block-spacer"></div>
-<!-- /wp:spacer -->
-
-<!-- wp:group {"align":"wide","layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignwide">
-	<!-- wp:heading {"level":1,"align":"wide","style":{"typography":{"lineHeight":"1.2"}},"fontSize":"xx-large"} -->
-	<h1 class="wp-block-heading alignwide has-xx-large-font-size" style="line-height:1.2"><?php echo wp_kses_post( __( 'I’m <em>Leia Acosta</em>, a passionate photographer who finds inspiration in capturing the fleeting beauty of life.', 'twentytwentyfour' ) ); ?></h1>
-	<!-- /wp:heading -->
-</div>
-<!-- /wp:group -->
+version https://git-lfs.github.com/spec/v1
+oid sha256:f1cb017f807c6a0e55f2f74520f29cbe65c80049e5b586f1e3fdc0f44a522e36
+size 842

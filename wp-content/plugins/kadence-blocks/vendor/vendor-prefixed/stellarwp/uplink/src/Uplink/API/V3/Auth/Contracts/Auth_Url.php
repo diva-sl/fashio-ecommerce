@@ -1,21 +1,3 @@
-<?php
-/**
- * @license GPL-2.0-or-later
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */ declare( strict_types=1 );
-
-namespace KadenceWP\KadenceBlocks\StellarWP\Uplink\API\V3\Auth\Contracts;
-
-interface Auth_Url {
-
-	/**
-	 * Retrieve an Origin's auth url, if it exists.
-	 *
-	 * @param  string  $slug  The product slug.
-	 *
-	 * @return string
-	 */
-	public function get( string $slug ): string;
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:9d461d5803f1ae240c68f21a047c224652e9669cfa0c45f53d364af3afc6eca4
+size 417

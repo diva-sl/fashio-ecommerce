@@ -1,9 +1,3 @@
-Symfony HttpClient Contracts
-============================
-
-A set of abstractions extracted out of the Symfony components.
-
-Can be used to build on semantics that the Symfony components proved useful - and
-that already have battle tested implementations.
-
-See https://github.com/symfony/contracts/blob/main/README.md for more information.
+version https://git-lfs.github.com/spec/v1
+oid sha256:558618a32248d7b518f9b881b01cef3069c3a7a64da146634395b6584c4edf3c
+size 338

@@ -1,22 +1,3 @@
-<?php
-/**
- * PaymentGatewaySettingsSchema class.
- *
- * @package WooCommerce\RestApi
- */
-
-declare( strict_types=1 );
-
-namespace Automattic\WooCommerce\Internal\RestApi\Routes\V4\Settings\PaymentGateways\Schema;
-
-defined( 'ABSPATH' ) || exit;
-
-/**
- * PaymentGatewaySettingsSchema class.
- *
- * Generic payment gateway settings schema for gateways without special requirements.
- * Extends AbstractPaymentGatewaySettingsSchema with default implementations.
- */
-class PaymentGatewaySettingsSchema extends AbstractPaymentGatewaySettingsSchema {
-	// All functionality inherited from abstract base class.
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:cb7935fede8d47c1929d41c1d6ce40a97ab861bf67067b812487e49d83b2554f
+size 598

@@ -1,14 +1,3 @@
-<?php
-
-declare(strict_types=1);
-
-namespace Automattic\WooCommerce\EmailEditorVendor\Pelago\Emogrifier\HtmlProcessor;
-
-/**
- * Normalizes HTML:
- * - add a document type (HTML5) if missing
- * - disentangle incorrectly nested tags
- * - add HEAD and BODY elements (if they are missing)
- * - reformat the HTML
- */
-final class HtmlNormalizer extends AbstractHtmlProcessor {}
+version https://git-lfs.github.com/spec/v1
+oid sha256:72ab544449dbd35082f2a7875613785bcc246883b20c3507c201253d7f960b2d
+size 368

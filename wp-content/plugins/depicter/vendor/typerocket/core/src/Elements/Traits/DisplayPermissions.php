@@ -1,35 +1,3 @@
-<?php
-namespace TypeRocket\Elements\Traits;
-
-trait DisplayPermissions
-{
-    /**
-     * @var null|string
-     */
-    protected $displayCapability = null;
-
-    /**
-     * @param string|null $capability
-     *
-     * @return $this
-     */
-    public function setDisplayCapability(?string $capability)
-    {
-        $this->displayCapability = $capability;
-
-        return $this;
-    }
-
-    public function getDisplayCapability() : ?string
-    {
-        return $this->displayCapability;
-    }
-
-    /**
-     * @return bool
-     */
-    public function canDisplay() : bool
-    {
-        return is_null($this->displayCapability) || current_user_can($this->displayCapability);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:4c05b5957e311875b60d6af4ac63eabba067b1e68f052e32743ac46775214423
+size 674

@@ -1,32 +1,3 @@
-<?php
-namespace Depicter\Security;
-
-use WPEmerge\Csrf\Csrf as CsrfBase;
-
-
-class CSRF extends CsrfBase
-{
-	const EDITOR_ACTION    = 'depicter-editor';
-	const DASHBOARD_ACTION = 'depicter-dashboard';
-	const ASSET_ACTION 	   = 'depicter-asset';
-	const REPORT_ACTION    = 'depicter-report';
-
-	/**
-	 * Convenience header to check for the token.
-	 *
-	 * @var string
-	 */
-	protected $header = 'X-DEPICTER-CSRF';
-
-	/**
-	 * Constructor.
-	 *
-	 * @codeCoverageIgnore
-	 * @param string  $key
-	 * @param integer $maximum_lifetime
-	 */
-	public function __construct( $key = 'depicter-csrf', $maximum_lifetime = 2 ) {
-		$this->key = $key;
-		$this->maximum_lifetime = $maximum_lifetime;
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:57c8870ced2db95bc8e3bc4afe187073b37c0341cdb8b0cbe4c6318663795687
+size 674

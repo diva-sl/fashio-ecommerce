@@ -1,21 +1,3 @@
-<?php
-
-/*
- * This file is part of the Monolog package.
- *
- * (c) Jordi Boggiano <j.boggiano@seld.be>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- */
-
-namespace WPvividMonolog\Handler;
-
-/**
- * Exception can be thrown if an extension for an handler is missing
- *
- * @author  Christian Bergau <cbergau86@gmail.com>
- */
-class MissingExtensionException extends \Exception
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:afe0dcf1e263cd09ff13ff4510aa3a2d54887c4f49f52e4237b795658330b331
+size 457

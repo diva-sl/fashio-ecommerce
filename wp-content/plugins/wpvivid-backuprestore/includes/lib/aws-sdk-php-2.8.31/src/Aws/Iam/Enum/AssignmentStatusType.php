@@ -1,29 +1,3 @@
-<?php
-/**
- * Copyright 2010-2013 Amazon.com, Inc. or its affiliates. All Rights Reserved.
- *
- * Licensed under the Apache License, Version 2.0 (the "License").
- * You may not use this file except in compliance with the License.
- * A copy of the License is located at
- *
- * http://aws.amazon.com/apache2.0
- *
- * or in the "license" file accompanying this file. This file is distributed
- * on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either
- * express or implied. See the License for the specific language governing
- * permissions and limitations under the License.
- */
-
-namespace Aws\Iam\Enum;
-
-use Aws\Common\Enum;
-
-/**
- * Contains enumerable AssignmentStatusType values
- */
-class AssignmentStatusType extends Enum
-{
-    const ASSIGNED = 'Assigned';
-    const UNASSIGNED = 'Unassigned';
-    const ANY = 'Any';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:0bdef30ed79d3c00e3cc03015321c1e093fa95ea67977f9a15a585690caca8ed
+size 835

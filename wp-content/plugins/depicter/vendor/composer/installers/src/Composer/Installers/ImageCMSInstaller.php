@@ -1,11 +1,3 @@
-<?php
-namespace Composer\Installers;
-
-class ImageCMSInstaller extends BaseInstaller
-{
-    protected $locations = array(
-        'template'    => 'templates/{$name}/',
-        'module'      => 'application/modules/{$name}/',
-        'library'     => 'application/libraries/{$name}/',
-    );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:24c0b30c2f199808987c59d095d54760a4642fae8e2a9bc93f2565c7fc40ba2f
+size 292

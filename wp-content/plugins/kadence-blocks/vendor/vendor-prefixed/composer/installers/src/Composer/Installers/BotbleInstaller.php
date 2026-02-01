@@ -1,17 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Composer\Installers;
-
-class BotbleInstaller extends BaseInstaller
-{
-    /** @var array<string, string> */
-    protected $locations = array(
-        'plugin'     => 'platform/plugins/{$name}/',
-        'theme'      => 'platform/themes/{$name}/',
-    );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:9d8cc14c9baf1d0e6e5032ef2f8044db6a871aa56e270e350514868b410a65a1
+size 388

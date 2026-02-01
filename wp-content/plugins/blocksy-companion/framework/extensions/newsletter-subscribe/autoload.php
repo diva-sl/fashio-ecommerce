@@ -1,20 +1,3 @@
-<?php
-
-$autoload = [
-	'Provider' => 'includes/provider.php',
-
-	'MailchimpProvider' => 'providers/mailchimp.php',
-	'BrevoProvider' => 'providers/brevo.php',
-	'CampaignMonitorProvider' => 'providers/campaign-monitor.php',
-	'MailerliteClassicProvider' => 'providers/mailerlite-classic.php',
-	'MailerliteNewProvider' => 'providers/mailerlite-new.php',
-	'ConvertKitProvider' => 'providers/convertkit.php',
-	'ConvertKitNewProvider' => 'providers/convertkit-new.php',
-	'DemoProvider' => 'providers/demo.php',
-	'MailPoetProvider' => 'providers/mailpoet.php',
-	'ActiveCampaignProvider' => 'providers/active-campaign.php',
-	'EmailOctopusProvider' => 'providers/emailoctopus.php',
-	'FluentCRMProvider' => 'providers/fluent-crm.php',
-	'KlaviyoProvider' => 'providers/klaviyo.php',
-];
-
+version https://git-lfs.github.com/spec/v1
+oid sha256:64db893dc229b0663aa384cc47a7712916749607302899afb2c7a394b06b12ac
+size 773

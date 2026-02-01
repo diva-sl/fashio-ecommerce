@@ -1,17 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Composer\Installers;
-
-class PrestashopInstaller extends BaseInstaller
-{
-    /** @var array<string, string> */
-    protected $locations = array(
-        'module' => 'modules/{$name}/',
-        'theme'  => 'themes/{$name}/',
-    );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:a20ce4e8c96f50cad4d6d009e4f153a3a6caffad044e4b37be5d2e57fe547ca6
+size 366

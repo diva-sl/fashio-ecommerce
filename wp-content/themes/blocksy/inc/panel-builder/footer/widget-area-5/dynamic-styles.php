@@ -1,15 +1,3 @@
-<?php
-
-blocksy_get_variables_from_file(
-	get_template_directory() . '/inc/panel-builder/footer/widget-area-1/dynamic-styles.php',
-	[],
-	[
-		'css' => $css,
-		'tablet_css' => $tablet_css,
-		'mobile_css' => $mobile_css,
-		'atts' => $atts,
-		'selector' => '[data-column="widget-area-5"]',
-		'root_selector' => $root_selector
-	]
-);
-
+version https://git-lfs.github.com/spec/v1
+oid sha256:7c41e1c76682a1e76dbeadee1ca1fd8ae6b30f232702f5bd1c124998521acf2c
+size 328

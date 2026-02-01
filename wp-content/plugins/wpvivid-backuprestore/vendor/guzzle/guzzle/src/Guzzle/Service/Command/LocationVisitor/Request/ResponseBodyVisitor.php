@@ -1,18 +1,3 @@
-<?php
-
-namespace Guzzle\Service\Command\LocationVisitor\Request;
-
-use Guzzle\Http\Message\RequestInterface;
-use Guzzle\Service\Command\CommandInterface;
-use Guzzle\Service\Description\Parameter;
-
-/**
- * Visitor used to change the location in which a response body is saved
- */
-class ResponseBodyVisitor extends AbstractRequestVisitor
-{
-    public function visit(CommandInterface $command, RequestInterface $request, Parameter $param, $value)
-    {
-        $request->setResponseBody($value);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:ce7f2188497811a5f9e59b780ef1dbb71fb64e282fa077f79d1af7ce38e36113
+size 499

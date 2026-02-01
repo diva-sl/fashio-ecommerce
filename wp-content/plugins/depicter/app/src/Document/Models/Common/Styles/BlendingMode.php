@@ -1,27 +1,3 @@
-<?php
-namespace Depicter\Document\Models\Common\Styles;
-
-
-use Depicter\Document\CSS\Breakpoints;
-
-class BlendingMode extends States
-{
-	/**
-	 * style name
-	 */
-	const NAME = 'mix-blend-mode';
-
-	public function set( $css ) {
-		$devices = Breakpoints::names();
-		foreach ( $devices as $device ) {
-
-			if ( $this->isBreakpointEnabled( $device ) && !empty( $this->{$device}->type ) ) {
-				$css[ $device ][ self::NAME ] = $this->{$device}->type;
-			} elseif( $this->isBreakpointDisabled( $device ) ){
-				$css[$device][ self::NAME ] = 'normal';
-			}
-		}
-
-		return $css;
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:b21e00fdeae32cf278e33d827891303855a0248ae9d9eee69e9736ce2de36278
+size 570

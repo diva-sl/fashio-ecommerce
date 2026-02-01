@@ -1,26 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */ declare(strict_types=1);
-
-/*
- * This file is part of the Monolog package.
- *
- * (c) Jordi Boggiano <j.boggiano@seld.be>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- */
-
-namespace KadenceWP\KadenceBlocks\Monolog\Handler;
-
-/**
- * Exception can be thrown if an extension for a handler is missing
- *
- * @author Christian Bergau <cbergau86@gmail.com>
- */
-class MissingExtensionException extends \Exception
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:0eccb09261004a5aa8d254449c316ca7d9870f944803ca6dc015c432e6a2c08c
+size 590

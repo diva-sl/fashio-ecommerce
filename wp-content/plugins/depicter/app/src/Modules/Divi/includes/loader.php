@@ -1,14 +1,3 @@
-<?php
-
-if ( ! class_exists( 'ET_Builder_Element' ) ) {
-	return;
-}
-
-$module_files = glob( __DIR__ . '/modules/*/*.php' );
-
-// Load custom Divi Builder modules
-foreach ( (array) $module_files as $module_file ) {
-	if ( $module_file && preg_match( "/\/modules\/\b([^\/]+)\/\\1\.php$/", $module_file ) ) {
-		require_once $module_file;
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:994f55a57062aa6d6dadbdad9891372cc5fc2d0f8b5f6a70a9b9db68acc15669
+size 335

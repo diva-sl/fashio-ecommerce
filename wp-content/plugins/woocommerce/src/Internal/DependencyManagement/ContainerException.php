@@ -1,23 +1,3 @@
-<?php
-/**
- * ContainerException class file.
- */
-
-namespace Automattic\WooCommerce\Internal\DependencyManagement;
-
-/**
- * Class ContainerException.
- * Used to signal error conditions related to the dependency injection container.
- */
-class ContainerException extends \Exception {
-	/**
-	 * Create a new instance of the class.
-	 *
-	 * @param null            $message The exception message to throw.
-	 * @param int             $code The error code.
-	 * @param \Exception|null $previous The previous throwable used for exception chaining.
-	 */
-	public function __construct( $message = null, $code = 0, ?\Exception $previous = null ) {
-		parent::__construct( $message, $code, $previous );
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:8c5c11e276942d4aa40c8ad779c6b93c69c719a81df5a505f4bd1fc2989945f5
+size 688

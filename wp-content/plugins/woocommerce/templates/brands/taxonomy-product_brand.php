@@ -1,12 +1,3 @@
-<?php // phpcs:ignore WordPress.Files.FileName.NotHyphenatedLowercase for backwards compatibility.
-
-/**
- * Use the WooCommerce archive template for brand taxonomy pages
- *
- * @package WooCommerce\Templates
- * @version 9.4.0
- */
-
-declare( strict_types = 1);
-
-wc_get_template( 'archive-product.php' );
+version https://git-lfs.github.com/spec/v1
+oid sha256:4d86489167dc2121675ec42c22bf5eaabfc9d8335b5ace7f79b87bac775f71d9
+size 300

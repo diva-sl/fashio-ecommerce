@@ -1,15 +1,3 @@
-<?php declare( strict_types=1 );
-
-namespace KadenceWP\KadenceBlocks\Optimizer\Database;
-
-use KadenceWP\KadenceBlocks\Database\Query;
-use KadenceWP\KadenceBlocks\Optimizer\Optimizer_Provider;
-
-/**
- * A query builder wrapper for the Optimizer table.
- *
- * @see Optimizer_Provider::register_optimizer_query()
- */
-final class Optimizer_Query extends Query {
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:39c537619c7090328947181b62b1e6b0b9e4e79ec1f0f53943469e26a3117c1d
+size 357

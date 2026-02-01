@@ -1,15 +1,3 @@
-<?php
-
-declare( strict_types = 1 );
-
-namespace Automattic\WooCommerce\Admin\API\AI;
-
-defined( 'ABSPATH' ) || exit;
-
-/**
- * Product controller
- *
- * @internal
- * @deprecated This class can't be removed due https://github.com/woocommerce/woocommerce/issues/52311.
- */
-class Product {}
+version https://git-lfs.github.com/spec/v1
+oid sha256:4259f1de95b320b1ca21ffa9ed4b91b264757d8278450b722e0dd229506a5a54
+size 283

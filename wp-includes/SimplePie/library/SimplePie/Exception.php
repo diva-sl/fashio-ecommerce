@@ -1,20 +1,3 @@
-<?php
-
-// SPDX-FileCopyrightText: 2004-2023 Ryan Parman, Sam Sneddon, Ryan McCue
-// SPDX-License-Identifier: BSD-3-Clause
-
-declare(strict_types=1);
-
-use SimplePie\Exception as SimplePieException;
-
-class_exists('SimplePie\Exception');
-
-// @trigger_error(sprintf('Using the "SimplePie_Exception" class is deprecated since SimplePie 1.7.0, use "SimplePie\Exception" instead.'), \E_USER_DEPRECATED);
-
-/** @phpstan-ignore-next-line */
-if (\false) {
-    /** @deprecated since SimplePie 1.7.0, use "SimplePie\Exception" instead */
-    class SimplePie_Exception extends SimplePieException
-    {
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:e86703e86e545f6783a50a571f39b7a54d72e16e16e9c0a585242721c2c9c368
+size 595

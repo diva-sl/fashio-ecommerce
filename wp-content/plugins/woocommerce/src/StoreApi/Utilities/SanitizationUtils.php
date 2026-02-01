@@ -1,31 +1,3 @@
-<?php
-namespace Automattic\WooCommerce\StoreApi\Utilities;
-
-/**
- * SanitizationUtils class.
- * Helper class which sanitizes customer info.
- */
-class SanitizationUtils {
-
-	/**
-	 * Runs wp_kses on an array. This function runs wp_kses on strings in the array and recurses into arrays.
-	 *
-	 * @param  array $array The array to run wp_kses on.
-	 * @return mixed       The array, all string keys will have been run through wp_kses.
-	 */
-	public function wp_kses_array( array $array ) {
-		foreach ( $array as $key => $value ) {
-			if ( empty( $value ) ) {
-				$array[ $key ] = $value;
-				continue;
-			}
-			if ( is_array( $value ) ) {
-				$array[ $key ] = $this->wp_kses_array( $value );
-			}
-			if ( is_string( $value ) ) {
-				$array[ $key ] = wp_kses( $value, [] );
-			}
-		}
-		return $array;
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5906ca4276116df2f8834c2204ef8b5de01f8b3c9fb5cbbf36af7824d9cf5234
+size 794

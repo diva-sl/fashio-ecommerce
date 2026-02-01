@@ -1,33 +1,3 @@
-<?php
-namespace Depicter\Document\Models\Common\Styles;
-
-use Depicter\Document\CSS\Breakpoints;
-use Depicter\Document\Models\Traits\CSSPropertiesTrait;
-
-class Base
-{
-
-	use CSSPropertiesTrait;
-	
-	/**
-	 * @var array
-	 */
-	public $variations = [];
-
-	public $enable;
-
-	/**
-	 * @var array
-	 */
-	protected $breakpoint_dictionary = [];
-
-	public function __construct()
-	{
-		$this->breakpoint_dictionary = Breakpoints::all();
-	}
-
-	public function set( $name, $value )
-	{
-		return $this->variations[ $name ] = $value;
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d041fde56333345cff78ad9fae90aed6d53d1db053f4932420900d857e99077f
+size 513

@@ -1,24 +1,3 @@
-<?php
-
-// SPDX-FileCopyrightText: 2004-2023 Ryan Parman, Sam Sneddon, Ryan McCue
-// SPDX-License-Identifier: BSD-3-Clause
-
-declare(strict_types=1);
-
-use SimplePie\HTTP\Parser;
-
-class_exists('SimplePie\HTTP\Parser');
-
-// @trigger_error(sprintf('Using the "SimplePie_HTTP_Parser" class is deprecated since SimplePie 1.7.0, use "SimplePie\HTTP\Parser" instead.'), \E_USER_DEPRECATED);
-
-/** @phpstan-ignore-next-line */
-if (\false) {
-    /**
-     * @deprecated since SimplePie 1.7.0, use "SimplePie\HTTP\Parser" instead
-     * @template Psr7Compatible of bool
-     * @extends Parser<Psr7Compatible>
-     */
-    class SimplePie_HTTP_Parser extends Parser
-    {
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:961db60642f2ed9e1eac0e99dd88c3f84e24737e0571959159293e6d847f1b47
+size 664

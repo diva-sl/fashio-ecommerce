@@ -1,27 +1,3 @@
-<?php
-/**
- * WooCommerce Product Block class.
- */
-
-namespace Automattic\WooCommerce\Internal\Features\ProductBlockEditor\ProductTemplates;
-
-use Automattic\WooCommerce\Admin\BlockTemplates\BlockInterface;
-use Automattic\WooCommerce\Admin\BlockTemplates\ContainerInterface;
-use Automattic\WooCommerce\Internal\Admin\BlockTemplates\AbstractBlock;
-use Automattic\WooCommerce\Internal\Admin\BlockTemplates\BlockContainerTrait;
-
-/**
- * Class for Product block.
- */
-class ProductBlock extends AbstractBlock implements ContainerInterface {
-	use BlockContainerTrait;
-	/**
-	 * Adds block to the section block.
-	 *
-	 * @param array $block_config The block data.
-	 */
-	public function &add_block( array $block_config ): BlockInterface {
-		$block = new ProductBlock( $block_config, $this->get_root_template(), $this );
-		return $this->add_inner_block( $block );
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:9784b01d922aed8dc19ecfe6bb9df792b823ca12a01105c8862f69e0386296ab
+size 854

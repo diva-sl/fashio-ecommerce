@@ -1,9 +1,3 @@
-<?php
-namespace {{namespace}};
-
-use TypeRocket\Models\WPPost;
-
-class {{model}} extends WPPost
-{
-    public const POST_TYPE = '{{id}}';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:4c6b9e085b893268c7c36a9e0c7498477f5cdb377cc2e86a9f0b6179bf513222
+size 136

@@ -1,29 +1,3 @@
-<div>
-	<?php
-        do_action_deprecated(
-            'fluentform_before_editor_start',
-            [
-            ],
-            FLUENTFORM_FRAMEWORK_UPGRADE,
-            'fluentform/before_editor_start',
-            'Use fluentform/before_editor_start instead of fluentform_before_editor_start.'
-        );
-        do_action('fluentform/before_editor_start');
-
-    ?>
-	<div id="ff_form_editor_app">
-		<ff_form_editor v-if="!loading" :form.sync="form" :form_saving="form_saving" :save_form="saveForm"></ff_form_editor>
-        <global-search></global-search>
-	</div>
-	<?php
-        do_action_deprecated(
-            'fluentform_after_editor_start',
-            [
-            ],
-            FLUENTFORM_FRAMEWORK_UPGRADE,
-            'fluentform/after_editor_start',
-            'Use fluentform/after_editor_start instead of fluentform_after_editor_start.'
-        );
-        do_action('fluentform/after_editor_start');
-    ?>
-</div>
+version https://git-lfs.github.com/spec/v1
+oid sha256:3e3eb06309f05aa7e78ebd6025cb22bd707e7eab92718fe121eba4b80f9d2ddf
+size 933

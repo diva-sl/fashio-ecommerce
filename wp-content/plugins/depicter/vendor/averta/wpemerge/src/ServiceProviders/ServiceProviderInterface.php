@@ -1,33 +1,3 @@
-<?php
-/**
- * @package   WPEmerge
- * @author    Atanas Angelov <hi@atanas.dev>
- * @copyright 2017-2019 Atanas Angelov
- * @license   https://www.gnu.org/licenses/gpl-2.0.html GPL-2.0
- * @link      https://wpemerge.com/
- */
-
-namespace WPEmerge\ServiceProviders;
-
-use Pimple\Container;
-
-/**
- * Interface that service providers must implement
- */
-interface ServiceProviderInterface {
-	/**
-	 * Register all dependencies in the IoC container.
-	 *
-	 * @param  Container $container
-	 * @return void
-	 */
-	public function register( $container );
-
-	/**
-	 * Bootstrap any services if needed.
-	 *
-	 * @param  Container $container
-	 * @return void
-	 */
-	public function bootstrap( $container );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:e2f6b47df6aadf6b095ab3c27f30dae55268b147d45c258c5d9844153ffbeb5a
+size 683

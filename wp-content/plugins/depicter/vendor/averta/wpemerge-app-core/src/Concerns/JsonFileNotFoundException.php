@@ -1,16 +1,3 @@
-<?php
-/**
- * @package   WPEmergeAppCore
- * @author    Atanas Angelov <hi@atanas.dev>
- * @copyright 2017-2020 Atanas Angelov
- * @license   https://www.gnu.org/licenses/gpl-2.0.html GPL-2.0
- * @link      https://wpemerge.com/
- */
-
-namespace WPEmergeAppCore\Concerns;
-
-use Exception;
-
-class JsonFileNotFoundException extends Exception {
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:8de2d630162360563f0c7e5381fa0d6458e09883d8b7dd944fd35e8986670483
+size 337

@@ -1,25 +1,3 @@
-<?php
-
-namespace Automattic\WooCommerce\Vendor\Sabberworm\CSS\Property;
-
-class KeyframeSelector extends Selector
-{
-    /**
-     * regexp for specificity calculations
-     *
-     * @var string
-     *
-     * @internal since 8.5.2
-     */
-    const SELECTOR_VALIDATION_RX = '/
-    ^(
-        (?:
-            [a-zA-Z0-9\x{00A0}-\x{FFFF}_^$|*="\'~\[\]()\-\s\.:#+>]* # any sequence of valid unescaped characters
-            (?:\\\\.)?                                              # a single escaped character
-            (?:([\'"]).*?(?<!\\\\)\2)?                              # a quoted text like [id="example"]
-        )*
-    )|
-    (\d+%)                                                          # keyframe animation progress percentage (e.g. 50%)
-    $
-    /ux';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:4b7782c87bef958182df11a8eab2dfc6fb19157be21a63cd8f29d20d611a7f0a
+size 763

@@ -1,20 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- */
-
-if (\PHP_VERSION_ID < 80000) {
-    interface WC_Vendor_Stringable
-    {
-        /**
-         * @return string
-         */
-        public function __toString();
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:26a8c0f040461ecc86d6a95943ca4de3b771423fa63500c1ae7f20d3ce95dc73
+size 406

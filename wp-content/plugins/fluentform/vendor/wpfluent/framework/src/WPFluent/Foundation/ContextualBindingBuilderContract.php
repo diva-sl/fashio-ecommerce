@@ -1,22 +1,3 @@
-<?php
-
-namespace FluentForm\Framework\Foundation;
-
-interface ContextualBindingBuilderContract
-{
-    /**
-     * Define the abstract target that depends on the context.
-     *
-     * @param  string  $abstract
-     * @return $this
-     */
-    public function needs($abstract);
-    
-    /**
-     * Define the implementation for the contextual binding.
-     *
-     * @param  Closure|string  $implementation
-     * @return void
-     */
-    public function give($implementation);
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:4ad8c0922850be823af5a4f34c072d7f39d3bb5beb6a4d83ebabf3809561503c
+size 475

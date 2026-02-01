@@ -1,20 +1,3 @@
-<?php
-
-namespace Averta\WordPress\Database\ORM;
-
-class Query extends \TypeRocket\Database\Query
-{
-	/**
-	 * @return \wpdb
-	 */
-	protected function establishConnection()
-	{
-		$connection = Connection::getFromContainer();
-
-		if(!$name = $this->connection) {
-			return $connection->default();
-		}
-
-		return $connection->get($name);
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:8f63b08296d27afa6fcf2adea8d8616b2ca5aa3854c072e2ca558d3830c8c80e
+size 333

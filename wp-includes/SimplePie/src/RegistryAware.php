@@ -1,23 +1,3 @@
-<?php
-
-// SPDX-FileCopyrightText: 2004-2023 Ryan Parman, Sam Sneddon, Ryan McCue
-// SPDX-License-Identifier: BSD-3-Clause
-
-declare(strict_types=1);
-
-namespace SimplePie;
-
-/**
- * Handles the injection of Registry into other class
- *
- * {@see \SimplePie\SimplePie::get_registry()}
- */
-interface RegistryAware
-{
-    /**
-     * Set the Registry into the class
-     *
-     * @return void
-     */
-    public function set_registry(Registry $registry);
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:6fbe26601a9d1d3bf8523417da0f6ce9c17bda7a76b64f17b09c9112e2b1c7d8
+size 447

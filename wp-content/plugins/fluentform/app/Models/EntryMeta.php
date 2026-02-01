@@ -1,33 +1,3 @@
-<?php
-
-namespace FluentForm\App\Models;
-
-class EntryMeta extends Model
-{
-    /**
-     * The table associated with the model.
-     *
-     * @var string
-     */
-    protected $table = 'fluentform_submission_meta';
-
-    /**
-     * A formMeta is owned by a form.
-     *
-     * @return \FluentForm\Framework\Database\Orm\Relations\BelongsTo
-     */
-    public function form()
-    {
-        return $this->belongsTo(Form::class, 'form_id', 'id');
-    }
-
-    /**
-     * A formMeta is owned by an entry.
-     *
-     * @return \FluentForm\Framework\Database\Orm\Relations\BelongsTo
-     */
-    public function entry()
-    {
-        return $this->belongsTo(Entry::class, 'response_id', 'id');
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:08ef50f2ac3e14caf9ab6e7238a59cf7602bc44ccfd214571893bac988405a37
+size 690

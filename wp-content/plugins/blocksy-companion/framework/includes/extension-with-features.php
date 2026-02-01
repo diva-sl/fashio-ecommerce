@@ -1,26 +1,3 @@
-<?php
-
-namespace Blocksy;
-
-trait ExtensionWithFeatures {
-	public function getSlug() {
-		$class = get_class($this);
-
-		return str_replace(
-			'blocksy-extension-',
-			'',
-			strtolower(
-				preg_replace(
-					'/[A-Z]([A-Z](?![a-z]))*/',
-					'-$0',
-					lcfirst($class)
-				)
-			)
-		);
-	}
-
-	public function getFeatures() {
-		return [1, 2, 3];
-	}
-}
-
+version https://git-lfs.github.com/spec/v1
+oid sha256:27857f5357da2591e0480f005cca055b8ef621820467085d4a8d4502dd5178fe
+size 348

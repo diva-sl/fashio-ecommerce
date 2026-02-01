@@ -1,30 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\HttpClient\Chunk;
-
-/**
- * @author Nicolas Grekas <p@tchwork.com>
- *
- * @internal
- */
-class LastChunk extends DataChunk
-{
-    /**
-     * {@inheritdoc}
-     */
-    public function isLast(): bool
-    {
-        return true;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:db333ae7cd56514e7723bbb05ffe6a75578f8cb0fb169e5be13699c66b72e107
+size 587

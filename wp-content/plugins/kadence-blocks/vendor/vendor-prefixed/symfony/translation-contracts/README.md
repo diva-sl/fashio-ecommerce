@@ -1,9 +1,3 @@
-Symfony Translation Contracts
-=============================
-
-A set of abstractions extracted out of the Symfony components.
-
-Can be used to build on semantics that the Symfony components proved useful - and
-that already have battle tested implementations.
-
-See https://github.com/symfony/contracts/blob/main/README.md for more information.
+version https://git-lfs.github.com/spec/v1
+oid sha256:1c809687a6080ddeff8c5f0f4d618e089931539aa291f8ca5914e043814bddab
+size 340

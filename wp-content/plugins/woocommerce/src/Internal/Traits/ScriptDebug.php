@@ -1,32 +1,3 @@
-<?php
-declare( strict_types=1 );
-
-namespace Automattic\WooCommerce\Internal\Traits;
-
-use Automattic\Jetpack\Constants;
-
-/**
- * Trait ScriptDebug
- *
- * @since 8.5.0
- */
-trait ScriptDebug {
-
-	/**
-	 * Get the script suffix based on the SCRIPT_DEBUG constant.
-	 *
-	 * @return string
-	 */
-	protected function get_script_suffix(): string {
-		return $this->is_script_debug_enabled() ? '' : '.min';
-	}
-
-	/**
-	 * Check if SCRIPT_DEBUG is enabled.
-	 *
-	 * @return bool
-	 */
-	protected function is_script_debug_enabled(): bool {
-		return Constants::is_true( 'SCRIPT_DEBUG' );
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:3d2f38f9d6e2721168e6f5866cd3cfa2f8a71d1bfcf93d3d0a5bbbc445448d5f
+size 570

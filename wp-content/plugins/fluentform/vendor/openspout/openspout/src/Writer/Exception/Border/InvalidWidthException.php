@@ -1,16 +1,3 @@
-<?php
-
-namespace OpenSpout\Writer\Exception\Border;
-
-use OpenSpout\Common\Entity\Style\BorderPart;
-use OpenSpout\Writer\Exception\WriterException;
-
-class InvalidWidthException extends WriterException
-{
-    public function __construct($name)
-    {
-        $msg = '%s is not a valid width identifier for a border. Valid identifiers are: %s.';
-
-        parent::__construct(sprintf($msg, $name, implode(',', BorderPart::getAllowedWidths())));
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:8325d66f69be808e26dddf07a9494fcc47b91d602e7e5f41ee66805fad580de7
+size 447

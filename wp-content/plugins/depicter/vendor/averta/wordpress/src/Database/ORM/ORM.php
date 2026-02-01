@@ -1,17 +1,3 @@
-<?php
-namespace Averta\WordPress\Database\ORM;
-
-use TypeRocket\Core\Container;
-
-class ORM {
-
-    public static function init() {
-        Container::singleton(Config::class, function() {
-			return new Config(__DIR__ . '/Config');
-		}, Config::ALIAS);
-
-		Container::singleton( Connection::class, function() {
-			return Connection::initDefault();
-		},Connection::ALIAS);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:7d4260e45112442a1837e9d562e7d2b61c147b9aefd50129287f9f21b6f640e7
+size 375

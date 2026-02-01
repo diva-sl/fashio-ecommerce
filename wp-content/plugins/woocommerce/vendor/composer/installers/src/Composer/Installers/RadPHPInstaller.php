@@ -1,24 +1,3 @@
-<?php
-namespace Composer\Installers;
-
-class RadPHPInstaller extends BaseInstaller
-{
-    protected $locations = array(
-        'bundle' => 'src/{$name}/'
-    );
-
-    /**
-     * Format package name to CamelCase
-     */
-    public function inflectPackageVars($vars)
-    {
-        $nameParts = explode('/', $vars['name']);
-        foreach ($nameParts as &$value) {
-            $value = strtolower(preg_replace('/(?<=\\w)([A-Z])/', '_\\1', $value));
-            $value = str_replace(array('-', '_'), ' ', $value);
-            $value = str_replace(' ', '', ucwords($value));
-        }
-        $vars['name'] = implode('/', $nameParts);
-        return $vars;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:ef07b03ceed4086c7576ff62ee62f1f8eff5ef3af8b4d62b5607910129811f95
+size 659

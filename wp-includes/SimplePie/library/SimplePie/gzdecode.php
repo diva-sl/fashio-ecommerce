@@ -1,20 +1,3 @@
-<?php
-
-// SPDX-FileCopyrightText: 2004-2023 Ryan Parman, Sam Sneddon, Ryan McCue
-// SPDX-License-Identifier: BSD-3-Clause
-
-declare(strict_types=1);
-
-use SimplePie\Gzdecode;
-
-class_exists('SimplePie\Gzdecode');
-
-// @trigger_error(sprintf('Using the "SimplePie_gzdecode" class is deprecated since SimplePie 1.7.0, use "SimplePie\Gzdecode" instead.'), \E_USER_DEPRECATED);
-
-/** @phpstan-ignore-next-line */
-if (\false) {
-    /** @deprecated since SimplePie 1.7.0, use "SimplePie\Gzdecode" instead */
-    class SimplePie_gzdecode extends Gzdecode
-    {
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:0b77325e1fb7afbd5fa87d35d3ee9bca696ec456f1a41ef549639e17ab6e12b6
+size 557

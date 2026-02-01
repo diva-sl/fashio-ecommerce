@@ -1,15 +1,3 @@
-<?php
-namespace Composer\Installers;
-
-class JoomlaInstaller extends BaseInstaller
-{
-    protected $locations = array(
-        'component'    => 'components/{$name}/',
-        'module'       => 'modules/{$name}/',
-        'template'     => 'templates/{$name}/',
-        'plugin'       => 'plugins/{$name}/',
-        'library'      => 'libraries/{$name}/',
-    );
-
-    // TODO: Add inflector for mod_ and com_ names
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:aa93a6540ba6009b0219583523ca349745c424f7d78b53af150e2ed7680234db
+size 416

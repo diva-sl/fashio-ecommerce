@@ -1,30 +1,3 @@
-<?php declare( strict_types=1 );
-
-namespace KadenceWP\KadenceBlocks\Shutdown;
-
-use KadenceWP\KadenceBlocks\Shutdown\Contracts\Terminable;
-
-/**
- * A collection of tasks that will run on the WordPress shutdown action.
- */
-final class Shutdown_Collection {
-
-	/**
-	 * @var Terminable[]
-	 */
-	private array $tasks;
-
-	/**
-	 * @param Terminable[] $tasks The tasks to process.
-	 */
-	public function __construct( array $tasks = [] ) {
-		$this->tasks = $tasks;
-	}
-
-	/**
-	 * @return Terminable[]
-	 */
-	public function all(): array {
-		return $this->tasks;
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:9e8a5ab6567dfe64426d920ed6f8a49748b58fdb205f1ec3e89cbf3d2bf5de66
+size 550

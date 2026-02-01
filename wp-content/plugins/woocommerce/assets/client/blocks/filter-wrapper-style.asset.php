@@ -1,1 +1,3 @@
-<?php return array('dependencies' => array('lodash', 'react', 'react-jsx-runtime', 'wc-blocks-checkout', 'wc-blocks-components', 'wc-blocks-data-store', 'wc-blocks-registry', 'wc-price-format', 'wc-settings', 'wc-types', 'wp-a11y', 'wp-block-editor', 'wp-blocks', 'wp-components', 'wp-compose', 'wp-data', 'wp-deprecated', 'wp-dom', 'wp-element', 'wp-html-entities', 'wp-i18n', 'wp-is-shallow-equal', 'wp-keycodes', 'wp-polyfill', 'wp-primitives', 'wp-style-engine', 'wp-url', 'wp-warning'), 'version' => '38f7b3130bda1ad54f8c');
+version https://git-lfs.github.com/spec/v1
+oid sha256:ab826af855a6bfd0745862ba31cfab2ffb0e1cc7a2147fa5fc902601c19004d7
+size 530

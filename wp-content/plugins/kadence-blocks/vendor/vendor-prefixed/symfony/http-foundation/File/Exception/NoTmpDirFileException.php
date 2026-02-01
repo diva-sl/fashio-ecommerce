@@ -1,23 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\HttpFoundation\File\Exception;
-
-/**
- * Thrown when an UPLOAD_ERR_NO_TMP_DIR error occurred with UploadedFile.
- *
- * @author Florent Mata <florentmata@gmail.com>
- */
-class NoTmpDirFileException extends FileException
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:8e6483696e7f57a95fa595b2cec97ca7d4ba4ab670fe7ce467a0b51d5434daac
+size 578

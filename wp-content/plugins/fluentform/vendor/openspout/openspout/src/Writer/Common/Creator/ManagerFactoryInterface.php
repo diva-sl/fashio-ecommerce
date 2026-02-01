@@ -1,23 +1,3 @@
-<?php
-
-namespace OpenSpout\Writer\Common\Creator;
-
-use OpenSpout\Common\Manager\OptionsManagerInterface;
-use OpenSpout\Writer\Common\Manager\SheetManager;
-use OpenSpout\Writer\Common\Manager\WorkbookManagerInterface;
-
-/**
- * Interface ManagerFactoryInterface.
- */
-interface ManagerFactoryInterface
-{
-    /**
-     * @return WorkbookManagerInterface
-     */
-    public function createWorkbookManager(OptionsManagerInterface $optionsManager);
-
-    /**
-     * @return SheetManager
-     */
-    public function createSheetManager();
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:81942446681a2a8fd74520a5912db1b5cfa23f4b27a6b4a54014e7a2b66d2f36
+size 529

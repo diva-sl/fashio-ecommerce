@@ -1,19 +1,3 @@
-<?php
-
-// SPDX-FileCopyrightText: 2004-2023 Ryan Parman, Sam Sneddon, Ryan McCue
-// SPDX-License-Identifier: BSD-3-Clause
-
-declare(strict_types=1);
-
-namespace SimplePie;
-
-use Exception as NativeException;
-
-/**
- * General SimplePie exception class
- */
-class Exception extends NativeException
-{
-}
-
-class_alias('SimplePie\Exception', 'SimplePie_Exception');
+version https://git-lfs.github.com/spec/v1
+oid sha256:2ee0aaa13f0319d8868a9883867015b2ca5aaf1e157ea576621d1dc5bf123cd9
+size 355

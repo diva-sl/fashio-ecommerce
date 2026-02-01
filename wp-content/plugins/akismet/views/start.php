@@ -1,26 +1,3 @@
-<?php
-
-//phpcs:disable VariableAnalysis
-// There are "undefined" variables here because they're defined in the code that includes this file as a template.
-?>
-<div id="akismet-plugin-container">
-	<div class="akismet-masthead">
-		<div class="akismet-masthead__inside-container">
-			<?php Akismet::view( 'logo' ); ?>
-		</div>
-	</div>
-	<div class="akismet-lower">
-		<?php Akismet_Admin::display_status(); ?>
-		<div class="akismet-boxes">
-			<?php
-			if ( Akismet::predefined_api_key() ) {
-				Akismet::view( 'predefined' );
-			} elseif ( $akismet_user && in_array( $akismet_user->status, array( Akismet::USER_STATUS_ACTIVE, 'active-dunning', Akismet::USER_STATUS_NO_SUB, Akismet::USER_STATUS_MISSING, Akismet::USER_STATUS_CANCELLED, Akismet::USER_STATUS_SUSPENDED ) ) ) {
-				Akismet::view( 'connect-jp', compact( 'akismet_user' ) );
-			} else {
-				Akismet::view( 'activate' );
-			}
-			?>
-		</div>
-	</div>
-</div>
+version https://git-lfs.github.com/spec/v1
+oid sha256:cdd859377f15c65956ba5aad5175c5d72ac5d27a9d798526fe08ec28433a9759
+size 909

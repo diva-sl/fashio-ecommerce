@@ -1,23 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Composer\Installers;
-
-/**
- * An installer to handle MODX Evolution specifics when installing packages.
- */
-class MODXEvoInstaller extends BaseInstaller
-{
-    /** @var array<string, string> */
-    protected $locations = array(
-        'snippet'       => 'assets/snippets/{$name}/',
-        'plugin'        => 'assets/plugins/{$name}/',
-        'module'        => 'assets/modules/{$name}/',
-        'template'      => 'assets/templates/{$name}/',
-        'lib'           => 'assets/lib/{$name}/'
-    );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:ada3b623986537831e11dd417bf90a824c62ccd951fe06b4f3b0fc97fc882e22
+size 637

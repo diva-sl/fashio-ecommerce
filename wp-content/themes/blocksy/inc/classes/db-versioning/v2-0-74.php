@@ -1,25 +1,3 @@
-<?php
-
-namespace Blocksy\DbVersioning;
-
-class V2074 {
-	public function migrate() {
-		$forms_font_size = get_theme_mod(
-			'formFontSize',
-			'__empty__'
-		);
-
-		if ($forms_font_size === '__empty__') {
-			return;
-		}
-
-		set_theme_mod(
-			'form_font',
-			blocksy_typography_default_values(
-				[
-					'size' => $forms_font_size
-				]
-			)
-		);
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:b06b2140b7a7f08d032e7a0e7a9dc8f2d9b261b91156fafb20a21d5a2af88ce2
+size 347

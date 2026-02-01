@@ -1,22 +1,3 @@
-<?php
-namespace Composer\Installers;
-
-class DrupalInstaller extends BaseInstaller
-{
-    protected $locations = array(
-        'core'             => 'core/',
-        'module'           => 'modules/{$name}/',
-        'theme'            => 'themes/{$name}/',
-        'library'          => 'libraries/{$name}/',
-        'profile'          => 'profiles/{$name}/',
-        'database-driver'  => 'drivers/lib/Drupal/Driver/Database/{$name}/',
-        'drush'            => 'drush/{$name}/',
-        'custom-theme'     => 'themes/custom/{$name}/',
-        'custom-module'    => 'modules/custom/{$name}/',
-        'custom-profile'   => 'profiles/custom/{$name}/',
-        'drupal-multisite' => 'sites/{$name}/',
-        'console'          => 'console/{$name}/',
-        'console-language' => 'console/language/{$name}/',
-        'config'           => 'config/sync/',
-    );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:e130ce174fe4781c8d991c5ff796d98e7b46941b889fa741d6c262e823c05c01
+size 867

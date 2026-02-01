@@ -1,35 +1,3 @@
-<?php
-
-namespace FluentForm\Database\Migrations;
-
-class SubmissionDetails
-{
-    /**
-     * Migrate the table.
-     *
-     * @return void
-     */
-    public static function migrate()
-    {
-        global $wpdb;
-
-        $charsetCollate = $wpdb->get_charset_collate();
-        $table = $wpdb->prefix . 'fluentform_entry_details';
-        // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Migration file, direct query needed
-        if ($wpdb->get_var($wpdb->prepare("SHOW TABLES LIKE %s", $table)) != $table) {
-            // phpcs:ignore WordPress.DB.DirectDatabaseQuery.SchemaChange -- Migration file, schema change is the purpose
-            $sql = "CREATE TABLE $table (
-			  `id` BIGINT(20) UNSIGNED NOT NULL AUTO_INCREMENT,
-			  `form_id` BIGINT(20) UNSIGNED NULL,
-			  `submission_id` BIGINT(20) UNSIGNED NULL,
-			  `field_name` VARCHAR(255) NULL,
-			  `sub_field_name` VARCHAR(255) NULL,
-			  `field_value` LONGTEXT NULL,
-			  PRIMARY KEY (`id`)) $charsetCollate;";
-            require_once ABSPATH . 'wp-admin/includes/upgrade.php';
-            dbDelta($sql);
-        }
-
-        update_option('fluentform_entry_details_migrated', 'yes', 'no');
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:da2552cce1fe1634efa4291ce6eb473082d1e6a177d27d28ad385fc453961652
+size 1267

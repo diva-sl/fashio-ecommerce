@@ -1,17 +1,3 @@
-<?php
-/**
- * @package   WPEmerge
- * @author    Atanas Angelov <hi@atanas.dev>
- * @copyright 2017-2019 Atanas Angelov
- * @license   https://www.gnu.org/licenses/gpl-2.0.html GPL-2.0
- * @link      https://wpemerge.com/
- */
-
-namespace WPEmerge\Routing\Conditions;
-
-/**
- * Interface signifying that an object can filter the main WordPress query.
- */
-interface CanFilterQueryInterface {
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:2a6039f621d56068d7f267d84369bc400b968aa9553594cb914ff9acff850934
+size 385

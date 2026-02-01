@@ -1,25 +1,3 @@
-<?php declare( strict_types=1 );
-
-namespace KadenceWP\KadenceBlocks\Shutdown\Contracts;
-
-use KadenceWP\KadenceBlocks\Shutdown\Shutdown_Provider;
-
-/**
- * Any class that utilizes the Shutdown Handler to perform
- * a task should implement this contract and be added to
- * the collection.
- *
- * @see Shutdown_Provider::register()
- */
-interface Terminable {
-
-	/**
-	 * Perform a task on shutdown.
-	 *
-	 * @action shutdown
-	 *
-	 * @return void
-	 */
-	public function terminate(): void;
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:071fe1cbc6fc216dcde876dd107d28e2559ab76838bd4609d0ad195c9fc5abfe
+size 481

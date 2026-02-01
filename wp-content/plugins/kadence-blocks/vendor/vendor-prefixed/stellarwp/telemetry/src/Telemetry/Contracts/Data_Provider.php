@@ -1,32 +1,3 @@
-<?php
-/**
- * An interface that provides the API for all data providers.
- *
- * @since 1.0.0
- *
- * @package KadenceWP\KadenceBlocks\StellarWP\Telemetry\Contracts
- *
- * @license GPL-2.0-or-later
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\StellarWP\Telemetry\Contracts;
-
-/**
- * An interface that provides the API for all data providers.
- *
- * @since 1.0.0
- *
- * @package KadenceWP\KadenceBlocks\StellarWP\Telemetry\Contracts
- */
-interface Data_Provider {
-
-	/**
-	 * Gets the data that should be sent to the telemetry server.
-	 *
-	 * @since 1.0.0
-	 *
-	 * @return array
-	 */
-	public function get_data(): array;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:3d3486876eb4c3802f10c0de6396508a382c3ca82216c43f4dff0aacbc2a5951
+size 668

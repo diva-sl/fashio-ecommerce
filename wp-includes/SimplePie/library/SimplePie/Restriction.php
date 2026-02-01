@@ -1,20 +1,3 @@
-<?php
-
-// SPDX-FileCopyrightText: 2004-2023 Ryan Parman, Sam Sneddon, Ryan McCue
-// SPDX-License-Identifier: BSD-3-Clause
-
-declare(strict_types=1);
-
-use SimplePie\Restriction;
-
-class_exists('SimplePie\Restriction');
-
-// @trigger_error(sprintf('Using the "SimplePie_Restriction" class is deprecated since SimplePie 1.7.0, use "SimplePie\Restriction" instead.'), \E_USER_DEPRECATED);
-
-/** @phpstan-ignore-next-line */
-if (\false) {
-    /** @deprecated since SimplePie 1.7.0, use "SimplePie\Restriction" instead */
-    class SimplePie_Restriction extends Restriction
-    {
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d2c2a35ad6af9c14485b4c0ce1686c98bb4bf7d907184087e1c5a1b0a69762b0
+size 578

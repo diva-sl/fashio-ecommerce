@@ -1,12 +1,3 @@
-<?php
-
-declare(strict_types=1);
-
-namespace Depicter\GuzzleHttp\Promise;
-
-/**
- * Exception that is set as the reason for a promise that has been cancelled.
- */
-class CancellationException extends RejectionException
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d901984fc507c5ab9a2dc245358a105112658ccde420d71ead435633b0572288
+size 218

@@ -1,21 +1,3 @@
-<?php
-/**
- * @license GPL-2.0-or-later
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */ declare( strict_types=1 );
-
-namespace KadenceWP\KadenceBlocks\StellarWP\Uplink\Traits;
-
-trait With_Debugging {
-
-	/**
-	 * Determine if WP_DEBUG is enabled.
-	 *
-	 * @return bool
-	 */
-	protected function is_wp_debug(): bool {
-		return defined( 'WP_DEBUG' ) && WP_DEBUG;
-	}
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:708cea9cf59b53f360419fdee9b38fd9269c9e776153c1d69dfd50f082d9add3
+size 385

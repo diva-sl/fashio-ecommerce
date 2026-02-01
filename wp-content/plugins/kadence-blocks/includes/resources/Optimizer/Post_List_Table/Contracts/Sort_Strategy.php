@@ -1,24 +1,3 @@
-<?php declare( strict_types=1 );
-
-namespace KadenceWP\KadenceBlocks\Optimizer\Post_List_Table\Contracts;
-
-use KadenceWP\KadenceBlocks\Optimizer\Post_List_Table\Column;
-use WP_Query;
-
-/**
- * The sort strategy to use for when a column is sorted.
- */
-interface Sort_Strategy {
-
-	/**
-	 * Modify WP_Query to sort by this column.
-	 *
-	 * @action pre_get_posts
-	 *
-	 * @param WP_Query $query
-	 * @param Column   $column
-	 *
-	 * @return void
-	 */
-	public function sort( WP_Query $query, Column $column ): void;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:bc1c5935c0c823dd71405d610b1db5e6b86abf66ffdc0be216780a054b633837
+size 505

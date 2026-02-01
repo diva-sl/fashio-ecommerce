@@ -1,24 +1,3 @@
-<?php
-
-namespace Depicter\Psr\Http\Client;
-
-use Depicter\Psr\Http\Message\RequestInterface;
-
-/**
- * Thrown when the request cannot be completed because of network issues.
- *
- * There is no response object as this exception is thrown when no response has been received.
- *
- * Example: the target host name can not be resolved or the connection failed.
- */
-interface NetworkExceptionInterface extends ClientExceptionInterface
-{
-    /**
-     * Returns the request.
-     *
-     * The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
-     *
-     * @return RequestInterface
-     */
-    public function getRequest(): RequestInterface;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d0e962be516a69968d2a6d6085e79aadac63296e2ddda4296da42f25163b779b
+size 676

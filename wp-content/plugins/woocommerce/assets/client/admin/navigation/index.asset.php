@@ -1,1 +1,3 @@
-<?php return array('dependencies' => array('lodash', 'wc-settings', 'wp-element', 'wp-hooks', 'wp-i18n', 'wp-url'), 'version' => 'cc18d1034647e047b447');
+version https://git-lfs.github.com/spec/v1
+oid sha256:422a992cc43bec30beb58a175a957f5ce292141b4086632534e5625ec7a765fa
+size 154

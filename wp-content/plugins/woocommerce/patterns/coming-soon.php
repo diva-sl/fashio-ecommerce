@@ -1,17 +1,3 @@
-<?php
-/**
- * Title: Coming Soon
- * Slug: woocommerce/coming-soon
- * Categories: WooCommerce
- * Inserter: false
- * Feature Flag: launch-your-store
- *
- * @package WooCommerce\Blocks
- */
-
-$store_pages_only = 'yes' === get_option( 'woocommerce_store_pages_only', 'no' );
-$default_pattern  = $store_pages_only ? 'coming-soon-store-only' : 'page-coming-soon-default';
-
-?>
-
-<!-- wp:pattern {"slug":"woocommerce/<?php echo $default_pattern; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"} /-->
+version https://git-lfs.github.com/spec/v1
+oid sha256:3e9d7c73688b6fef1e4db67f2a3410809c3e86813913bc364615fa5dc42cf96f
+size 508

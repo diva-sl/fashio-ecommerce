@@ -1,25 +1,3 @@
-<?php
-
-/**
- * Class ActionScheduler_NullAction
- */
-class ActionScheduler_NullAction extends ActionScheduler_Action {
-
-	/**
-	 * Construct.
-	 *
-	 * @param string                        $hook Action hook.
-	 * @param mixed[]                       $args Action arguments.
-	 * @param null|ActionScheduler_Schedule $schedule Action schedule.
-	 */
-	public function __construct( $hook = '', array $args = array(), ?ActionScheduler_Schedule $schedule = null ) {
-		$this->set_schedule( new ActionScheduler_NullSchedule() );
-	}
-
-	/**
-	 * Execute action.
-	 */
-	public function execute() {
-		// don't execute.
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:cff8f47a40c7c4f746324a9256298acf06a4ca4c15bfb676fe62272ef7f54176
+size 601

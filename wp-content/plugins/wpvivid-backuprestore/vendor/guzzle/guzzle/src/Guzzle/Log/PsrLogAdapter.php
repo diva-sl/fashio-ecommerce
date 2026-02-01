@@ -1,36 +1,3 @@
-<?php
-
-namespace Guzzle\Log;
-
-use WPvividPsr\Log\LogLevel;
-use WPvividPsr\Log\LoggerInterface;
-
-/**
- * PSR-3 log adapter
- *
- * @link https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-3-logger-interface.md
- */
-class PsrLogAdapter extends AbstractLogAdapter
-{
-    /**
-     * syslog to PSR-3 mappings
-     */
-    private static $mapping = array(
-        LOG_DEBUG   => LogLevel::DEBUG,
-        LOG_INFO    => LogLevel::INFO,
-        LOG_WARNING => LogLevel::WARNING,
-        LOG_ERR     => LogLevel::ERROR,
-        LOG_CRIT    => LogLevel::CRITICAL,
-        LOG_ALERT   => LogLevel::ALERT
-    );
-
-    public function __construct(LoggerInterface $logObject)
-    {
-        $this->log = $logObject;
-    }
-
-    public function log($message, $priority = LOG_INFO, $extras = array())
-    {
-        $this->log->log(self::$mapping[$priority], $message, $extras);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:1f3c524b377ee5af75bef040e2782a8ea16b82b68c92bb8834a7e8ef077c764c
+size 876

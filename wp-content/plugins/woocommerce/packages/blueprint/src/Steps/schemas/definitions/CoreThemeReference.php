@@ -1,21 +1,3 @@
-<?php
-
-return array(
-	'type'                 => 'object',
-	'properties'           => array(
-		'resource' => array(
-			'type'        => 'string',
-			'const'       => 'wordpress.org/themes',
-			'description' => 'Identifies the file resource as a WordPress Core theme',
-		),
-		'slug'     => array(
-			'type'        => 'string',
-			'description' => 'The slug of the WordPress Core theme',
-		),
-	),
-	'required'             => array(
-		'resource',
-		'slug',
-	),
-	'additionalProperties' => false,
-);
+version https://git-lfs.github.com/spec/v1
+oid sha256:d00fe136dd45d3564a8863aa627a95e108b20fc2d832526be8ddd9399fa5f767
+size 493

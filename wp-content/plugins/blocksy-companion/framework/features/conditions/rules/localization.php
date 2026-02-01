@@ -1,20 +1,3 @@
-<?php
-
-$options = [];
-
-if (
-	function_exists('blocksy_get_current_language')
-	&&
-	blocksy_get_current_language() !== '__NOT_KNOWN__'
-) {
-	$options[] = [
-		'title' => __('Languages', 'blocksy-companion'),
-		'rules' => [
-			[
-				'id' => 'current_language',
-				'title' => __('Current Language', 'blocksy-companion')
-			]
-		]
-	];
-}
-
+version https://git-lfs.github.com/spec/v1
+oid sha256:7e39985f46a1b68b64f5cfb64f45c62347dda8278423cd4684572d2c829a83ff
+size 331

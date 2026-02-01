@@ -1,18 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Composer\Installers;
-
-class MagentoInstaller extends BaseInstaller
-{
-    /** @var array<string, string> */
-    protected $locations = array(
-        'theme'   => 'app/design/frontend/{$name}/',
-        'skin'    => 'skin/frontend/default/{$name}/',
-        'library' => 'lib/{$name}/',
-    );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:3b006cd61641118b42711f2a463088b3ca7f7bc52267a2b8895f2be0c6cb3736
+size 429

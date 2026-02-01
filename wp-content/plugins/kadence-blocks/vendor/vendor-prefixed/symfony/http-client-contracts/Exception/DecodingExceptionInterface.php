@@ -1,23 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Contracts\HttpClient\Exception;
-
-/**
- * When a content-type cannot be decoded to the expected representation.
- *
- * @author Nicolas Grekas <p@tchwork.com>
- */
-interface DecodingExceptionInterface extends ExceptionInterface
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:23acd3e25fe395bffa27c4fe7aec2b944dde14a086725413cf01fbcd6849507a
+size 576

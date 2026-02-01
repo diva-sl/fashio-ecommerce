@@ -1,18 +1,3 @@
-<?php
-
-namespace Automattic\WooCommerce\Admin\Features\ProductBlockEditor\ProductTemplates;
-
-use Automattic\WooCommerce\Admin\BlockTemplates\BlockContainerInterface;
-use Automattic\WooCommerce\Admin\BlockTemplates\BlockInterface;
-
-/**
- * Interface for subsection containers, which contain sub-sections and blocks.
- */
-interface SubsectionInterface extends BlockContainerInterface {
-	/**
-	 * Adds a new block to the sub-section.
-	 *
-	 * @param array $block_config block config.
-	 */
-	public function add_block( array $block_config ): BlockInterface;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:28d79e9169639190c3db9bbb885716cfaffad4061c8f0c44f54b47a91eb61827
+size 551

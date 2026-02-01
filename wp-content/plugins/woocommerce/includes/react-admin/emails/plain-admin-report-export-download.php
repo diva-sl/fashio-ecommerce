@@ -1,19 +1,3 @@
-<?php
-/**
- * Admin report export download email (plain text)
- *
- * @package WooCommerce\Admin\Templates\Emails\HTML
- */
-
-defined( 'ABSPATH' ) || exit;
-
-echo "=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=\n";
-echo esc_html( wp_strip_all_tags( $email_heading ) );
-echo "\n=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=\n\n";
-
-/* translators: %1$s: report name, %2$s: download URL */
-echo wp_kses_post( sprintf( __( 'Download your %1$s Report: %2$s', 'woocommerce' ), $report_name, $download_url ) );
-
-echo "\n\n----------------------------------------\n\n";
-
-echo wp_kses_post( apply_filters( 'woocommerce_email_footer_text', get_option( 'woocommerce_email_footer_text' ) ) );
+version https://git-lfs.github.com/spec/v1
+oid sha256:1d904ed05ad33caac3a65d773badfc9471acc82dbe37bb286262e0a5bcded3aa
+size 666

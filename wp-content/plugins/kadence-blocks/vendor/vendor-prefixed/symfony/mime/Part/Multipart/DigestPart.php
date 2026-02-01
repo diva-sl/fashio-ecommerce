@@ -1,33 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\Mime\Part\Multipart;
-
-use KadenceWP\KadenceBlocks\Symfony\Component\Mime\Part\AbstractMultipartPart;
-use KadenceWP\KadenceBlocks\Symfony\Component\Mime\Part\MessagePart;
-
-/**
- * @author Fabien Potencier <fabien@symfony.com>
- */
-final class DigestPart extends AbstractMultipartPart
-{
-    public function __construct(MessagePart ...$parts)
-    {
-        parent::__construct(...$parts);
-    }
-
-    public function getMediaSubtype(): string
-    {
-        return 'digest';
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:568399921f56542a9b545e98b1150dd5282a579e5c7a704a0fcd88ba39db8401
+size 835

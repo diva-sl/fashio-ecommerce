@@ -1,27 +1,3 @@
-<?php
-/**
- * REST API Reports controller
- *
- * Handles requests to the reports/sales endpoint.
- *
- * @package WooCommerce\RestApi
- * @since   2.6.0
- */
-
-defined( 'ABSPATH' ) || exit;
-
-/**
- * REST API Report Sales controller class.
- *
- * @package WooCommerce\RestApi
- * @extends WC_REST_Report_Sales_V2_Controller
- */
-class WC_REST_Report_Sales_Controller extends WC_REST_Report_Sales_V2_Controller {
-
-	/**
-	 * Endpoint namespace.
-	 *
-	 * @var string
-	 */
-	protected $namespace = 'wc/v3';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:f4da3223d9b146aa8890c6bff466a51f9782cf9cb192a021533a1a9aed56983c
+size 490

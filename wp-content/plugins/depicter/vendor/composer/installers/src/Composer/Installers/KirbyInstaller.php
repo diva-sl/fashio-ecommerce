@@ -1,11 +1,3 @@
-<?php
-namespace Composer\Installers;
-
-class KirbyInstaller extends BaseInstaller
-{
-    protected $locations = array(
-        'plugin'    => 'site/plugins/{$name}/',
-        'field'    => 'site/fields/{$name}/',
-        'tag'    => 'site/tags/{$name}/'
-    );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:39c5adb0f37e242884d47ece3420d2722d3cb6bcf83cffe7a3f667d9802e2a11
+size 261

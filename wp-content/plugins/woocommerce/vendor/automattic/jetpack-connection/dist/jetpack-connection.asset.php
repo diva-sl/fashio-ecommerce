@@ -1,1 +1,3 @@
-<?php return array('dependencies' => array('jetpack-script-data', 'react', 'react-jsx-runtime', 'wp-components', 'wp-data', 'wp-date', 'wp-element', 'wp-i18n', 'wp-polyfill', 'wp-primitives', 'wp-url'), 'version' => '9ae5525b23be7fff1159');
+version https://git-lfs.github.com/spec/v1
+oid sha256:0341d762c5718b709f1bb65266a77f3011a9379f3dd1da945f9306a1f0cfc432
+size 241

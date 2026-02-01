@@ -1,23 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\HttpFoundation\File\Exception;
-
-/**
- * Thrown when an UPLOAD_ERR_EXTENSION error occurred with UploadedFile.
- *
- * @author Florent Mata <florentmata@gmail.com>
- */
-class ExtensionFileException extends FileException
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:1b2399517b3712e19090195740e736a76f56e102946fc614dcd7c2e35d747bb4
+size 578

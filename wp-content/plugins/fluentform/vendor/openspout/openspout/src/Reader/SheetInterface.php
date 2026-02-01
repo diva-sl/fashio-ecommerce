@@ -1,34 +1,3 @@
-<?php
-
-namespace OpenSpout\Reader;
-
-/**
- * Interface SheetInterface.
- */
-interface SheetInterface
-{
-    /**
-     * @return IteratorInterface iterator to iterate over the sheet's rows
-     */
-    public function getRowIterator();
-
-    /**
-     * @return int Index of the sheet
-     */
-    public function getIndex();
-
-    /**
-     * @return string Name of the sheet
-     */
-    public function getName();
-
-    /**
-     * @return bool Whether the sheet was defined as active
-     */
-    public function isActive();
-
-    /**
-     * @return bool Whether the sheet is visible
-     */
-    public function isVisible();
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:0c5e3ec95130224e9c1548099a4095d65bfb89615748e5b1d25ac0211678249e
+size 614

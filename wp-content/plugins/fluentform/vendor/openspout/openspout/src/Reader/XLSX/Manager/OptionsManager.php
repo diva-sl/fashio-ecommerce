@@ -1,36 +1,3 @@
-<?php
-
-namespace OpenSpout\Reader\XLSX\Manager;
-
-use OpenSpout\Common\Manager\OptionsManagerAbstract;
-use OpenSpout\Reader\Common\Entity\Options;
-
-/**
- * XLSX Reader options manager.
- */
-class OptionsManager extends OptionsManagerAbstract
-{
-    /**
-     * {@inheritdoc}
-     */
-    protected function getSupportedOptions()
-    {
-        return [
-            Options::TEMP_FOLDER,
-            Options::SHOULD_FORMAT_DATES,
-            Options::SHOULD_PRESERVE_EMPTY_ROWS,
-            Options::SHOULD_USE_1904_DATES,
-        ];
-    }
-
-    /**
-     * {@inheritdoc}
-     */
-    protected function setDefaultOptions()
-    {
-        $this->setOption(Options::TEMP_FOLDER, sys_get_temp_dir());
-        $this->setOption(Options::SHOULD_FORMAT_DATES, false);
-        $this->setOption(Options::SHOULD_PRESERVE_EMPTY_ROWS, false);
-        $this->setOption(Options::SHOULD_USE_1904_DATES, false);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:1fc6737e90980307e97925bb0668ea8c733099ce417b6b6fb0499812dd086e17
+size 893

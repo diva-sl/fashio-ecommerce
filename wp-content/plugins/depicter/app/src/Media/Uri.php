@@ -1,22 +1,3 @@
-<?php
-
-namespace Depicter\Media;
-
-
-class Uri
-{
-	/**
-	 * Convert path to url
-	 *
-	 * @param string $file  File path
-	 *
-	 * @return string
-	 */
-	public static function toUrl( $file ) {
-		return str_replace(
-			\Depicter::storage()->uploads()->getBaseDirectory(),
-			\Depicter::storage()->uploads()->getBaseUrl(),
-			$file
-		);
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5c61ac03426b735129f781cf86dac4e9e0b41d4d8179ec7e35ea4f0b49f3b810
+size 331

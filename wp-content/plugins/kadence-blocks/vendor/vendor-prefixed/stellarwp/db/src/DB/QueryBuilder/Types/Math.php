@@ -1,19 +1,3 @@
-<?php
-/**
- * @license GPL-2.0
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\StellarWP\DB\QueryBuilder\Types;
-
-/**
- * @since 1.0.0
- */
-class Math extends Type {
-	const SUM = 'SUM';
-	const MIN = 'MIN';
-	const MAX = 'MAX';
-	const COUNT = 'COUNT';
-	const AVG = 'AVG';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:0093880117d5b87a5db8fab2f03697983ef7bf3b40195ee42a065018eaaecf27
+size 328

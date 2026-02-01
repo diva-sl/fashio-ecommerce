@@ -1,20 +1,3 @@
-<?php
-
-namespace FluentForm\Framework\Support;
-
-interface QueueableCollectionInterface
-{
-    /**
-     * Get the type of the entities being queued.
-     *
-     * @return string|null
-     */
-    public function getQueueableClass();
-
-    /**
-     * Get the identifiers for all of the entities.
-     *
-     * @return array
-     */
-    public function getQueueableIds();
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:558dd4f24bcae9937acbd48a0c38cf438e184853e4ecb290c116bd5293bebf1d
+size 368

@@ -1,26 +1,3 @@
-<?php
-/**
- * This file is part of the WooCommerce Email Editor package
- *
- * @package Automattic\WooCommerce\EmailEditor
- */
-
-declare( strict_types = 1 );
-namespace Automattic\WooCommerce\EmailEditor\Validator\Schema;
-
-use Automattic\WooCommerce\EmailEditor\Validator\Schema;
-
-/**
- * Represents a schema for a null.
- * See: https://developer.wordpress.org/rest-api/extending-the-rest-api/schema/#primitive-types
- */
-class Null_Schema extends Schema {
-	/**
-	 * Schema definition.
-	 *
-	 * @var array
-	 */
-	protected $schema = array(
-		'type' => 'null',
-	);
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:a257c92de140d43210ac6117bef5131acd7b30874ea0bdcbfad45dff1dbc3f89
+size 557

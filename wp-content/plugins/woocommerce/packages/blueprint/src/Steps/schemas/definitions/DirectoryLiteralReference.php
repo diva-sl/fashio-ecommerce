@@ -1,24 +1,3 @@
-<?php
-
-return array(
-	'type'                 => 'object',
-	'additionalProperties' => false,
-	'properties'           => array(
-		'resource' => array(
-			'type'        => 'string',
-			'const'       => 'literal:directory',
-			'description' => 'Identifies the file resource as a git directory',
-		),
-		'files'    => array(
-			'$ref' => '#/definitions/FileTree',
-		),
-		'name'     => array(
-			'type' => 'string',
-		),
-	),
-	'required'             => array(
-		'files',
-		'name',
-		'resource',
-	),
-);
+version https://git-lfs.github.com/spec/v1
+oid sha256:603c93604e9ef87bf54ccd5717edb2687327725607cdad27d9bc945afa447758
+size 494

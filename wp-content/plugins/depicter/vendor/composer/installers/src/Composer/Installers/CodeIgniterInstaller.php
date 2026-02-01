@@ -1,11 +1,3 @@
-<?php
-namespace Composer\Installers;
-
-class CodeIgniterInstaller extends BaseInstaller
-{
-    protected $locations = array(
-        'library'     => 'application/libraries/{$name}/',
-        'third-party' => 'application/third_party/{$name}/',
-        'module'      => 'application/modules/{$name}/',
-    );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:0101db62f2a526ccb16c6f50006a5b722ff44b2e437ac8761209da22763140c8
+size 309

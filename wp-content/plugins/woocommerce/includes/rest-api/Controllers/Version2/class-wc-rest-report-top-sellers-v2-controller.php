@@ -1,27 +1,3 @@
-<?php
-/**
- * REST API Reports controller
- *
- * Handles requests to the reports/top_sellers endpoint.
- *
- * @package WooCommerce\RestApi
- * @since   2.6.0
- */
-
-defined( 'ABSPATH' ) || exit;
-
-/**
- * REST API Report Top Sellers controller class.
- *
- * @package WooCommerce\RestApi
- * @extends WC_REST_Report_Top_Sellers_V1_Controller
- */
-class WC_REST_Report_Top_Sellers_V2_Controller extends WC_REST_Report_Top_Sellers_V1_Controller {
-
-	/**
-	 * Endpoint namespace.
-	 *
-	 * @var string
-	 */
-	protected $namespace = 'wc/v2';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:69cba7e805085c43b52f1e0bdd4b2c5c198a1b46595daf549a10bb22a5166f3c
+size 523

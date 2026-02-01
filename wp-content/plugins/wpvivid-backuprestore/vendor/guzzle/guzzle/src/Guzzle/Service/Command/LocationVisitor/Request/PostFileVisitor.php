@@ -1,24 +1,3 @@
-<?php
-
-namespace Guzzle\Service\Command\LocationVisitor\Request;
-
-use Guzzle\Http\Message\RequestInterface;
-use Guzzle\Http\Message\PostFileInterface;
-use Guzzle\Service\Command\CommandInterface;
-use Guzzle\Service\Description\Parameter;
-
-/**
- * Visitor used to apply a parameter to a POST file
- */
-class PostFileVisitor extends AbstractRequestVisitor
-{
-    public function visit(CommandInterface $command, RequestInterface $request, Parameter $param, $value)
-    {
-        $value = $param->filter($value);
-        if ($value instanceof PostFileInterface) {
-            $request->addPostFile($value);
-        } else {
-            $request->addPostFile($param->getWireName(), $value);
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:8725462bcb54e95ca4cad0ebb4f5916a3ca4a49d7bbc5670baf8d6a3ed11d857
+size 702

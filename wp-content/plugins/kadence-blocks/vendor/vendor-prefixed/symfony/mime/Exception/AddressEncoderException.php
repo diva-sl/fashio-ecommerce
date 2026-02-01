@@ -1,21 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\Mime\Exception;
-
-/**
- * @author Fabien Potencier <fabien@symfony.com>
- */
-class AddressEncoderException extends RfcComplianceException
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:ad09db51d5fbbdad95b8b65b48acbabd3915c8c9c6af26df45fc2cc88c66e21b
+size 498

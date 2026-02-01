@@ -1,35 +1,3 @@
-<?php
-/**
- * @license GPL-2.0
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\StellarWP\DB\Database;
-
-class Provider {
-	/**
-	 * @var Actions\EnableBigSqlSelects
-	 */
-	public $action_enable_big_sql_selects;
-
-	/**
-	 * Binds and sets up implementations.
-	 *
-	 * @since 1.0.0
-	 */
-	public function register() {
-		add_action( 'stellarwp_db_pre_query', [ $this, 'enable_big_sql_selects' ] );
-	}
-
-	/**
-	 * Fires the EnableBigSqlSelects action.
-	 */
-	public function enable_big_sql_selects() {
-		if ( $this->action_enable_big_sql_selects === null ) {
-			$this->action_enable_big_sql_selects = new Actions\EnableBigSqlSelects();
-		}
-
-		$this->action_enable_big_sql_selects->set_var();
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5a414bb6804aab61d4d818afbe73ba0038feb2699456e3b8ea5a090e1181663d
+size 741

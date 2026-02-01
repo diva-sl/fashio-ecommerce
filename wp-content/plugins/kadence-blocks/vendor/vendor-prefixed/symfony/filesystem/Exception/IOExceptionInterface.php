@@ -1,29 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\Filesystem\Exception;
-
-/**
- * IOException interface for file and input/output stream related exceptions thrown by the component.
- *
- * @author Christian Gärtner <christiangaertner.film@googlemail.com>
- */
-interface IOExceptionInterface extends ExceptionInterface
-{
-    /**
-     * Returns the associated path for the exception.
-     *
-     * @return string|null
-     */
-    public function getPath();
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:3f1783bc7557150f73e0f7ecac536a50dc7b22180138c8b6b7445535d73bb9c0
+size 762

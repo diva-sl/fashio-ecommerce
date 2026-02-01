@@ -1,29 +1,3 @@
-<?php
-
-namespace FluentForm\Framework\Pagination;
-
-interface LengthAwarePaginatorInterface extends PaginatorInterface
-{
-    /**
-     * Create a range of pagination URLs.
-     *
-     * @param  int  $start
-     * @param  int  $end
-     * @return array
-     */
-    public function getUrlRange($start, $end);
-
-    /**
-     * Determine the total number of items in the data store.
-     *
-     * @return int
-     */
-    public function total();
-
-    /**
-     * Get the page number of the last available page.
-     *
-     * @return int
-     */
-    public function lastPage();
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:b4d74ff618587c5a24779698e821459ea18dad7f3b90476d23b485a5874144b5
+size 571

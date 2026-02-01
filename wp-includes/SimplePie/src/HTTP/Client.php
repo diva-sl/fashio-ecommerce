@@ -1,28 +1,3 @@
-<?php
-
-// SPDX-FileCopyrightText: 2004-2023 Ryan Parman, Sam Sneddon, Ryan McCue
-// SPDX-License-Identifier: BSD-3-Clause
-
-declare(strict_types=1);
-
-namespace SimplePie\HTTP;
-
-/**
- * HTTP Client interface
- *
- * @internal
- */
-interface Client
-{
-    public const METHOD_GET = 'GET';
-
-    /**
-     * send a request and return the response
-     *
-     * @param Client::METHOD_* $method
-     * @param array<string, string> $headers
-     *
-     * @throws ClientException if anything goes wrong requesting the data
-     */
-    public function request(string $method, string $url, array $headers = []): Response;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:39a5263e18c28a3e0b9f78ce6361c7bb3331ba7920961dc34780bafafe00d646
+size 607

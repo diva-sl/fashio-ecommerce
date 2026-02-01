@@ -1,34 +1,3 @@
-<?php
-namespace Automattic\WooCommerce\Blocks\BlockTypes;
-
-/**
- * PriceFilter class.
- */
-class RatingFilter extends AbstractBlock {
-
-	/**
-	 * Block name.
-	 *
-	 * @var string
-	 */
-	protected $block_name  = 'rating-filter';
-	const RATING_QUERY_VAR = 'rating_filter';
-
-	/**
-	 * Get the frontend script handle for this block type.
-	 *
-	 * @param string $key Data to get, or default to everything.
-	 */
-	protected function get_block_type_script( $key = null ) {
-		return null;
-	}
-
-	/**
-	 * Get the frontend style handle for this block type.
-	 *
-	 * @return string[]
-	 */
-	protected function get_block_type_style() {
-		return array_merge( parent::get_block_type_style(), [ 'wc-blocks-packages-style' ] );
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:38ee009ed5f7f61f8f6b1c9ec7a261df237aba2adb12e13143d174bba461cfd5
+size 704

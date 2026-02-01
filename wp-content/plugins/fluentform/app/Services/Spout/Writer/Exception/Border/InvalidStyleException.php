@@ -1,16 +1,3 @@
-<?php
-
-namespace Box\Spout\Writer\Exception\Border;
-
-use Box\Spout\Writer\Exception\WriterException;
-use Box\Spout\Writer\Style\BorderPart;
-
-class InvalidStyleException extends WriterException
-{
-    public function __construct($name)
-    {
-        $msg = '%s is not a valid style identifier for a border. Valid identifiers are: %s.';
-
-        parent::__construct(sprintf($msg, $name, implode(',', BorderPart::getAllowedStyles())));
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:bf526e57e14565b33eaffb2cfa781ef1a6fb0a9ac2b40038cb34d82d09e3b5b6
+size 440

@@ -1,22 +1,3 @@
-<?php
-namespace Depicter\Document\Models\Elements;
-
-use Depicter\Document\Models;
-use Depicter\Html\Html;
-
-class Shape extends Models\Element
-{
-
-	public function render() {
-		$shapeContent = '';
-
-		$args = $this->getDefaultAttributes();
-		$div = Html::div( $args, $shapeContent );
-
-		if ( false !== $a = $this->getLinkTag() ) {
-			return $a->nest( "\n" . $div ) . "\n" ;
-		}
-
-		return $div . "\n";
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:f80602460451d2883d90b8f36a8b054256ac62f25cfca854fd6aeb2784716106
+size 403

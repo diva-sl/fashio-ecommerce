@@ -1,19 +1,3 @@
-<?php
-/**
- * Feed API
- *
- * @package WordPress
- * @subpackage Feed
- * @deprecated 4.7.0
- */
-
-_deprecated_file( basename( __FILE__ ), '4.7.0', 'fetch_feed()' );
-
-if ( ! class_exists( 'SimplePie\SimplePie', false ) ) {
-	require_once ABSPATH . WPINC . '/class-simplepie.php';
-}
-
-require_once ABSPATH . WPINC . '/class-wp-feed-cache.php';
-require_once ABSPATH . WPINC . '/class-wp-feed-cache-transient.php';
-require_once ABSPATH . WPINC . '/class-wp-simplepie-file.php';
-require_once ABSPATH . WPINC . '/class-wp-simplepie-sanitize-kses.php';
+version https://git-lfs.github.com/spec/v1
+oid sha256:f0f421421068a098bf29e8b08ae16886be635b298aa4221f6c42fe5509b3d01c
+size 539

@@ -1,20 +1,3 @@
-<?php
-
-$options = [];
-
-if (
-	function_exists('bbp_is_single_user_profile')
-	&&
-	$filter === 'all'
-) {
-	$options[] = [
-		'title' => __('bbPress', 'blocksy-companion'),
-		'rules' => [
-			[
-				'id' => 'bbpress_profile',
-				'title' => __('Profile', 'blocksy-companion')
-			]
-		]
-	];
-}
-
+version https://git-lfs.github.com/spec/v1
+oid sha256:400937ab368d8e4a61d188923a04ec3999e056aa731136fde130f52fab818f2e
+size 284

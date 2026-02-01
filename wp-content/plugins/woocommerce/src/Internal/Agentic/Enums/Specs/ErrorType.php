@@ -1,28 +1,3 @@
-<?php
-declare(strict_types=1);
-namespace Automattic\WooCommerce\Internal\Agentic\Enums\Specs;
-
-/**
- * Error types as defined in the Agentic Commerce Protocol.
- */
-class ErrorType {
-	/**
-	 * Invalid request.
-	 */
-	const INVALID_REQUEST = 'invalid_request';
-
-	/**
-	 * Request not idempotent.
-	 */
-	const REQUEST_NOT_IDEMPOTENT = 'request_not_idempotent';
-
-	/**
-	 * Processing error.
-	 */
-	const PROCESSING_ERROR = 'processing_error';
-
-	/**
-	 * Service unavailable.
-	 */
-	const SERVICE_UNAVAILABLE = 'service_unavailable';
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:c96528e0d5c8ce8800c7236e8b09749e610242b6411faadaa5ae0b0638b9d0ec
+size 522

@@ -1,20 +1,3 @@
-<?php
-
-// SPDX-FileCopyrightText: 2004-2023 Ryan Parman, Sam Sneddon, Ryan McCue
-// SPDX-License-Identifier: BSD-3-Clause
-
-declare(strict_types=1);
-
-use SimplePie\Sanitize;
-
-class_exists('SimplePie\Sanitize');
-
-// @trigger_error(sprintf('Using the "SimplePie_Sanitize" class is deprecated since SimplePie 1.7.0, use "SimplePie\Sanitize" instead.'), \E_USER_DEPRECATED);
-
-/** @phpstan-ignore-next-line */
-if (\false) {
-    /** @deprecated since SimplePie 1.7.0, use "SimplePie\Sanitize" instead */
-    class SimplePie_Sanitize extends Sanitize
-    {
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5cbd9375ff366bd84ff9bfc8e85a1e15c699cb2dbda6f74a52c58126d4319f06
+size 557

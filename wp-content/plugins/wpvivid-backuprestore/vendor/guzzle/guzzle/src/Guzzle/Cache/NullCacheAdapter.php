@@ -1,31 +1,3 @@
-<?php
-
-namespace Guzzle\Cache;
-
-/**
- * Null cache adapter
- */
-class NullCacheAdapter extends AbstractCacheAdapter
-{
-    public function __construct() {}
-
-    public function contains($id, array $options = null)
-    {
-        return false;
-    }
-
-    public function delete($id, array $options = null)
-    {
-        return true;
-    }
-
-    public function fetch($id, array $options = null)
-    {
-        return false;
-    }
-
-    public function save($id, $data, $lifeTime = false, array $options = null)
-    {
-        return true;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:25533aa5a19120770f8998f9bdf26b4c8b7d3bd3b0ea1047f20b6f3005aff319
+size 538

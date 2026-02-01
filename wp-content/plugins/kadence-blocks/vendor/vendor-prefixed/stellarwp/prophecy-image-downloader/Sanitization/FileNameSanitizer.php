@@ -1,34 +1,3 @@
-<?php
-/**
- * @license GPL-2.0-only
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */ declare(strict_types=1);
-
-namespace KadenceWP\KadenceBlocks\StellarWP\ProphecyMonorepo\ImageDownloader\Sanitization;
-
-use KadenceWP\KadenceBlocks\StellarWP\ProphecyMonorepo\ImageDownloader\Sanitization\Contracts\Sanitizer;
-
-/**
- * Sanitizes a filename using a callable/Closure strategy.
- */
-final class FileNameSanitizer
-{
-	/**
-	 * @readonly
-	 */
-	private Sanitizer $sanitizer;
-	/**
-	 * @param Sanitizer $sanitizer The filename sanitizer Closure strategy.
-	 */
-	public function __construct(Sanitizer $sanitizer) {
-		$this->sanitizer = $sanitizer;
-	}
-
-	/**
-	 * Sanitize a filename.
-	 */
-	public function sanitize(string $filename): string {
-		return ($this->sanitizer)($filename);
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:09a2775fe9d76ee9ea9a2484fe6281ddcb4a7eb50b9013a39a71d35494e8f932
+size 793

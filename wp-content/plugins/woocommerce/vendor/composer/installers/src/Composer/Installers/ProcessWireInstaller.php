@@ -1,22 +1,3 @@
-<?php
-
-namespace Composer\Installers;
-
-class ProcessWireInstaller extends BaseInstaller
-{
-    protected $locations = array(
-        'module'  => 'site/modules/{$name}/',
-    );
-
-    /**
-     * Format package name to CamelCase
-     */
-    public function inflectPackageVars($vars)
-    {
-        $vars['name'] = strtolower(preg_replace('/(?<=\\w)([A-Z])/', '_\\1', $vars['name']));
-        $vars['name'] = str_replace(array('-', '_'), ' ', $vars['name']);
-        $vars['name'] = str_replace(' ', '', ucwords($vars['name']));
-
-        return $vars;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d6d29930f9fac2fc7983224461e7b65c701172152054cd7d4c9848937f0de5d6
+size 555

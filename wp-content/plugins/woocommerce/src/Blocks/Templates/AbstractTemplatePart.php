@@ -1,18 +1,3 @@
-<?php
-namespace Automattic\WooCommerce\Blocks\Templates;
-
-/**
- * AbstractTemplatePart class.
- *
- * Shared logic for templates parts.
- *
- * @internal
- */
-abstract class AbstractTemplatePart extends AbstractTemplate {
-	/**
-	 * The template part area where the template part belongs.
-	 *
-	 * @var string
-	 */
-	public $template_area;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:c4125ada739e4deeee7ad45168aee4f5c12a47d059bd67fdf04bf6d40cbe198b
+size 332

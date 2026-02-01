@@ -1,20 +1,3 @@
-<?php
-/**
- * @license MIT
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Composer\Installers;
-
-class Concrete5Installer extends BaseInstaller
-{
-    /** @var array<string, string> */
-    protected $locations = array(
-        'core'       => 'concrete/',
-        'block'      => 'application/blocks/{$name}/',
-        'package'    => 'packages/{$name}/',
-        'theme'      => 'application/themes/{$name}/',
-        'update'     => 'updates/{$name}/',
-    );
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:ca73c52106b87b3c0bbca5f8cecb824f04b1c0a918ab313528df546a34b0045b
+size 522

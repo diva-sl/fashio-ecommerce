@@ -1,12 +1,3 @@
-<?php
-
-namespace TypeRocket\Utility\Jobs\Interfaces;
-
-/**
- * Jobs that implement this class will only be added to the
- * scheduler if no other jobs of that job class exist.
- */
-interface AllowOneInSchedule
-{
-    public function alreadyScheduled($firstFoundActionId);
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d299919edd533fa7cc6c254f828a807ab079d5cdb00a2bcf9ed750ed27b0f126
+size 268

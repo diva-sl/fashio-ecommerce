@@ -1,32 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\Mime\Encoder;
-
-/**
- * @author Chris Corbyn
- */
-interface ContentEncoderInterface extends EncoderInterface
-{
-    /**
-     * Encodes the stream to a Generator.
-     *
-     * @param resource $stream
-     */
-    public function encodeByteStream($stream, int $maxLineLength = 0): iterable;
-
-    /**
-     * Gets the MIME name of this content encoding scheme.
-     */
-    public function getName(): string;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:e2aefe75faa669b2af7bd7e93b0c9f754044e7795a30a038f4e6f13aed281921
+size 761

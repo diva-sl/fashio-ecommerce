@@ -1,1 +1,3 @@
-<?php return array('dependencies' => array('wp-a11y', 'wp-compose', 'wp-data', 'wp-deprecated', 'wp-element', 'wp-escape-html', 'wp-i18n', 'wp-keycodes'), 'version' => '6249fa45d0f64d6a0eda');
+version https://git-lfs.github.com/spec/v1
+oid sha256:5d8f8d6bd679f62145af6f5d3357dd3bcfaf2cb420c8901c10e89d9e83341bfb
+size 193

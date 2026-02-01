@@ -1,32 +1,3 @@
-<?php
-    do_action_deprecated(
-        'fluentform_before_global_settings_option_render',
-        [],
-        FLUENTFORM_FRAMEWORK_UPGRADE,
-        'fluentform/before_global_settings_option_render',
-        'Use fluentform/before_global_settings_option_render instead of fluentform_before_global_settings_option_render.'
-    );
-    do_action('fluentform/before_global_settings_option_render');
-?>
-
-<div class="ff_global_settings_option" id="ff_global_settings_option_app">
-    <component
-        :settings_key="settings_key"
-        :is="component"
-        :current_component="component"
-        :app="App"
-        :component_name="component_name"
-    ></component>
-    <global-search></global-search>
-</div>
-
-<?php
-    do_action_deprecated(
-        'fluentform_after_global_settings_option_render',
-        [],
-        FLUENTFORM_FRAMEWORK_UPGRADE,
-        'fluentform/after_global_settings_option_render',
-        'Use fluentform/after_global_settings_option_render instead of fluentform_after_global_settings_option_render.'
-    );
-    do_action('fluentform/after_global_settings_option_render');
-?>
+version https://git-lfs.github.com/spec/v1
+oid sha256:f534dde2d0e2d54f1d7d40e3be72ebe81a795a96ce34398aa571557494faa856
+size 1104

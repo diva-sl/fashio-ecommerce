@@ -1,32 +1,3 @@
-<?php
-namespace TypeRocket\Utility\Validators;
-
-use TypeRocket\Utility\Validator;
-
-class CallbackValidator extends ValidatorRule
-{
-    public CONST KEY = 'callback';
-
-    public function validate(): bool
-    {
-        /**
-         * @var $option
-         * @var $option2
-         * @var $option3
-         * @var $full_name
-         * @var $field_name
-         * @var $value
-         * @var $type
-         * @var Validator $validator
-         */
-        extract($this->args);
-
-        $error = $option($this->args);
-
-        if( is_string($error) ) {
-            $this->error = $error;
-        }
-
-        return !$this->error;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:f52d52705c0a77fdc91838851abd50ba7dc6c10f1a21f861e23ba229ab495d49
+size 633

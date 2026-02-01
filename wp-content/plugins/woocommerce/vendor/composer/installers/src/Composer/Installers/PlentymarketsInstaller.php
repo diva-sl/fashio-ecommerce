@@ -1,29 +1,3 @@
-<?php
-namespace Composer\Installers;
-
-class PlentymarketsInstaller extends BaseInstaller
-{
-    protected $locations = array(
-        'plugin'   => '{$name}/'
-    );
-
-    /**
-     * Remove hyphen, "plugin" and format to camelcase
-     * @param array $vars
-     *
-     * @return array
-     */
-    public function inflectPackageVars($vars)
-    {
-        $vars['name'] = explode("-", $vars['name']);
-        foreach ($vars['name'] as $key => $name) {
-            $vars['name'][$key] = ucfirst($vars['name'][$key]);
-            if (strcasecmp($name, "Plugin") == 0) {
-                unset($vars['name'][$key]);
-            }
-        }
-        $vars['name'] = implode("",$vars['name']);
-
-        return $vars;
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:52b8211770eaa7ca7625b3554fd86cfa56777299e538b7f119066d355ab10b38
+size 713

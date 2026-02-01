@@ -1,25 +1,3 @@
-<?php
-
-use FluentForm\App\Services\FormBuilder\Components;
-use FluentForm\App\Services\FormBuilder\FormBuilder;
-use FluentForm\App\Services\WPAsync\FluentFormAsyncRequest;
-
-/**
- * Add only the plugin specific bindings here.
- *
- * $app
- * @var \FluentForm\Framework\Foundation\Application
- */
-
-// Bind the Form Builder to the App instance.
-$app->bind('formBuilder', function ($app) {
-    return new FormBuilder($app);
-});
-
-$app->singleton('components', function($app) {
-    return new Components(fluentformLoadFile('Services/FormBuilder/DefaultElements.php'));
-});
-
-$app->bind('fluentFormAsyncRequest', function ($app) {
-    return new FluentFormAsyncRequest($app);
-});
+version https://git-lfs.github.com/spec/v1
+oid sha256:7869605bc76464655814f769d3524e1eae051f7e3db67ecb1ab4d99805cbf37b
+size 669

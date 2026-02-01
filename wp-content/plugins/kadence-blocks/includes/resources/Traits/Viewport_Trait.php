@@ -1,20 +1,3 @@
-<?php declare( strict_types=1 );
-
-namespace KadenceWP\KadenceBlocks\Traits;
-
-use KadenceWP\KadenceBlocks\Optimizer\Optimizer_Provider;
-
-trait Viewport_Trait {
-
-	/**
-	 * Check if a mobile device is viewing this URL.
-	 *
-	 * @see Optimizer_Provider::register_mobile_override()
-	 *
-	 * @return bool
-	 */
-	private function is_mobile(): bool {
-		// phpcs:ignore WordPressVIPMinimum.Functions.RestrictedFunctions.wp_is_mobile_wp_is_mobile
-		return function_exists( 'jetpack_is_mobile' ) ? jetpack_is_mobile() : wp_is_mobile();
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:f06ce31f045d54a1180c7eac0c1d9ffd1f75e6826a59aadedb25af6eda0f1a97
+size 526

@@ -1,22 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\HttpFoundation\Exception;
-
-/**
- * Raised when a user has performed an operation that should be considered
- * suspicious from a security perspective.
- */
-class SuspiciousOperationException extends \UnexpectedValueException implements RequestExceptionInterface
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:4e7c11cd09a349b01b6dcb8f15f274932b34f72b36c80e5108a71c9f1fba54fe
+size 622

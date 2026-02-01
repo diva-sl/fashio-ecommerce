@@ -1,23 +1,3 @@
-<?php
-/**
- * This file is part of the WooCommerce Email Editor package
- *
- * @package Automattic\WooCommerce\EmailEditor
- */
-
-/**
- * Plugin Name: Email Editor
- * Plugin URI: https://woocommerce.com/
- * Description: An empty email-editor definition file to setup wp-env test env.
- * Version: 0.0.1
- * Author: Automattic
- * Author URI: https://woocommerce.com
- * Requires at least: 6.7
- * Requires PHP: 7.4
- */
-
-$autoload_entry_point = __DIR__ . '/vendor/autoload.php';
-if ( file_exists( $autoload_entry_point ) ) {
-	require_once $autoload_entry_point;
-}
-// When the package is distributed as part of WooCommerce core, it will provide autoloading of necessary dependencies.
+version https://git-lfs.github.com/spec/v1
+oid sha256:b4608cd14ba0997386f7d22c1fbbb9f520aa473c17b277ce074a877a12d8d3fe
+size 672

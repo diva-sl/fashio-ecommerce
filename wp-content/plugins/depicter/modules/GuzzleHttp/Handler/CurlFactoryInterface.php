@@ -1,25 +1,3 @@
-<?php
-
-namespace Depicter\GuzzleHttp\Handler;
-
-use Depicter\Psr\Http\Message\RequestInterface;
-
-interface CurlFactoryInterface
-{
-    /**
-     * Creates a cURL handle resource.
-     *
-     * @param RequestInterface $request Request
-     * @param array            $options Transfer options
-     *
-     * @throws \RuntimeException when an option cannot be applied
-     */
-    public function create(RequestInterface $request, array $options): EasyHandle;
-
-    /**
-     * Release an easy handle, allowing it to be reused or closed.
-     *
-     * This function must call unset on the easy handle's "handle" property.
-     */
-    public function release(EasyHandle $easy): void;
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:fa184e0b7ae4c22082ec00b0ccfc53082780f16e1e8f9f017daf63e0e7963c62
+size 675

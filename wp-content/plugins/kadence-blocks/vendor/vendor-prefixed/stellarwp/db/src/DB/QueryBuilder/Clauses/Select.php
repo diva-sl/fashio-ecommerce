@@ -1,32 +1,3 @@
-<?php
-/**
- * @license GPL-2.0
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\StellarWP\DB\QueryBuilder\Clauses;
-
-/**
- * @since 1.0.0
- */
-class Select {
-	/**
-	 * @var string
-	 */
-	public $column;
-
-	/**
-	 * @var string
-	 */
-	public $alias;
-
-	/**
-	 * @param  string  $column
-	 * @param  string|null  $alias
-	 */
-	public function __construct( $column, $alias = '' ) {
-		$this->column = trim( $column );
-		$this->alias  = is_scalar( $alias ) ? trim( (string) $alias ) : '';
-	}
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:9ef57cc5f649832811b0a65d9016a283ee14375116ad6946baf6f8a47699677f
+size 535

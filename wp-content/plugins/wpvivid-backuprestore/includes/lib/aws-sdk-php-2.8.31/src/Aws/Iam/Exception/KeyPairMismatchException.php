@@ -1,22 +1,3 @@
-<?php
-/**
- * Copyright 2010-2013 Amazon.com, Inc. or its affiliates. All Rights Reserved.
- *
- * Licensed under the Apache License, Version 2.0 (the "License").
- * You may not use this file except in compliance with the License.
- * A copy of the License is located at
- *
- * http://aws.amazon.com/apache2.0
- *
- * or in the "license" file accompanying this file. This file is distributed
- * on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either
- * express or implied. See the License for the specific language governing
- * permissions and limitations under the License.
- */
-
-namespace Aws\Iam\Exception;
-
-/**
- * The request was rejected because the public key certificate and the private key do not match.
- */
-class KeyPairMismatchException extends IamException {}
+version https://git-lfs.github.com/spec/v1
+oid sha256:cccf8960bd8c25cf20d782705e0006250de2171f95fcb805fd3c1403c2c03ed2
+size 782

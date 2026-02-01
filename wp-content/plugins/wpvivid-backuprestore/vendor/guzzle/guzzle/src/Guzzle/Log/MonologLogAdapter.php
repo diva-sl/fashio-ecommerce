@@ -1,34 +1,3 @@
-<?php
-
-namespace Guzzle\Log;
-
-use WPvividMonolog\Logger;
-
-/**
- * @deprecated
- * @codeCoverageIgnore
- */
-class MonologLogAdapter extends AbstractLogAdapter
-{
-    /**
-     * syslog to Monolog mappings
-     */
-    private static $mapping = array(
-        LOG_DEBUG   => Logger::DEBUG,
-        LOG_INFO    => Logger::INFO,
-        LOG_WARNING => Logger::WARNING,
-        LOG_ERR     => Logger::ERROR,
-        LOG_CRIT    => Logger::CRITICAL,
-        LOG_ALERT   => Logger::ALERT
-    );
-
-    public function __construct(Logger $logObject)
-    {
-        $this->log = $logObject;
-    }
-
-    public function log($message, $priority = LOG_INFO, $extras = array())
-    {
-        $this->log->addRecord(self::$mapping[$priority], $message, $extras);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:82fe0d3a8bbac5568b84afc89da8b611583328d8a30902d0bf0ccd7dc8007629
+size 746

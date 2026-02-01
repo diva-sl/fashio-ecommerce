@@ -1,1 +1,3 @@
-<?php return array('dependencies' => array('moment', 'react', 'react-dom', 'wc-components', 'wc-sanitize', 'wp-components', 'wp-element', 'wp-i18n', 'wp-keycodes', 'wp-primitives'), 'version' => 'c71a90b972056f1df64a');
+version https://git-lfs.github.com/spec/v1
+oid sha256:2663bc9d3f4f5868dd8ac1a707f17710861f46fb59b0446ad0ac07fb006c10b4
+size 220

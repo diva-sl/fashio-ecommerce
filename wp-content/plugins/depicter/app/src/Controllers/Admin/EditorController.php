@@ -1,31 +1,3 @@
-<?php
-namespace Depicter\Controllers\Admin;
-
-use WPEmerge\Requests\Request;
-use WPEmerge\View\ViewInterface;
-
-class EditorController {
-
-	/**
-	 * Handle the index page.
-	 *
-	 * @param Request        $request
-	 * @param string         $view     the view that WordPress was trying to load
-	 * @return ViewInterface
-	 */
-	public function open( Request $request, $view ) {
-		return \Depicter::view( 'admin/editor/open/content.php' )->with([]);
-	}
-
-	/**
-	 * Handle the index page.
-	 *
-	 * @param Request        $request
-	 * @param string         $view     the view that WordPress was trying to load
-	 * @return ViewInterface
-	 */
-	public function preview( Request $request, $view ) {
-		return \Depicter::view( 'admin/editor/preview.php' )->with([]);
-	}
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:7da45ae9dc61df6328c82ef1395ba25c8873e970205f903ea0a887917568ceec
+size 750

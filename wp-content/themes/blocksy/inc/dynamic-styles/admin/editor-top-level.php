@@ -1,27 +1,3 @@
-<?php
-
-if (! isset($selector)) {
-	$selector = ':root';
-}
-
-blocksy_theme_get_dynamic_styles([
-	'name' => 'admin/colors',
-	'css' => $css,
-	'mobile_css' => $mobile_css,
-	'tablet_css' => $tablet_css,
-	'context' => $context,
-	'chunk' => 'admin',
-	'selector' => $selector,
-	'only_palette' => true
-]);
-
-if (get_current_screen()->base === 'post') {
-	blocksy_theme_get_dynamic_styles([
-		'name' => 'admin/editor-background',
-		'css' => $css,
-		'mobile_css' => $mobile_css,
-		'tablet_css' => $tablet_css,
-		'context' => $context,
-		'chunk' => 'admin'
-	]);
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:181e527427e4150e41180ec16e7b294ff3611ac5ea9adb6796f63e8cf8fa1f39
+size 548

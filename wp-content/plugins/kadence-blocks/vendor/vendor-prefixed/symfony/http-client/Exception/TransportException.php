@@ -1,23 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Component\HttpClient\Exception;
-
-use KadenceWP\KadenceBlocks\Symfony\Contracts\HttpClient\Exception\TransportExceptionInterface;
-
-/**
- * @author Nicolas Grekas <p@tchwork.com>
- */
-class TransportException extends \RuntimeException implements TransportExceptionInterface
-{
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:59d220e6ff77a63779f94e8b061b9925300e67ee1981155b41c7d90e5e4c2598
+size 623

@@ -1,35 +1,3 @@
-<?php
-namespace Composer\Installers;
-
-use Composer\Package\PackageInterface;
-
-class SilverStripeInstaller extends BaseInstaller
-{
-    protected $locations = array(
-        'module' => '{$name}/',
-        'theme'  => 'themes/{$name}/',
-    );
-
-    /**
-     * Return the install path based on package type.
-     *
-     * Relies on built-in BaseInstaller behaviour with one exception: silverstripe/framework
-     * must be installed to 'sapphire' and not 'framework' if the version is <3.0.0
-     *
-     * @param  PackageInterface $package
-     * @param  string           $frameworkType
-     * @return string
-     */
-    public function getInstallPath(PackageInterface $package, $frameworkType = '')
-    {
-        if (
-            $package->getName() == 'silverstripe/framework'
-            && preg_match('/^\d+\.\d+\.\d+/', $package->getVersion())
-            && version_compare($package->getVersion(), '2.999.999') < 0
-        ) {
-            return $this->templatePath($this->locations['module'], array('name' => 'sapphire'));
-        }
-
-        return parent::getInstallPath($package, $frameworkType);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:720d52f4e45c726e70792b2d7aad1dc48ddc3fd9d6c9d9c67711966048e77d75
+size 1111

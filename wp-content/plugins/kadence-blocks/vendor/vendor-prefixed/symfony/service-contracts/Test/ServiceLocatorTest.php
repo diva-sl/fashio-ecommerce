@@ -1,25 +1,3 @@
-<?php
-
-/*
- * This file is part of the Symfony package.
- *
- * (c) Fabien Potencier <fabien@symfony.com>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\Symfony\Contracts\Service\Test;
-
-class_alias(ServiceLocatorTestCase::class, ServiceLocatorTest::class);
-
-if (false) {
-    /**
-     * @deprecated since PHPUnit 9.6
-     */
-    class ServiceLocatorTest
-    {
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:c229f7b3af34ce1e01dca758dcf20290d3ff874ad3ff2fe1934ec30f05d06c72
+size 555

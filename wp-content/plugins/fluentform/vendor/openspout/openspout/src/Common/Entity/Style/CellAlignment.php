@@ -1,31 +1,3 @@
-<?php
-
-namespace OpenSpout\Common\Entity\Style;
-
-/**
- * This class provides constants to work with text alignment.
- */
-abstract class CellAlignment
-{
-    public const LEFT = 'left';
-    public const RIGHT = 'right';
-    public const CENTER = 'center';
-    public const JUSTIFY = 'justify';
-
-    private static $VALID_ALIGNMENTS = [
-        self::LEFT => 1,
-        self::RIGHT => 1,
-        self::CENTER => 1,
-        self::JUSTIFY => 1,
-    ];
-
-    /**
-     * @param string $cellAlignment
-     *
-     * @return bool Whether the given cell alignment is valid
-     */
-    public static function isValid($cellAlignment)
-    {
-        return isset(self::$VALID_ALIGNMENTS[$cellAlignment]);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:33a6b2a62a6b925d5dbc9eb9f2ae396e0fce40b824925a01215d018c50db6402
+size 695

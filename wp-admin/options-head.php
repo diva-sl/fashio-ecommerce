@@ -1,23 +1,3 @@
-<?php
-/**
- * WordPress Options Header.
- *
- * Displays updated message, if updated variable is part of the URL query.
- *
- * @package WordPress
- * @subpackage Administration
- */
-
-// Don't load directly.
-if ( ! defined( 'ABSPATH' ) ) {
-	die( '-1' );
-}
-
-$action = ! empty( $_REQUEST['action'] ) ? sanitize_text_field( $_REQUEST['action'] ) : '';
-
-if ( isset( $_GET['updated'] ) && isset( $_GET['page'] ) ) {
-	// For back-compat with plugins that don't use the Settings API and just set updated=1 in the redirect.
-	add_settings_error( 'general', 'settings_updated', __( 'Settings saved.' ), 'success' );
-}
-
-settings_errors();
+version https://git-lfs.github.com/spec/v1
+oid sha256:9a8f14a2e9cf74683d6611ea9c4238b440bb5da128b9ebec9c35f7e0a586f24f
+size 621

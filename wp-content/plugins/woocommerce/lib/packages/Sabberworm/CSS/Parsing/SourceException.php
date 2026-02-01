@@ -1,24 +1,3 @@
-<?php
-
-namespace Automattic\WooCommerce\Vendor\Sabberworm\CSS\Parsing;
-
-use Automattic\WooCommerce\Vendor\Sabberworm\CSS\Position\Position;
-use Automattic\WooCommerce\Vendor\Sabberworm\CSS\Position\Positionable;
-
-class SourceException extends \Exception implements Positionable
-{
-    use Position;
-
-    /**
-     * @param string $sMessage
-     * @param int $iLineNo
-     */
-    public function __construct($sMessage, $iLineNo = 0)
-    {
-        $this->setPosition($iLineNo);
-        if (!empty($iLineNo)) {
-            $sMessage .= " [line no: $iLineNo]";
-        }
-        parent::__construct($sMessage);
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:1f378252c09e9db7a9df6d862982ee93edc965879586270f14eb010369c097cf
+size 613

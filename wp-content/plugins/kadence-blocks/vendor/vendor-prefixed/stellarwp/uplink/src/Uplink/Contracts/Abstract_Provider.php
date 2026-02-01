@@ -1,29 +1,3 @@
-<?php
-/**
- * @license GPL-2.0-or-later
- *
- * Modified using {@see https://github.com/BrianHenryIE/strauss}.
- */
-
-namespace KadenceWP\KadenceBlocks\StellarWP\Uplink\Contracts;
-
-use KadenceWP\KadenceBlocks\StellarWP\ContainerContract\ContainerInterface;
-use KadenceWP\KadenceBlocks\StellarWP\Uplink\Config;
-
-abstract class Abstract_Provider implements Provider_Interface {
-
-	/**
-	 * @var ContainerInterface
-	 */
-	protected $container;
-
-	/**
-	 * Constructor for the class.
-	 *
-	 * @param ContainerInterface $container
-	 */
-	public function __construct( $container = null ) {
-		$this->container = $container ?: Config::get_container();
-	}
-
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5f2a6d87eba04ecae20bddede8ca4c2f0ac774f3ef43aef6a386ce049d327195
+size 638
