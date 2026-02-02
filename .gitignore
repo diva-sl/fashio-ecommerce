@@ -1,0 +1,27 @@
+# WordPress core
+wp-admin/
+wp-includes/
+
+# Uploads & cache
+wp-content/uploads/
+wp-content/cache/
+wp-content/backups/
+
+# Environment & config
+.env
+wp-config.php
+
+# Database
+*.sql
+*.zip
+Database File/
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
