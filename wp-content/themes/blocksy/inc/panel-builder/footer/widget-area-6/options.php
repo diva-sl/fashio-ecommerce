@@ -1,3 +1,10 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:67f9f3ae6da6822d5e32ce064592a6b4d6c6c64147f7ce7aebd45d67f2daca07
-size 179
+<?php
+
+$options = blocksy_get_options(
+	get_template_directory() . '/inc/panel-builder/footer/widget-area-1/options.php',
+	[
+		'sidebarId' => 'ct-footer-sidebar-6'
+	],
+	false
+);
+

@@ -1,3 +1,30 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:5b2a087ce842c6693e8658f48908ea4a8c2d401d561036a6de05630c6d3521c1
-size 755
+<?php
+
+$options = [
+	'general_visitor_eng_section_options' => [
+		'label' => __( 'Visitor Engagement', 'blocksy' ),
+		'type' => 'ct-panel',
+		'setting' => [ 'transport' => 'postMessage' ],
+		'inner-options' => [
+			apply_filters(
+				'blocksy_engagement_general_start_customizer_options',
+				[]
+			),
+
+			[
+				'enable_schema_org_markup' => [
+					'label' => __( 'Schema.org Markup', 'blocksy' ),
+					'type' => 'ct-switch',
+					'value' => 'yes',
+					'divider' => 'top:full',
+					'desc' => __( 'Enable Schema.org markup features for your website. You can disable this option if you use a SEO plugin and let it do the work.', 'blocksy' ),
+				],
+			],
+
+			apply_filters(
+				'blocksy_engagement_general_end_customizer_options',
+				[]
+			),
+		],
+	],
+];

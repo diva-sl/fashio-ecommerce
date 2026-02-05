@@ -1,3 +1,13 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:09cd9de1bf038363ecdb7ec707d085676d0f609fd61ee55dd3afa156387b85cd
-size 455
+<?php
+
+add_action('blocksy:account:user-flow:before-lostpassword', function() {
+	add_filter('secupress.plugins.move_login.deny_bypass', '__return_true');
+});
+
+add_action('blocksy:account:user-flow:before-registration', function() {
+	add_filter('secupress.plugins.move_login.deny_bypass', '__return_true');
+});
+
+add_action('blocksy:account:user-flow:before-login', function() {
+	add_filter('secupress.plugins.move_login.deny_bypass', '__return_true');
+});

@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:ededb8c55eb541fd96d9834d023d717b3f6d960402fdd8495384af5ec96191b0
-size 526
+<?php
+/**
+ * Title: Portfolio home with post featured images
+ * Slug: twentytwentyfour/page-home-portfolio
+ * Categories: twentytwentyfour_page
+ * Keywords: starter
+ * Block Types: core/post-content
+ * Post Types: page, wp_template
+ * Viewport width: 1400
+ * Description: A portfolio home page with a description and a 4-column post section with only feature images.
+ */
+?>
+
+<!-- wp:pattern {"slug":"twentytwentyfour/hidden-portfolio-hero"} /-->
+<!-- wp:pattern {"slug":"twentytwentyfour/posts-images-only-offset-4-col"} /-->

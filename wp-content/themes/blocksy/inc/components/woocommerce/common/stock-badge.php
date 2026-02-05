@@ -1,3 +1,38 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:28d998214fd8fa685a3909364c632a276520b6130ddcaf29c1a55182fe983130
-size 772
+<?php
+
+if (! function_exists('blocksy_get_woo_out_of_stock_badge')) {
+	function blocksy_get_woo_out_of_stock_badge($args = []) {
+		$args = wp_parse_args(
+			$args,
+			[
+				// archive | single
+				'location' => 'archive'
+			]
+		);
+
+		$has_stock_badge = blocksy_get_theme_mod('has_stock_badge', [
+			'archive' => true,
+			'single' => true,
+		]);
+
+		if (
+			$args['location'] === 'archive' && ! $has_stock_badge['archive']
+			||
+			$args['location'] === 'single' && ! $has_stock_badge['single']
+		) {
+			return '';
+		}
+
+		return blocksy_html_tag(
+			'span',
+			[
+				'class' => 'out-of-stock-badge',
+				'data-shape' => blocksy_get_theme_mod('sale_badge_shape', 'type-2')
+			],
+			blocksy_get_theme_mod(
+				'stock_badge_value',
+				__('SOLD OUT', 'blocksy')
+			)
+		);
+	}
+}

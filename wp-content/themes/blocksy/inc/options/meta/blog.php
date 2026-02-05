@@ -1,3 +1,23 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:68371614747b45306f71432e473ab45789baad723732a5f0bc9f0c025b912d8b
-size 349
+<?php
+
+$options = [
+	[
+		'disable_header' => [
+			'label' => __( 'Disable Header', 'blocksy' ),
+			'type' => 'ct-switch',
+			'value' => 'no',
+		],
+
+		'disable_footer' => [
+			'label' => __( 'Disable Footer', 'blocksy' ),
+			'type' => 'ct-switch',
+			'value' => 'no',
+		],
+	],
+
+	apply_filters(
+		'blocksy_extensions_metabox_page_bottom',
+		[]
+	)
+];
+

@@ -1,3 +1,22 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:856bc3be4c244d26b1e273fc83c4c2e7486f1499bbc027035f45fb4f229aac16
-size 427
+<?php
+
+// Site background
+blocksy_output_background_css([
+	'selector' => 'body',
+	'css' => $css,
+	'tablet_css' => $tablet_css,
+	'mobile_css' => $mobile_css,
+	'value' => blocksy_get_theme_mod(
+		'site_background',
+		blocksy_background_default_value([
+			'backgroundColor' => [
+				'default' => [
+					'color' => 'var(--theme-palette-color-7)'
+				],
+			],
+		])
+	),
+	'responsive' => true,
+	'forced_background_image' => true
+]);
+

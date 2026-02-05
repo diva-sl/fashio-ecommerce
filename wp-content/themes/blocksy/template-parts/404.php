@@ -1,3 +1,21 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:7130761f2e3625e8f74b6da246b41b614cf3d1f06376f6c696d8316d9c3f66f3
-size 629
+<div class="ct-container" <?php echo blocksy_get_v_spacing() ?>>
+	<section class="ct-no-results">
+
+		<section class="hero-section" data-type="type-1">
+			<header class="entry-header">
+				<h1 class="page-title" itemprop="headline">
+					<?php esc_html_e('Oops! That page can&rsquo;t be found.', 'blocksy'); ?>
+				</h1>
+
+				<div class="page-description">
+					<?php esc_html_e('It looks like nothing was found at this location. Maybe try to search for something else?', 'blocksy'); ?>
+				</div>
+			</header>
+		</section>
+
+		<div class="entry-content is-layout-flow">
+			<?php get_search_form(); ?>
+		</div>
+
+	</section>
+</div>

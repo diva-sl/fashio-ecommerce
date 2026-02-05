@@ -1,3 +1,21 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:ed3a9effcd57bb6ccb13cf822c6b84251cb0bf9b206cfb6347592dde38b794b2
-size 358
+<?php
+/**
+ * The template for displaying all single posts
+ *
+ * @link https://developer.wordpress.org/themes/basics/template-hierarchy/#single-post
+ *
+ * @package Blocksy
+ */
+
+get_header();
+
+if (
+	! function_exists('elementor_theme_do_location')
+	||
+	! elementor_theme_do_location('single')
+) {
+	get_template_part('template-parts/single');
+}
+
+get_footer();
+

@@ -1,3 +1,7 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:7ad4cc56cdfae5ad15a841dbf45d5f89517724a241400e2e080674587feb3330
-size 145
+<?php
+
+$options = blocksy_get_options('meta/default', [
+	'post_type' => get_post_type_object('tribe_events'),
+	'has_post_elements' => false
+]);
+

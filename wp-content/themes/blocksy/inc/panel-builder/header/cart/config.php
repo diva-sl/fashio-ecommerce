@@ -1,3 +1,16 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:cfb6d729fe499f59998d3ac559c0ff1757ecf3ec1ec65e7f849b7e7f7b21b7a9
-size 269
+<?php
+
+$config = [
+	'name' => __('Cart', 'blocksy'),
+	'enabled' => (
+		function_exists('is_woocommerce')
+	),
+	'typography_keys' => ['cart_total_font'],
+	'selective_refresh' => [
+		'has_cart_dropdown',
+		'mini_cart_type',
+		'icon_source',
+		'icon',
+		'image_size'
+	]
+];

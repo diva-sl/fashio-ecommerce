@@ -1,3 +1,5 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:a468aa4971b97f54bdf63af7f725ddd462cef60a72bf4ddb54d120c9c6bf58c6
-size 149
+<?php
+
+add_filter('cartflows_remove_theme_styles', '__return_false', 10, 1);
+add_filter('cartflows_remove_theme_scripts', '__return_false', 10, 1);
+

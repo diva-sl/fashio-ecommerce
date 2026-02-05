@@ -1,3 +1,57 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:5796f2b753a0c9e20abc06b44e1a6606ef132f1fb9eb2b8330c643b8e0e7d1c9
-size 1214
+<?php
+
+$options = [
+	'tutorlms_archive_course_options' => [
+		'type' => 'ct-options',
+		'inner-options' => [
+			blocksy_get_options('general/page-title', [
+				'prefix' => 'courses_archive',
+				'is_single' => true,
+				'is_cpt' => true,
+				'enabled_label' => blocksy_safe_sprintf(
+					__('%s Title', 'blocksy'),
+					'Courses'
+				),
+				'is_tutorlms' => true,
+				'location_name' => __('Course Archive', 'blocksy')
+			]),
+
+			blocksy_rand_md5() => [
+				'type' => 'ct-title',
+				'label' => __( 'Course Structure', 'blocksy' ),
+			],
+
+			blocksy_rand_md5() => [
+				'title' => __( 'General', 'blocksy' ),
+				'type' => 'tab',
+				'options' => [
+
+					blocksy_get_options('single-elements/structure', [
+						'default_structure' => 'type-4',
+						'prefix' => 'courses_archive',
+						'has_content_style' => false,
+						'has_v_spacing' => false,
+					]),
+
+				],
+			],
+
+			blocksy_rand_md5() => [
+				'title' => __( 'Design', 'blocksy' ),
+				'type' => 'tab',
+				'options' => [
+
+					blocksy_get_options('single-elements/structure-design', [
+						'prefix' => 'courses_archive',
+						'options_conditions' => [
+							'courses_archive_content_style' => 'nonexistent'
+						]
+					])
+
+				],
+			],
+
+		]
+	]
+];
+

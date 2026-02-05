@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:d9adf7b54a7e108d6f7bcca318bd10a0ee2bfa1708e573e0bebbf4a20dbd7a9b
-size 336
+<?php
+
+add_action(
+	'blocksy:template:before',
+	function () {
+		if (function_exists('blc_output_read_progress_bar')) {
+			/**
+			 * Note to code reviewers: This line doesn't need to be escaped.
+			 * Function blc_output_read_progress_bar() used here escapes the value properly.
+			 */
+			echo blc_output_read_progress_bar();
+		}
+	}
+);
+

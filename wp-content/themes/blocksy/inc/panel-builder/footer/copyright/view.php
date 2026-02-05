@@ -1,3 +1,64 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:13f937cb99b4ab934eeb487908db6b007bb99fae02a51a74234c11b0c1ab7490
-size 1083
+<?php
+
+$class = 'ct-footer-copyright';
+
+$class = trim($class . ' ' . blocksy_visibility_classes(blocksy_default_akg(
+	'footer_copyright_visibility',
+	$atts,
+	[
+		'desktop' => true,
+		'tablet' => true,
+		'mobile' => true,
+	]
+)));
+
+$theme = blocksy_get_wp_theme();
+
+$text = str_replace(
+	'{current_year}',
+	date("Y"),
+	apply_filters(
+		'blocksy:footer:copyright:value',
+		blocksy_translate_dynamic(
+			blocksy_default_akg(
+				'copyright_text',
+				$atts,
+				apply_filters(
+					'blocksy:footer:copyright:default-value',
+					__(
+						'Copyright &copy; {current_year} - WordPress Theme by {theme_author}',
+						'blocksy'
+					)
+				)
+			),
+			'footer:' . $section_id . ':copyright:copyright_text'
+		)
+	)
+);
+
+$text = str_replace(
+	'{site_title}',
+	get_bloginfo('name'),
+	$text
+);
+
+$text = blocksy_output_html_safely(str_replace(
+	'{theme_author}',
+	blocksy_html_tag(
+		'a',
+		[
+			'href' => $theme->get('AuthorURI')
+		],
+		$theme->get('Author')
+	),
+	$text
+));
+
+?>
+
+<div
+	class="<?php echo esc_attr($class) ?>"
+	<?php echo blocksy_attr_to_html($attr) ?>>
+
+	<?php echo $text ?>
+</div>

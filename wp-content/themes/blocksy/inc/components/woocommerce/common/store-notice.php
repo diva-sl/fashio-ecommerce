@@ -1,3 +1,22 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:4512710cc68a03727ab49b94e256b3b8b9928345ba3228499bdc5a97da17320d
-size 445
+<?php
+
+add_action('wp', function () {
+	remove_action('wp_footer', 'woocommerce_demo_store');
+	add_action('wp_body_open', 'woocommerce_demo_store');
+});
+
+add_filter(
+	'woocommerce_demo_store',
+	function ($notice) {
+		$parser = new Blocksy_Attributes_Parser();
+
+		$notice = $parser->add_attribute_to_images_with_tag(
+			$notice,
+			'data-position',
+			blocksy_get_theme_mod('store_notice_position', 'bottom'),
+			'p'
+		);
+
+		return $notice;
+	}
+);

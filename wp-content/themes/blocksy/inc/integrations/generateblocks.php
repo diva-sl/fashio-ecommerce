@@ -1,3 +1,9 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:5a2b47702bfdc5d01b10182ccadf4627a7c0be02e0caf3afd730260803121cb8
-size 200
+<?php
+
+// add_filter('generateblocks_global_css_priority', function ($current) {
+// 	return 55;
+// });
+
+// add_filter('generateblocks_dynamic_css_priority', function ($current) {
+// 	return 60;
+// });

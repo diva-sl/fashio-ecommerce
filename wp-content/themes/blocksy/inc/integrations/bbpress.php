@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:00fc4da222c7c1d66e3f8b12496171f322df32f3f994748268ecb4cfce8b666c
-size 252
+<?php
+
+add_filter('post_class', function ($classes) {
+	if (function_exists('is_bbpress') && (
+		get_post_type() === 'forum'
+		||
+		get_post_type() === 'topic'
+		||
+		get_post_type() === 'reply'
+	)) {
+		$classes[] = 'bbpress';
+	}
+
+	return $classes;
+});

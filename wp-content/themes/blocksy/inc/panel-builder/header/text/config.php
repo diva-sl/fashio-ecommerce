@@ -1,3 +1,19 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:113fc070ac1d5f4151d99f73f67808af5c5df1e0f9726ebf16303bc9e75cba34
-size 272
+<?php
+
+$config = [
+	'name' => __('HTML', 'blocksy'),
+	'typography_keys' => ['headerTextFont'],
+	// 'clone' => true,
+	'clone' => 9,
+
+	'selective_refresh' => [
+		'user_visibility'
+	],
+
+	'translation_keys' => [
+		[
+			'key' => 'header_text',
+			'multiline' => true
+		]
+	]
+];

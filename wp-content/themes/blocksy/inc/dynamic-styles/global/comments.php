@@ -1,3 +1,80 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:03002c945d385bc82a512e68c2903344202402dcc88f6c38827fb54b61647e59
-size 2318
+<?php
+
+if (blocksy_get_theme_mod($prefix . '_has_comments', 'yes') !== 'yes') {
+	return;
+}
+
+$comments_narrow_width = blocksy_get_theme_mod($prefix. '_comments_narrow_width', 750);
+
+if ($comments_narrow_width !== 750) {
+	$css->put(
+		blocksy_prefix_selector('.ct-comments-container', $prefix),
+		'--theme-narrow-container-max-width: ' . $comments_narrow_width . 'px'
+	);
+}
+
+blocksy_output_colors([
+	'value' => blocksy_get_theme_mod($prefix . '_comments_author_name_font_color',
+		[
+			'default' => [ 'color' => Blocksy_Css_Injector::get_skip_rule_keyword('DEFAULT') ],
+			'hover' => [ 'color' => Blocksy_Css_Injector::get_skip_rule_keyword('DEFAULT') ],
+		]
+	),
+	'default' => [
+		'default' => [ 'color' => Blocksy_Css_Injector::get_skip_rule_keyword('DEFAULT') ],
+		'hover' => [ 'color' => Blocksy_Css_Injector::get_skip_rule_keyword('DEFAULT') ],
+	],
+	'css' => $css,
+	'variables' => [
+		'default' => [
+			'selector' => blocksy_prefix_selector('.ct-comments .ct-comment-author', $prefix),
+			'variable' => 'theme-heading-color'
+		],
+
+		'hover' => [
+			'selector' => blocksy_prefix_selector('.ct-comments .ct-comment-author', $prefix),
+			'variable' => 'theme-link-hover-color'
+		],
+	],
+]);
+
+
+blocksy_output_colors([
+	'value' => blocksy_get_theme_mod($prefix . '_comments_font_color',
+		[
+			'default' => [ 'color' => Blocksy_Css_Injector::get_skip_rule_keyword('DEFAULT') ],
+			'hover' => [ 'color' => Blocksy_Css_Injector::get_skip_rule_keyword('DEFAULT') ],
+		]
+	),
+	'default' => [
+		'default' => [ 'color' => Blocksy_Css_Injector::get_skip_rule_keyword('DEFAULT') ],
+		'hover' => [ 'color' => Blocksy_Css_Injector::get_skip_rule_keyword('DEFAULT') ],
+	],
+	'css' => $css,
+	'variables' => [
+		'default' => [
+			'selector' => blocksy_prefix_selector('.ct-comments', $prefix),
+			'variable' => 'theme-text-color'
+		],
+
+		'hover' => [
+			'selector' => blocksy_prefix_selector('.ct-comments', $prefix),
+			'variable' => 'theme-link-hover-color'
+		],
+	],
+]);
+
+blocksy_output_background_css([
+	'selector' => blocksy_prefix_selector('.ct-comments-container', $prefix),
+	'css' => $css,
+	'value' => blocksy_get_theme_mod(
+		$prefix . '_comments_background',
+		blocksy_background_default_value([
+			'backgroundColor' => [
+				'default' => [
+					'color' => Blocksy_Css_Injector::get_skip_rule_keyword()
+				],
+			],
+		])
+	)
+]);

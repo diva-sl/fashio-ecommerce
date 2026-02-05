@@ -1,3 +1,13 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:f1b54c46f86924892ed80048a4bf58035ec3bedc5f6e060333622d171717ab2b
-size 230
+<?php
+
+echo blocksy_render_view(
+	get_template_directory() . '/inc/panel-builder/header/menu/view.php',
+	[
+		'atts' => $atts,
+		'attr' => $attr,
+		'device' => $device,
+		'class' => 'header-menu-2',
+		'location' => 'menu_2'
+	]
+);
+

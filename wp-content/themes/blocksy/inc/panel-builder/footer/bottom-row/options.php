@@ -1,3 +1,21 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:e666213200a3a831bd08f53aaf490e533e978bb098b9426742401116b88c41b9
-size 402
+<?php
+
+$options = blocksy_get_options(
+	get_template_directory() . '/inc/panel-builder/footer/middle-row/options.php',
+	[
+		'default_background' => blocksy_background_default_value([
+			'backgroundColor' => [
+				'default' => [
+					'color' => 'transparent'
+				],
+			],
+		]),
+
+		'default_top_bottom_spacing' => [
+			'mobile' => '15px',
+			'tablet' => '25px',
+			'desktop' => '25px',
+		]
+	],
+	false
+);

@@ -1,3 +1,68 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:27084bf9a4c0028f9d7ba6e158e445d3e6c0037b97b96c694c046005037e213e
-size 1226
+<?php
+
+namespace Blocksy\DbVersioning;
+
+class V2073 {
+	public function migrate() {
+		$old_render_layout_config = blocksy_get_theme_mod('product_compare_layout', [
+			[
+				'id' => 'product_main',
+				'enabled' => true,
+			],
+			[
+				'id' => 'product_price',
+				'enabled' => true,
+			],
+			[
+				'id' => 'product_description',
+				'enabled' => true,
+			],
+			[
+				'id' => 'product_attributes',
+				'enabled' => true,
+				'product_attributes_source' => 'all',
+			],
+			[
+				'id' => 'product_availability',
+				'enabled' => true,
+			],
+			[
+				'id' => 'product_add_to_cart',
+				'enabled' => true,
+			],
+		]);
+
+		$missing_rows = [
+			[
+				'id' => 'product_title',
+				'enabled' => true,
+			]
+		];
+
+		$index_of_product_title = array_search(
+			'product_title',
+			array_column($old_render_layout_config, 'id')
+		);
+
+
+		if ($index_of_product_title !== false) {
+			return;
+		}
+
+		$index_of_product_main = array_search(
+			'product_main',
+			array_column($old_render_layout_config, 'id')
+		);
+
+		if ($index_of_product_main !== false) {
+			array_splice(
+				$old_render_layout_config,
+				$index_of_product_main + 1,
+				0,
+				$missing_rows
+			);
+		}
+
+		set_theme_mod('product_compare_layout', $old_render_layout_config);
+	}
+}

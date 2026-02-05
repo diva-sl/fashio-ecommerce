@@ -1,3 +1,16 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:c67524ae8ace9b730d866407d2d66013f36658afdd9208ae5880b82da7b135ed
-size 269
+<?php
+
+add_action(
+	'wp_body_open',
+	function () {
+		echo blocksy_html_tag(
+			'a',
+			[
+				'class' => 'skip-link screen-reader-text',
+				'href' => apply_filters('blocksy:head:skip-to-content:href', '#main'),
+			],
+			__('Skip to content', 'blocksy')
+		);
+	},
+	50
+);

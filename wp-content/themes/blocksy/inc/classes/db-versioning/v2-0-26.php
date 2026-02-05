@@ -1,3 +1,13 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:aeb1eac76c580f262371f492cebcb410b6839e54cf870d512ea880b4495ca462
-size 230
+<?php
+
+namespace Blocksy\DbVersioning;
+
+class V2026 {
+	public function migrate() {
+		$values_cleaner = new \Blocksy\DbVersioning\DefaultValuesCleaner();
+
+		$values_cleaner->clean_header();
+		$values_cleaner->clean_footer();
+	}
+}
+

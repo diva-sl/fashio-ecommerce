@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:5f5ecbf587c9c85e66ad013cee2c9d421460f3f4983f5e5c1c58c3ab952876a8
-size 465
+<?php
+/**
+ * Title: Portfolio home image gallery
+ * Slug: twentytwentyfour/page-home-gallery
+ * Categories: twentytwentyfour_page
+ * Keywords: starter
+ * Block Types: core/post-content
+ * Post Types: page, wp_template
+ * Viewport width: 1400
+ * Description: A porfolio home page that features a gallery.
+ */
+?>
+
+<!-- wp:pattern {"slug":"twentytwentyfour/hidden-portfolio-hero"} /-->
+<!-- wp:pattern {"slug":"twentytwentyfour/gallery-offset-images-grid-4-col"} /-->

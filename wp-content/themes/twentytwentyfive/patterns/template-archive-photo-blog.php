@@ -1,3 +1,26 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:52e8e673e5045d636ad573074a89e160e0345e3eaf9752abe4acede066c26135
-size 793
+<?php
+/**
+ * Title: Photo blog archive
+ * Slug: twentytwentyfive/template-archive-photo-blog
+ * Template Types: archive
+ * Viewport width: 1400
+ * Inserter: no
+ *
+ * @package WordPress
+ * @subpackage Twenty_Twenty_Five
+ * @since Twenty Twenty-Five 1.0
+ */
+
+?>
+
+<!-- wp:template-part {"slug":"header"} /-->
+
+<!-- wp:group {"tagName":"main","style":{"spacing":{"margin":{"top":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
+<main class="wp-block-group" style="margin-top:var(--wp--preset--spacing--60)">
+	<!-- wp:query-title {"type":"archive","textAlign":"center"} /-->
+	<!-- wp:term-description {"textAlign":"center"} /-->
+	<!-- wp:pattern {"slug":"twentytwentyfive/template-query-loop-photo-blog"} /-->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer"} /-->
